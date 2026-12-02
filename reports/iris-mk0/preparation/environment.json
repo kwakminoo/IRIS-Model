@@ -1,0 +1,31 @@
+{
+  "python": "3.12.16",
+  "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "venv": "/home/kwakmw12/.iris-light/training/iris-mk0-b1-venv",
+  "storage": "/home/kwakmw12/.iris-light/training",
+  "disk_bytes": {
+    "total": 1081101176832,
+    "used": 31619411968,
+    "free": 994489409536
+  },
+  "packages": {
+    "torch": "2.14.1",
+    "transformers": "5.17.0",
+    "trl": "1.15.0",
+    "peft": "0.22.0",
+    "bitsandbytes": "0.50.2",
+    "triton": "3.8.0",
+    "unsloth": "2026.11.13",
+    "unsloth-zoo": "2026.11.13",
+    "jsonschema": "4.26.0",
+    "huggingface-hub": "1.33.0",
+    "pytest": "9.2.0"
+  },
+  "gpu_metadata": "NVIDIA GeForce RTX 5070 Ti, 16303 MiB, 1629 MiB, 12.0, 610.88",
+  "tokenizer_cpu_probe": "PASS",
+  "model_load": "NOT_RUN",
+  "forward_backward_optimizer": "NOT_RUN",
+  "training_kernel_compatibility": "NOT_RUN",
+  "package_resolver": "PASS: uv pip check",
+  "unsloth_import": "NOT_RUN: avoid automatic GPU patches or compilation"
+}

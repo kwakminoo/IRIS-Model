@@ -1,0 +1,13 @@
+{
+  "bins": {
+    "<=1024": 291,
+    "1025-2048": 9,
+    "2049-4096": 0,
+    ">4096": 0
+  },
+  "min": 210,
+  "max": 1109,
+  "smoke_samples": 16,
+  "model_revision": "4e0b9dea13d69ffbe5b848cd5c9b01a32e85dd74",
+  "silent_truncation": false
+}

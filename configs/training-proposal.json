@@ -1,0 +1,20 @@
+{
+  "status": "PROPOSAL_ONLY_NOT_EXECUTABLE",
+  "gate": "WAITING_FOR_DATASET_APPROVAL",
+  "backend": "Unsloth GPT-OSS linearized bnb 4bit QLoRA",
+  "model": "unsloth/gpt-oss-20b-unsloth-bnb-4bit",
+  "revision": "4e0b9dea13d69ffbe5b848cd5c9b01a32e85dd74",
+  "max_seq_length_initial": 1024,
+  "batch_size_initial": 1,
+  "gradient_accumulation_proposal": 8,
+  "lora_rank_proposal": 8,
+  "lora_alpha_proposal": 16,
+  "learning_rate_proposal": 0.0001,
+  "packing": false,
+  "labels": "Preserve supplied input_ids/attention_mask/labels; never rebuild with default all-token labels",
+  "initial_subset": "datasets/iris-mk0-v0.1/smoke_train.tokens.jsonl",
+  "storage_env": "IRIS_TRAINING_HOME",
+  "storage_default": "~/.iris-light/training",
+  "model_load": "NOT_RUN",
+  "forward_backward_optimizer": "NOT_RUN"
+}

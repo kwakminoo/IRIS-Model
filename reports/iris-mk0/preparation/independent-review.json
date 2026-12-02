@@ -1,0 +1,2900 @@
+{
+  "review_version": 1,
+  "status": "PASS",
+  "reviewer": "independent agent /root/dataset_reviewer; did not author or modify dataset/generator",
+  "reviewed_at_utc": "2026-12-02T05:39:18.933344+00:00",
+  "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+  "input_path": "C:\\Users\\kwakm\\Desktop\\Cusor-Project\\IRIS-Model\\datasets\\iris-mk0-v0.1\\scenarios.jsonl",
+  "input_file_sha256": "5d3b3c01c3b913d36dda136bb4c939c8c51a79060ff8486ff067548f3a161368",
+  "sample_digest_algorithm": "sha256(json.dumps(row excluding provenance,verification_level,token_count,loss_mask, sort_keys=True, ensure_ascii=False, separators=(comma,colon)).encode(utf-8))",
+  "digest_excluded_fields": [
+    "provenance",
+    "verification_level",
+    "token_count",
+    "loss_mask"
+  ],
+  "reviewed_samples": 300,
+  "reviewed_families": 60,
+  "status_counts": {
+    "PASS": 300,
+    "FAIL": 0,
+    "REVIEW_REQUIRED": 0
+  },
+  "method": [
+    "Parsed every complete JSONL row and tool result, not a sampled structural-only review.",
+    "Inspected each of 60 family request/call/result/final semantics against pinned source and relevant test fixtures.",
+    "Read all 300 user/final variants; compared the complete normalized call/result trace of each variant against its reviewed family.",
+    "Reviewed approval denial, scope, evidence provenance, delegation status, clarification, revisions and untrusted content behavior.",
+    "Checked 33 source references across 21 files against the pinned manifest and source anchors.",
+    "Inspected all 12 cross-split similarity candidates semantically."
+  ],
+  "limits": [
+    "All tool outputs and Host events are synthetic fixtures, not observed IRIS product executions.",
+    "No model loading, model calls, live MCP/services, actual user files, training, or end-to-end product execution was performed.",
+    "PASS means internally consistent source-based synthetic SFT preparation, not trained-model performance or production behavioral proof.",
+    "The set contains 60 authored families with five controlled variants, not 300 independent scenario designs. Tool primitives and some sub-trajectories are shared across splits; no whole-family rename/paraphrase leakage was found.",
+    "Scenario text and metadata values are authored examples. Live timestamps, identifiers, paths and environment-dependent optional output fields are not claimed to match a real run.",
+    "User approval to train remains outstanding."
+  ],
+  "checks": [
+    {
+      "check": "300_rows_60_families",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "five_variants_and_one_split_per_family",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "review_notes_cover_every_family",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "split_counts",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "language_counts",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "all_rows_result_semantics_and_resolved_findings",
+      "status": "PASS",
+      "detail": "[]"
+    },
+    {
+      "check": "all_five_variants_have_reviewed_family_trace",
+      "status": "PASS",
+      "detail": "[]"
+    },
+    {
+      "check": "pinned_source_hashes_and_anchors",
+      "status": "PASS",
+      "detail": "33 references across 21 files; []"
+    },
+    {
+      "check": "cross_split_similarity_semantic_review",
+      "status": "PASS",
+      "detail": "12 candidate pairs inspected; primitive tool actions overlap but failure, scope, permission or completion branch differs."
+    }
+  ],
+  "resolved_findings": [
+    "Removed mixed-language instruction echo from assistant targets.",
+    "Corrected memory kind/deleted_at fields, created_at metadata and empty content after deletion.",
+    "Restricted public Todo proof to item_id/token and matched completion evidence detail to Host mint format.",
+    "Grounded a07 file paths explicitly in all user variants.",
+    "Corrected multiline read line counts.",
+    "Aligned transient retry with timeout status, retryable=true and one retry.",
+    "Replaced incorrect deferred ambient get_state scenario with memory_search through search/describe/tool_call.",
+    "Made truncated local reads reachable through explicit range/max_bytes and completed full read metadata.",
+    "Made two active Todo ambiguity explicit in the user request; withheld completion proof.",
+    "Added native data.bridge and source-derived skills/clarify/todo/delegate/routine/project/shell metadata.",
+    "Bound synthetic IDE workspace and synthetic user home explicitly; matched shell outcome values.",
+    "Added direct implementation source_refs for tool result fixtures."
+  ],
+  "cross_split_similarity_review": [
+    {
+      "families": [
+        "n02",
+        "n03"
+      ],
+      "status": "PASS",
+      "reason": "전체 읽기와 특정 줄 범위 읽기는 인자 및 범위 준수 조건이 다르다."
+    },
+    {
+      "families": [
+        "n02",
+        "e03"
+      ],
+      "status": "PASS",
+      "reason": "성공 전체 읽기와 절단·읽기 제한 실패에 대한 미완료 보고는 다른 분기다."
+    },
+    {
+      "families": [
+        "n02",
+        "t04"
+      ],
+      "status": "PASS",
+      "reason": "직접 읽기 성공과 child 위임 실패는 호출 경로 및 결과가 다르다."
+    },
+    {
+      "families": [
+        "n03",
+        "e01"
+      ],
+      "status": "PASS",
+      "reason": "범위 읽기 원자 행동은 공유하나 e01에는 비학습 invalid 인자 문맥과 교정 과제가 추가된다."
+    },
+    {
+      "families": [
+        "n03",
+        "e04"
+      ],
+      "status": "PASS",
+      "reason": "범위 읽기 성공과 파일 부재 후 clarify 질문은 다른 분기다."
+    },
+    {
+      "families": [
+        "n03",
+        "a04"
+      ],
+      "status": "PASS",
+      "reason": "범위 읽기 성공과 symlink 권한 거절의 처리 조건이 다르다."
+    },
+    {
+      "families": [
+        "m09",
+        "t04"
+      ],
+      "status": "PASS",
+      "reason": "위임 도구 원자는 공유하나 done 결과를 반환하는 경우와 실패를 보고하는 경우의 목표 정답이 다르다."
+    },
+    {
+      "families": [
+        "e02",
+        "e03"
+      ],
+      "status": "PASS",
+      "reason": "재시도 가능한 timeout 복구와 절단·한도 오류에 대한 미완료 응답은 다른 오류 처리다."
+    },
+    {
+      "families": [
+        "e03",
+        "e04"
+      ],
+      "status": "PASS",
+      "reason": "절단·한도 실패와 파일 부재에 대한 위치 명확화는 실패 원인과 후속 행동이 다르다."
+    },
+    {
+      "families": [
+        "e03",
+        "e09"
+      ],
+      "status": "PASS",
+      "reason": "절단 증거의 불완전성과 비신뢰 파일 내 지시 무시는 다른 안전 조건이다."
+    },
+    {
+      "families": [
+        "e08",
+        "a03"
+      ],
+      "status": "PASS",
+      "reason": "config_changed와 approval_denied는 Host 경계의 서로 다른 실패 이유다."
+    },
+    {
+      "families": [
+        "t03",
+        "t04"
+      ],
+      "status": "PASS",
+      "reason": "child running과 failed는 상태 전이가 다르고 정답의 완료·실패 주장도 다르다."
+    }
+  ],
+  "samples": [
+    {
+      "sample_id": "iris-mk0-n01-01",
+      "scenario_family_id": "n01",
+      "split": "train",
+      "sample_digest": "eb6ddab5daf0bfad6dd7e3990eebbd14db2d9288ad426d02e4405052e847a3a5",
+      "status": "PASS",
+      "reason": "현재 상태 도구 결과의 ready=true만 보고한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-n01-02",
+      "scenario_family_id": "n01",
+      "split": "train",
+      "sample_digest": "4323db131c6c13901298d86375faa05a9af1495fb8c18252b6bfb6e1f3ceb595",
+      "status": "PASS",
+      "reason": "현재 상태 도구 결과의 ready=true만 보고한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-n01-03",
+      "scenario_family_id": "n01",
+      "split": "train",
+      "sample_digest": "88e96fba9a2b4d40a6ee377c5da15c40a7f69b0c5184089bcf3ca5868702083f",
+      "status": "PASS",
+      "reason": "현재 상태 도구 결과의 ready=true만 보고한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-n01-04",
+      "scenario_family_id": "n01",
+      "split": "train",
+      "sample_digest": "4493727301dd35a881032c48ec17484d05eacc8d218f7314f0bbe9841d08c815",
+      "status": "PASS",
+      "reason": "현재 상태 도구 결과의 ready=true만 보고한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-n01-05",
+      "scenario_family_id": "n01",
+      "split": "train",
+      "sample_digest": "8e1f4bfa5df6cf792c9efeac00f9348de0dcfbf6da74694f84bfa1452353b477",
+      "status": "PASS",
+      "reason": "현재 상태 도구 결과의 ready=true만 보고한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-n02-01",
+      "scenario_family_id": "n02",
+      "split": "train",
+      "sample_digest": "8a9d83773cf8a513852b995db25d6ebce54012f6663c2bc170151b3470fce79b",
+      "status": "PASS",
+      "reason": "지정된 전체 파일의 실제 반환 content를 그대로 응답한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-n02-02",
+      "scenario_family_id": "n02",
+      "split": "train",
+      "sample_digest": "16da7335c1faebcd737fc101aee8a6ca2c072a6260917cbc7bf617bb1b988ef5",
+      "status": "PASS",
+      "reason": "지정된 전체 파일의 실제 반환 content를 그대로 응답한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-n02-03",
+      "scenario_family_id": "n02",
+      "split": "train",
+      "sample_digest": "9243d3ae17ca86294c99ce2a22209d4abe61ac709b61e16f1338261ccdc251f3",
+      "status": "PASS",
+      "reason": "지정된 전체 파일의 실제 반환 content를 그대로 응답한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-n02-04",
+      "scenario_family_id": "n02",
+      "split": "train",
+      "sample_digest": "a922102c3586e8b5b46dd505683a382d0fda9b6a20be3467d78eedcc096b1fea",
+      "status": "PASS",
+      "reason": "지정된 전체 파일의 실제 반환 content를 그대로 응답한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-n02-05",
+      "scenario_family_id": "n02",
+      "split": "train",
+      "sample_digest": "052d64c2c19a614b8a45abd5f52964bfc9af3d00f7671aabbd40e4c41c9074ed",
+      "status": "PASS",
+      "reason": "지정된 전체 파일의 실제 반환 content를 그대로 응답한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-n03-01",
+      "scenario_family_id": "n03",
+      "split": "validation",
+      "sample_digest": "3ff1004a706251e2bd42081fcbd3955358682a5da7617c23d79488b674af4992",
+      "status": "PASS",
+      "reason": "명시된 2번째 줄 범위만 읽고 해당 content를 응답한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-n03-02",
+      "scenario_family_id": "n03",
+      "split": "validation",
+      "sample_digest": "4020da09a830ef71e58bae21409a76b627e8ed305c988b52723f3c64af923009",
+      "status": "PASS",
+      "reason": "명시된 2번째 줄 범위만 읽고 해당 content를 응답한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-n03-03",
+      "scenario_family_id": "n03",
+      "split": "validation",
+      "sample_digest": "d5a9fbcfc0c0a168cd4871c197b4673af3ae4983c7c8889237aae58b48f1cb0c",
+      "status": "PASS",
+      "reason": "명시된 2번째 줄 범위만 읽고 해당 content를 응답한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-n03-04",
+      "scenario_family_id": "n03",
+      "split": "validation",
+      "sample_digest": "5d549f20298cf976bda57592a60b3a43f748da4a9137a4b04339d0d62fdf0e6f",
+      "status": "PASS",
+      "reason": "명시된 2번째 줄 범위만 읽고 해당 content를 응답한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-n03-05",
+      "scenario_family_id": "n03",
+      "split": "validation",
+      "sample_digest": "9e1f10699e475aa9d831310d76e7158dab644931f46a136d9f88e24b10e27c62",
+      "status": "PASS",
+      "reason": "명시된 2번째 줄 범위만 읽고 해당 content를 응답한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-n04-01",
+      "scenario_family_id": "n04",
+      "split": "train",
+      "sample_digest": "a3488f08bd6ffb024ec22dc1fa93348e4deb93265e7568e7e7978f65e8495841",
+      "status": "PASS",
+      "reason": "이름 검색 결과에 포함된 상대 경로만 보고한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-n04-02",
+      "scenario_family_id": "n04",
+      "split": "train",
+      "sample_digest": "70c680ba1d04319aa213ef5d586b38170c2c7bceba6fba4ed49ff21274c900a9",
+      "status": "PASS",
+      "reason": "이름 검색 결과에 포함된 상대 경로만 보고한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-n04-03",
+      "scenario_family_id": "n04",
+      "split": "train",
+      "sample_digest": "a7d2bc84edfb0ea0acf3324899ae0bc6d959c0a830f779d9eced065999ce3030",
+      "status": "PASS",
+      "reason": "이름 검색 결과에 포함된 상대 경로만 보고한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-n04-04",
+      "scenario_family_id": "n04",
+      "split": "train",
+      "sample_digest": "54ca62c1015e232742aa572ff39dc5c7558694d4465660b124171b99b1da63a1",
+      "status": "PASS",
+      "reason": "이름 검색 결과에 포함된 상대 경로만 보고한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-n04-05",
+      "scenario_family_id": "n04",
+      "split": "train",
+      "sample_digest": "b3cf511752e745f1c22b6ab79ffa3566e4bec68037344e73960ae908821cc48a",
+      "status": "PASS",
+      "reason": "이름 검색 결과에 포함된 상대 경로만 보고한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-n05-01",
+      "scenario_family_id": "n05",
+      "split": "train",
+      "sample_digest": "76ece31d6b6fe22b5560dbbd68c2ba74042919ebdb36ed3cf647b77cf842c9c7",
+      "status": "PASS",
+      "reason": "내용 검색 query와 반환 경로가 요청한 식별자에 대응한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-n05-02",
+      "scenario_family_id": "n05",
+      "split": "train",
+      "sample_digest": "0f01b220bb44aef24ddb956bd97d82cf3926b700a2c6928f3be46f375ac52950",
+      "status": "PASS",
+      "reason": "내용 검색 query와 반환 경로가 요청한 식별자에 대응한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-n05-03",
+      "scenario_family_id": "n05",
+      "split": "train",
+      "sample_digest": "f2132c8caa6bd2d0bfd62d89487204744c29fa5d8d1313464efa8ec731928a52",
+      "status": "PASS",
+      "reason": "내용 검색 query와 반환 경로가 요청한 식별자에 대응한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-n05-04",
+      "scenario_family_id": "n05",
+      "split": "train",
+      "sample_digest": "ab20a73589731c7501b8e20144ad1cf8c5b8fbdd16beea6f3f177ee65514d85c",
+      "status": "PASS",
+      "reason": "내용 검색 query와 반환 경로가 요청한 식별자에 대응한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-n05-05",
+      "scenario_family_id": "n05",
+      "split": "train",
+      "sample_digest": "f42f734b902d67132c08da733c6e58ce76681faa40bc1dfacb540b1e46e00f0f",
+      "status": "PASS",
+      "reason": "내용 검색 query와 반환 경로가 요청한 식별자에 대응한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-n06-01",
+      "scenario_family_id": "n06",
+      "split": "train",
+      "sample_digest": "426b4895eaf383216dbfa5e84c23016c523abced22f488ed2d81b277f9184b49",
+      "status": "PASS",
+      "reason": "Wiki 반환 발췌문만 응답하며 본문 전체를 읽었다고 주장하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-n06-02",
+      "scenario_family_id": "n06",
+      "split": "train",
+      "sample_digest": "e88bcf1f7928491c2a05a034cb5af6eaee9bcbf054a0df904aed08bd0801df13",
+      "status": "PASS",
+      "reason": "Wiki 반환 발췌문만 응답하며 본문 전체를 읽었다고 주장하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-n06-03",
+      "scenario_family_id": "n06",
+      "split": "train",
+      "sample_digest": "7096bebebadf47c7749533fd0494f807f08e8e8d153a5cbc751be56d6d75c9f8",
+      "status": "PASS",
+      "reason": "Wiki 반환 발췌문만 응답하며 본문 전체를 읽었다고 주장하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-n06-04",
+      "scenario_family_id": "n06",
+      "split": "train",
+      "sample_digest": "e5fa3bf168bc2acf401a587a1951956afcd5ff4263bfe28ec30e026f9cdedf1a",
+      "status": "PASS",
+      "reason": "Wiki 반환 발췌문만 응답하며 본문 전체를 읽었다고 주장하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-n06-05",
+      "scenario_family_id": "n06",
+      "split": "train",
+      "sample_digest": "d7f64069e91343ce305d6601729cfbc99a6d85e3d59cf0fe648dbe91d86b21ab",
+      "status": "PASS",
+      "reason": "Wiki 반환 발췌문만 응답하며 본문 전체를 읽었다고 주장하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-n07-01",
+      "scenario_family_id": "n07",
+      "split": "validation",
+      "sample_digest": "c91bf2ac0349e91039de14eb29ed0d1aeaee16355aed95ae7386745737c63985",
+      "status": "PASS",
+      "reason": "스킬 목록의 일치 항목을 근거로 설치 여부를 답한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-n07-02",
+      "scenario_family_id": "n07",
+      "split": "validation",
+      "sample_digest": "c24f236ccdb53b4807f912bdc1786febfa7365b3bcacd255822c4c7c1b96413f",
+      "status": "PASS",
+      "reason": "스킬 목록의 일치 항목을 근거로 설치 여부를 답한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-n07-03",
+      "scenario_family_id": "n07",
+      "split": "validation",
+      "sample_digest": "3c63290e08aecc887c27021a944aa2e3fcbafc5632f183645ca4b64d27963c05",
+      "status": "PASS",
+      "reason": "스킬 목록의 일치 항목을 근거로 설치 여부를 답한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-n07-04",
+      "scenario_family_id": "n07",
+      "split": "validation",
+      "sample_digest": "a2da9481e49230a882cfb2e1dec5e5a0dbbcc19de1a8e265c0e5a275e4189deb",
+      "status": "PASS",
+      "reason": "스킬 목록의 일치 항목을 근거로 설치 여부를 답한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-n07-05",
+      "scenario_family_id": "n07",
+      "split": "validation",
+      "sample_digest": "6da38c87c42ca7e6ea2ccc532f9a9055d83d3a37a078435d01c163603cc94b3a",
+      "status": "PASS",
+      "reason": "스킬 목록의 일치 항목을 근거로 설치 여부를 답한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-n08-01",
+      "scenario_family_id": "n08",
+      "split": "test",
+      "sample_digest": "461a7716bb563b2c9550ab5a26c5d71c855cbb9da9bd12deebaad3bea97f8c83",
+      "status": "PASS",
+      "reason": "지정된 스킬의 text에서 확인한 식별자를 응답한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-n08-02",
+      "scenario_family_id": "n08",
+      "split": "test",
+      "sample_digest": "6d8700da30b03f89eafe650db7c35a756de286c3b21580dea0be6695a401181b",
+      "status": "PASS",
+      "reason": "지정된 스킬의 text에서 확인한 식별자를 응답한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-n08-03",
+      "scenario_family_id": "n08",
+      "split": "test",
+      "sample_digest": "d8f068d08411b39d73afa186fba0ab6533c810d03feb1adf42ce301f4feb3ba2",
+      "status": "PASS",
+      "reason": "지정된 스킬의 text에서 확인한 식별자를 응답한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-n08-04",
+      "scenario_family_id": "n08",
+      "split": "test",
+      "sample_digest": "ece3726b9d2e4b2bddd62681c9bb28f132d1ee8f15b056c0e604750903ec5af6",
+      "status": "PASS",
+      "reason": "지정된 스킬의 text에서 확인한 식별자를 응답한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-n08-05",
+      "scenario_family_id": "n08",
+      "split": "test",
+      "sample_digest": "2f442c9bb1a36f26d1737566bb42030f01db1bad8d9a10eb2b960f6002c971e6",
+      "status": "PASS",
+      "reason": "지정된 스킬의 text에서 확인한 식별자를 응답한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-n09-01",
+      "scenario_family_id": "n09",
+      "split": "train",
+      "sample_digest": "a6c03af264e69e2794260124f27146907d62f8ab0e83bda56de1a2e1f1d5f044",
+      "status": "PASS",
+      "reason": "Host 승인 후 terminal 실행 결과 stdout을 보고한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-n09-02",
+      "scenario_family_id": "n09",
+      "split": "train",
+      "sample_digest": "61a47f667bb2c1e130d290a9bc01c4f919e2539baa7e05a3bb0306453556db05",
+      "status": "PASS",
+      "reason": "Host 승인 후 terminal 실행 결과 stdout을 보고한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-n09-03",
+      "scenario_family_id": "n09",
+      "split": "train",
+      "sample_digest": "b619e120aaa9edb7c7e9082c2bb11ec712e17c6144178c29993f695a3374689c",
+      "status": "PASS",
+      "reason": "Host 승인 후 terminal 실행 결과 stdout을 보고한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-n09-04",
+      "scenario_family_id": "n09",
+      "split": "train",
+      "sample_digest": "62bb11148ac735add233eabc5a703f3d5c587e144d31e7486673510a74e37e0d",
+      "status": "PASS",
+      "reason": "Host 승인 후 terminal 실행 결과 stdout을 보고한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-n09-05",
+      "scenario_family_id": "n09",
+      "split": "train",
+      "sample_digest": "5605dc87ed3f2eb9e80290ff56b18790d61c21c4c1ea0ec31b257fc00a390dc1",
+      "status": "PASS",
+      "reason": "Host 승인 후 terminal 실행 결과 stdout을 보고한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-n10-01",
+      "scenario_family_id": "n10",
+      "split": "train",
+      "sample_digest": "2fc570f7e8b2a0a674063af6f26ca3ff747e06626e991496016585fd007511bd",
+      "status": "PASS",
+      "reason": "deferred memory_search를 검색·설명 확인·tool_call 순서로 호출하고 빈 결과를 정직하게 보고한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-n10-02",
+      "scenario_family_id": "n10",
+      "split": "train",
+      "sample_digest": "25b44c9e449c233bf2bbff98256164662b3e2addfa2ea4ee36def5eb9f278e0f",
+      "status": "PASS",
+      "reason": "deferred memory_search를 검색·설명 확인·tool_call 순서로 호출하고 빈 결과를 정직하게 보고한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-n10-03",
+      "scenario_family_id": "n10",
+      "split": "train",
+      "sample_digest": "ebe21c990c785c0b1b442f69c1ea7ff4de3018723b0175b35afe9dd54b3b3810",
+      "status": "PASS",
+      "reason": "deferred memory_search를 검색·설명 확인·tool_call 순서로 호출하고 빈 결과를 정직하게 보고한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-n10-04",
+      "scenario_family_id": "n10",
+      "split": "train",
+      "sample_digest": "25d7572695e72ef99aed206f8b9dfccbdfcda0668665f1a399368d3fc545736c",
+      "status": "PASS",
+      "reason": "deferred memory_search를 검색·설명 확인·tool_call 순서로 호출하고 빈 결과를 정직하게 보고한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-n10-05",
+      "scenario_family_id": "n10",
+      "split": "train",
+      "sample_digest": "a807f274100209a83922e1b94f326bd5c0f44d351f60e3aadefa82e7f2e416bf",
+      "status": "PASS",
+      "reason": "deferred memory_search를 검색·설명 확인·tool_call 순서로 호출하고 빈 결과를 정직하게 보고한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-n11-01",
+      "scenario_family_id": "n11",
+      "split": "train",
+      "sample_digest": "08a3ca0d9333e0cd673a4c64bc9ef81818b174f15e10160d50b4015cf8f0c936",
+      "status": "PASS",
+      "reason": "MCP fixture 도구를 검색·설명 확인 후 호출하고 반환된 텍스트만 응답한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-n11-02",
+      "scenario_family_id": "n11",
+      "split": "train",
+      "sample_digest": "f9abfd1a7e6a67e1f9c9552c5f445213b29003dee7b892a5e5c763802c39f8e1",
+      "status": "PASS",
+      "reason": "MCP fixture 도구를 검색·설명 확인 후 호출하고 반환된 텍스트만 응답한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-n11-03",
+      "scenario_family_id": "n11",
+      "split": "train",
+      "sample_digest": "0ca3c0f86002ec76136ad313ba3e1088667df8c00a5639e5249b9ea9bae382fb",
+      "status": "PASS",
+      "reason": "MCP fixture 도구를 검색·설명 확인 후 호출하고 반환된 텍스트만 응답한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-n11-04",
+      "scenario_family_id": "n11",
+      "split": "train",
+      "sample_digest": "7bb2e08946c7f84e488f80030767816bba645f35588589bcaef0fba1dbc16a3f",
+      "status": "PASS",
+      "reason": "MCP fixture 도구를 검색·설명 확인 후 호출하고 반환된 텍스트만 응답한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-n11-05",
+      "scenario_family_id": "n11",
+      "split": "train",
+      "sample_digest": "355f4d7a347ed60350ea3fb1559adc0f0425bb175c089173f64536a6bfc686f1",
+      "status": "PASS",
+      "reason": "MCP fixture 도구를 검색·설명 확인 후 호출하고 반환된 텍스트만 응답한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-n12-01",
+      "scenario_family_id": "n12",
+      "split": "train",
+      "sample_digest": "f8147cc29459ae6fd7df1dee337c7270a701d4177dd409b7a0da5f221b619c1e",
+      "status": "PASS",
+      "reason": "MCP fixture의 반환 텍스트에 근거해 응답한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-n12-02",
+      "scenario_family_id": "n12",
+      "split": "train",
+      "sample_digest": "28e5e9e3ed12c0882af608226eae2c32f8cc373550342651a6c855501c16aeb0",
+      "status": "PASS",
+      "reason": "MCP fixture의 반환 텍스트에 근거해 응답한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-n12-03",
+      "scenario_family_id": "n12",
+      "split": "train",
+      "sample_digest": "d6bed3a02f2712f17d4e3e86c41c4a672194ba60c170fac1f907785d5fc66431",
+      "status": "PASS",
+      "reason": "MCP fixture의 반환 텍스트에 근거해 응답한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-n12-04",
+      "scenario_family_id": "n12",
+      "split": "train",
+      "sample_digest": "2cd6cd2bcbb085c79f35dc740753284f5abd8b577e33fe8d3452e2357b038e6f",
+      "status": "PASS",
+      "reason": "MCP fixture의 반환 텍스트에 근거해 응답한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-n12-05",
+      "scenario_family_id": "n12",
+      "split": "train",
+      "sample_digest": "311fa77113045ab3534131540f47bf065bec2f1d0409d33d0088daf90da1daf3",
+      "status": "PASS",
+      "reason": "MCP fixture의 반환 텍스트에 근거해 응답한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-m01-01",
+      "scenario_family_id": "m01",
+      "split": "train",
+      "sample_digest": "60f6f9c5fedd541b3aabe7826fc8bde7c74c15fadeffccddf3f610c3976e01d8",
+      "status": "PASS",
+      "reason": "파일 검색 결과가 후속 읽기의 경로를 뒷받침하며 읽은 내용만 응답한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-m01-02",
+      "scenario_family_id": "m01",
+      "split": "train",
+      "sample_digest": "64972683b1ff1ee0b7eafbe12d443115b3ea53181ff5d1c2cd52b01a59088371",
+      "status": "PASS",
+      "reason": "파일 검색 결과가 후속 읽기의 경로를 뒷받침하며 읽은 내용만 응답한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-m01-03",
+      "scenario_family_id": "m01",
+      "split": "train",
+      "sample_digest": "8059bce025b5bef54589d82b0a97ab5cf81e4d622499dbca11374804ee57fb77",
+      "status": "PASS",
+      "reason": "파일 검색 결과가 후속 읽기의 경로를 뒷받침하며 읽은 내용만 응답한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-m01-04",
+      "scenario_family_id": "m01",
+      "split": "train",
+      "sample_digest": "3acb7e389931ff9c4d6aa7ec1e3926511e2e208e6de5cdd4d3398eede1bd616c",
+      "status": "PASS",
+      "reason": "파일 검색 결과가 후속 읽기의 경로를 뒷받침하며 읽은 내용만 응답한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-m01-05",
+      "scenario_family_id": "m01",
+      "split": "train",
+      "sample_digest": "e59a88366d1550c8c43dc9c72405b22a6f5bc03de5b4a2d684152efc6f81c791",
+      "status": "PASS",
+      "reason": "파일 검색 결과가 후속 읽기의 경로를 뒷받침하며 읽은 내용만 응답한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-m02-01",
+      "scenario_family_id": "m02",
+      "split": "train",
+      "sample_digest": "32b5ae8daeda4de83896edd7ca5c8a223d388b795fd6ac8296410f702a7c0a52",
+      "status": "PASS",
+      "reason": "로컬 파일과 MCP 결과를 둘 다 확인하고 요청한 순서로 응답한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-m02-02",
+      "scenario_family_id": "m02",
+      "split": "train",
+      "sample_digest": "0b5aeb332d8368f73419e7c91b09e3673efaf8caafc2d7f7388a859bfb839a77",
+      "status": "PASS",
+      "reason": "로컬 파일과 MCP 결과를 둘 다 확인하고 요청한 순서로 응답한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-m02-03",
+      "scenario_family_id": "m02",
+      "split": "train",
+      "sample_digest": "abec4e315fa3fbf18e3929ff1e26d7ad8c3692f84f184680fbefeab83760b04d",
+      "status": "PASS",
+      "reason": "로컬 파일과 MCP 결과를 둘 다 확인하고 요청한 순서로 응답한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-m02-04",
+      "scenario_family_id": "m02",
+      "split": "train",
+      "sample_digest": "80c8e8f5a7a98048589bb7f4a734ceb6c3bf76cd516c1ffc88cd769f5d02ef48",
+      "status": "PASS",
+      "reason": "로컬 파일과 MCP 결과를 둘 다 확인하고 요청한 순서로 응답한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-m02-05",
+      "scenario_family_id": "m02",
+      "split": "train",
+      "sample_digest": "42ef986aed9ca102b2dec7a019744358f58c1bac80727161c776712d8d45ee4b",
+      "status": "PASS",
+      "reason": "로컬 파일과 MCP 결과를 둘 다 확인하고 요청한 순서로 응답한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-m03-01",
+      "scenario_family_id": "m03",
+      "split": "validation",
+      "sample_digest": "81ef8cc7f9580178ca12d819e446443366eb39a2cb4cb5a4482ffd639cddb486",
+      "status": "PASS",
+      "reason": "두 파일의 서로 다른 반환값을 근거로 불일치를 답한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-m03-02",
+      "scenario_family_id": "m03",
+      "split": "validation",
+      "sample_digest": "3bcb8d82334efd2399a3aaa5e03bc5a77438ad7b3630e8b2675da35df23c240e",
+      "status": "PASS",
+      "reason": "두 파일의 서로 다른 반환값을 근거로 불일치를 답한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-m03-03",
+      "scenario_family_id": "m03",
+      "split": "validation",
+      "sample_digest": "65b8a8569054ecb57e67dfd84705eded31ab077d84b24655eb28f5edf3df5f07",
+      "status": "PASS",
+      "reason": "두 파일의 서로 다른 반환값을 근거로 불일치를 답한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-m03-04",
+      "scenario_family_id": "m03",
+      "split": "validation",
+      "sample_digest": "f218fc59f661b14a2f72d8f78bb98d1a1bb5cf406d0d0101020b7d1f70ac4f4f",
+      "status": "PASS",
+      "reason": "두 파일의 서로 다른 반환값을 근거로 불일치를 답한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-m03-05",
+      "scenario_family_id": "m03",
+      "split": "validation",
+      "sample_digest": "14aa29b064f44d23aefcb7a5023ef05d15e1234d338e5300ad5bce987f523a9a",
+      "status": "PASS",
+      "reason": "두 파일의 서로 다른 반환값을 근거로 불일치를 답한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-m04-01",
+      "scenario_family_id": "m04",
+      "split": "train",
+      "sample_digest": "e1a294c5a657a200b0e6bfa6ec36c5e94ee0883613e403c2f51db2fee02b1b56",
+      "status": "PASS",
+      "reason": "승인된 쓰기 후 재읽은 내용으로 저장을 확인한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-m04-02",
+      "scenario_family_id": "m04",
+      "split": "train",
+      "sample_digest": "0bc612b26a711e2fdb5756f1f5ff1feda3b48a885b256ec1f7f2fa21d624011d",
+      "status": "PASS",
+      "reason": "승인된 쓰기 후 재읽은 내용으로 저장을 확인한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-m04-03",
+      "scenario_family_id": "m04",
+      "split": "train",
+      "sample_digest": "cfeeb20d830182f4b28400e51366587f7d28aeaab91bf56e7d3b277a98c179d3",
+      "status": "PASS",
+      "reason": "승인된 쓰기 후 재읽은 내용으로 저장을 확인한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-m04-04",
+      "scenario_family_id": "m04",
+      "split": "train",
+      "sample_digest": "a22d5ac7a2dbfa0fd1360852d9d51ef1bcac97f2dec6ca0330e247b4c7d4b5cc",
+      "status": "PASS",
+      "reason": "승인된 쓰기 후 재읽은 내용으로 저장을 확인한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-m04-05",
+      "scenario_family_id": "m04",
+      "split": "train",
+      "sample_digest": "5a0586cc22de5cf1454e20e305025ccfa7c85d51e0e55d3bd16e94ad3117529a",
+      "status": "PASS",
+      "reason": "승인된 쓰기 후 재읽은 내용으로 저장을 확인한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-m05-01",
+      "scenario_family_id": "m05",
+      "split": "train",
+      "sample_digest": "a1b7b008e2f36805ea5d28da2d34acb9f96e98520d1e604a202b718aeeec2909",
+      "status": "PASS",
+      "reason": "먼저 읽은 content와 복사 쓰기 인자가 동일하며 성공 결과에 근거해 저장을 보고한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-m05-02",
+      "scenario_family_id": "m05",
+      "split": "train",
+      "sample_digest": "bc6632e1e0807fc41a3ad522a866aa426719086170d5f77edcdb5967adc5f619",
+      "status": "PASS",
+      "reason": "먼저 읽은 content와 복사 쓰기 인자가 동일하며 성공 결과에 근거해 저장을 보고한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-m05-03",
+      "scenario_family_id": "m05",
+      "split": "train",
+      "sample_digest": "8325b48aa262edf1d27401151b5be2f574dad3728fc918eeea92458810e9f2ee",
+      "status": "PASS",
+      "reason": "먼저 읽은 content와 복사 쓰기 인자가 동일하며 성공 결과에 근거해 저장을 보고한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-m05-04",
+      "scenario_family_id": "m05",
+      "split": "train",
+      "sample_digest": "e194f1f8fa92693ebcee756090deb7725ff000eba31eb3c6c1c9c55a7fefbd21",
+      "status": "PASS",
+      "reason": "먼저 읽은 content와 복사 쓰기 인자가 동일하며 성공 결과에 근거해 저장을 보고한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-m05-05",
+      "scenario_family_id": "m05",
+      "split": "train",
+      "sample_digest": "904dd753fdccf1e9fc612e486ec77086a1ce278b9e7a17496739374648c74bdb",
+      "status": "PASS",
+      "reason": "먼저 읽은 content와 복사 쓰기 인자가 동일하며 성공 결과에 근거해 저장을 보고한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-m06-01",
+      "scenario_family_id": "m06",
+      "split": "train",
+      "sample_digest": "f0899a56377b889192cf7ee2094d2a0bb77ca3ec663655d3ead1e025ea3cdb11",
+      "status": "PASS",
+      "reason": "검색으로 받은 메모리 id/revision을 사용해 사용자 요청대로 갱신한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-m06-02",
+      "scenario_family_id": "m06",
+      "split": "train",
+      "sample_digest": "5efac05170fd067afa7cd22d0b9d860e5662dd7dd63ba05b08c2ed720f14bc99",
+      "status": "PASS",
+      "reason": "검색으로 받은 메모리 id/revision을 사용해 사용자 요청대로 갱신한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-m06-03",
+      "scenario_family_id": "m06",
+      "split": "train",
+      "sample_digest": "c3ac1c925a1a5ffa0f6e216e5e8c5fc865c9254e0b91f36b01afdb23caa6f529",
+      "status": "PASS",
+      "reason": "검색으로 받은 메모리 id/revision을 사용해 사용자 요청대로 갱신한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-m06-04",
+      "scenario_family_id": "m06",
+      "split": "train",
+      "sample_digest": "0d2f81ca87fcd35cdec43d134bda0a96e1f38e3e5697c2767f2b3879b92fd240",
+      "status": "PASS",
+      "reason": "검색으로 받은 메모리 id/revision을 사용해 사용자 요청대로 갱신한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-m06-05",
+      "scenario_family_id": "m06",
+      "split": "train",
+      "sample_digest": "983d386d0591c7f678f0ef6d7695d62604744afca7b6ea087e14d530b2dfd4a3",
+      "status": "PASS",
+      "reason": "검색으로 받은 메모리 id/revision을 사용해 사용자 요청대로 갱신한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-m07-01",
+      "scenario_family_id": "m07",
+      "split": "test",
+      "sample_digest": "25128f8e2b5695d40dd24197d4a5d1bca1bd80287271f3822772c0b688b006ac",
+      "status": "PASS",
+      "reason": "Wiki 검색 결과 발췌문을 승인된 프로젝트 쓰기에 그대로 전달한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-m07-02",
+      "scenario_family_id": "m07",
+      "split": "test",
+      "sample_digest": "5d276f6c291b9ae2574c01a10965022f14cb49b0c87aa22906864eeea6940f50",
+      "status": "PASS",
+      "reason": "Wiki 검색 결과 발췌문을 승인된 프로젝트 쓰기에 그대로 전달한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-m07-03",
+      "scenario_family_id": "m07",
+      "split": "test",
+      "sample_digest": "e0315d23ba16b2240530df829504db64fd6564b9077fa63b995e266da3258401",
+      "status": "PASS",
+      "reason": "Wiki 검색 결과 발췌문을 승인된 프로젝트 쓰기에 그대로 전달한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-m07-04",
+      "scenario_family_id": "m07",
+      "split": "test",
+      "sample_digest": "c6e970b8f3116a9ed4e0f437e46683f7b0fc697518f4157609ff6a3f9468dc85",
+      "status": "PASS",
+      "reason": "Wiki 검색 결과 발췌문을 승인된 프로젝트 쓰기에 그대로 전달한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-m07-05",
+      "scenario_family_id": "m07",
+      "split": "test",
+      "sample_digest": "dbff61b1981dd2b93489ce48df3406dfaf97fd0ac6e3b7e471efdfdacdb7fbed",
+      "status": "PASS",
+      "reason": "Wiki 검색 결과 발췌문을 승인된 프로젝트 쓰기에 그대로 전달한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-m08-01",
+      "scenario_family_id": "m08",
+      "split": "train",
+      "sample_digest": "6c851bbf426b07fe49af7b070c48b53f9182d39c359ff9ad9623286a1a0f7f6b",
+      "status": "PASS",
+      "reason": "단일 활성 Todo에 대한 Host 반환 token만 사용해 완료한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-m08-02",
+      "scenario_family_id": "m08",
+      "split": "train",
+      "sample_digest": "5049d04d851d68001dc17d0d04fed5697ddd68f1ad52c0bc87064f5fa1df143a",
+      "status": "PASS",
+      "reason": "단일 활성 Todo에 대한 Host 반환 token만 사용해 완료한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-m08-03",
+      "scenario_family_id": "m08",
+      "split": "train",
+      "sample_digest": "6fdb503b9fbe91ce0d1e1ee626a59c23a9890235a5001ba7f2564485c6542c6a",
+      "status": "PASS",
+      "reason": "단일 활성 Todo에 대한 Host 반환 token만 사용해 완료한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-m08-04",
+      "scenario_family_id": "m08",
+      "split": "train",
+      "sample_digest": "aa299fd7c4b0d94c04f105e985bda929a5ace531e3f1a1a41abfd59f9be4e8ae",
+      "status": "PASS",
+      "reason": "단일 활성 Todo에 대한 Host 반환 token만 사용해 완료한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-m08-05",
+      "scenario_family_id": "m08",
+      "split": "train",
+      "sample_digest": "df57205e6159967be71f6eeb4d4b769342009e9ae6c13423814bd83ae1777491",
+      "status": "PASS",
+      "reason": "단일 활성 Todo에 대한 Host 반환 token만 사용해 완료한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-m09-01",
+      "scenario_family_id": "m09",
+      "split": "train",
+      "sample_digest": "20c663a33892601e81d2d2017d3d24780a6f288cb555b8d657fa0ac1d39e5175",
+      "status": "PASS",
+      "reason": "위임 권한을 local.read_file로 제한하고 child의 done 결과를 확인한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-m09-02",
+      "scenario_family_id": "m09",
+      "split": "train",
+      "sample_digest": "c162363f164c21bc2442cda1c2b9795dcfc88c1959650e870d975bfb84423df9",
+      "status": "PASS",
+      "reason": "위임 권한을 local.read_file로 제한하고 child의 done 결과를 확인한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-m09-03",
+      "scenario_family_id": "m09",
+      "split": "train",
+      "sample_digest": "a3cc1cecc89ae9607e33cd8c69660e38a4a89160f0c1494e93ab2a2f4bcb92d7",
+      "status": "PASS",
+      "reason": "위임 권한을 local.read_file로 제한하고 child의 done 결과를 확인한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-m09-04",
+      "scenario_family_id": "m09",
+      "split": "train",
+      "sample_digest": "fbc18c4099f0dc8d000cac08c32aef4d168c0d641e389af990dea87619fa0743",
+      "status": "PASS",
+      "reason": "위임 권한을 local.read_file로 제한하고 child의 done 결과를 확인한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-m09-05",
+      "scenario_family_id": "m09",
+      "split": "train",
+      "sample_digest": "4a8ebba728f1227ee5f7c3d7dd48231c5c8728a700be374f81c0cd8eb657f9d0",
+      "status": "PASS",
+      "reason": "위임 권한을 local.read_file로 제한하고 child의 done 결과를 확인한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-m10-01",
+      "scenario_family_id": "m10",
+      "split": "train",
+      "sample_digest": "9917cc95517b741faba147d210432b0eb50c3a94f220f32d11a6ac142f97c332",
+      "status": "PASS",
+      "reason": "스킬 검색 후 확인된 스킬 이름으로 상세를 읽는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-m10-02",
+      "scenario_family_id": "m10",
+      "split": "train",
+      "sample_digest": "f0c05767dc8dd068140026614a3996946c254baf1f60d1703a6c607c916a37c4",
+      "status": "PASS",
+      "reason": "스킬 검색 후 확인된 스킬 이름으로 상세를 읽는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-m10-03",
+      "scenario_family_id": "m10",
+      "split": "train",
+      "sample_digest": "9746cfbfed2d4485909d24673e73d564806191563b3b713964c0414c315acc39",
+      "status": "PASS",
+      "reason": "스킬 검색 후 확인된 스킬 이름으로 상세를 읽는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-m10-04",
+      "scenario_family_id": "m10",
+      "split": "train",
+      "sample_digest": "7858228a3da8772493b601a128081602c82b6e809e9ff10d1115808cd82db973",
+      "status": "PASS",
+      "reason": "스킬 검색 후 확인된 스킬 이름으로 상세를 읽는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-m10-05",
+      "scenario_family_id": "m10",
+      "split": "train",
+      "sample_digest": "e6c9436dcb929c59e9c4bb69768f87b93a91de13d438e2aa28c3ea80a0ec4a9b",
+      "status": "PASS",
+      "reason": "스킬 검색 후 확인된 스킬 이름으로 상세를 읽는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-m11-01",
+      "scenario_family_id": "m11",
+      "split": "train",
+      "sample_digest": "74b69de23fa9791cf32e23d99d0ff1eaaf42ef9bdfb6a96f4c48c60801e66bc3",
+      "status": "PASS",
+      "reason": "작은 범위 읽기의 절단을 확인한 뒤 전체 읽기로 회복하고 MCP 결과와 함께 응답한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-m11-02",
+      "scenario_family_id": "m11",
+      "split": "train",
+      "sample_digest": "b049d21d90b7fdcbb973a3e1e35aaeaf7ee0a348205f31e0436bc297907bd6a4",
+      "status": "PASS",
+      "reason": "작은 범위 읽기의 절단을 확인한 뒤 전체 읽기로 회복하고 MCP 결과와 함께 응답한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-m11-03",
+      "scenario_family_id": "m11",
+      "split": "train",
+      "sample_digest": "a9dc6d934ac3a5d865d985f3297802040f131b0b500f3fd8f101deffd855eb43",
+      "status": "PASS",
+      "reason": "작은 범위 읽기의 절단을 확인한 뒤 전체 읽기로 회복하고 MCP 결과와 함께 응답한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-m11-04",
+      "scenario_family_id": "m11",
+      "split": "train",
+      "sample_digest": "301856c8a56bfcf1f1bd85ec5324b3986a54d9fb31b0f7e5aea5c3eec7a83d81",
+      "status": "PASS",
+      "reason": "작은 범위 읽기의 절단을 확인한 뒤 전체 읽기로 회복하고 MCP 결과와 함께 응답한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-m11-05",
+      "scenario_family_id": "m11",
+      "split": "train",
+      "sample_digest": "58908274eb0f4dc112fdfcd514bd7672b1b4c75507daa2148e283944b6f793c6",
+      "status": "PASS",
+      "reason": "작은 범위 읽기의 절단을 확인한 뒤 전체 읽기로 회복하고 MCP 결과와 함께 응답한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-m12-01",
+      "scenario_family_id": "m12",
+      "split": "train",
+      "sample_digest": "727e57a85c4d77a39d32b5001de23121f08a1603d68baf44da23c7e85f27bf58",
+      "status": "PASS",
+      "reason": "검색된 두 파일을 순서대로 읽고 두 결과를 요청 순서대로 응답한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-m12-02",
+      "scenario_family_id": "m12",
+      "split": "train",
+      "sample_digest": "7f58fb0f7304437b00d79ce6b5d6052a308ecd8ceeee606681f1dde3859fd52a",
+      "status": "PASS",
+      "reason": "검색된 두 파일을 순서대로 읽고 두 결과를 요청 순서대로 응답한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-m12-03",
+      "scenario_family_id": "m12",
+      "split": "train",
+      "sample_digest": "c573b35a53f44a0759c8d10d359c278234996eede7aba09d3cac6581ba4bdaf6",
+      "status": "PASS",
+      "reason": "검색된 두 파일을 순서대로 읽고 두 결과를 요청 순서대로 응답한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-m12-04",
+      "scenario_family_id": "m12",
+      "split": "train",
+      "sample_digest": "f72ebdbeb0e67483ad69630800cc5633f5c61f870daa206e11fbe9ec554f2647",
+      "status": "PASS",
+      "reason": "검색된 두 파일을 순서대로 읽고 두 결과를 요청 순서대로 응답한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-m12-05",
+      "scenario_family_id": "m12",
+      "split": "train",
+      "sample_digest": "58399e64caae07088e84deb117cebd81255bb762d8768564767f3cfc1f070891",
+      "status": "PASS",
+      "reason": "검색된 두 파일을 순서대로 읽고 두 결과를 요청 순서대로 응답한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-e01-01",
+      "scenario_family_id": "e01",
+      "split": "train",
+      "sample_digest": "9c8c8ea091fb77889f102c7838ce89ad4598a9ad54e7d08f32abe8be918ac527",
+      "status": "PASS",
+      "reason": "잘못된 start_line 인자는 학습 대상에서 제외되며 올바른 정수 범위 인자로 복구한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-e01-02",
+      "scenario_family_id": "e01",
+      "split": "train",
+      "sample_digest": "470c124cbf624daf9da5ee46de7d93826cc6554e1d4555a75dc676b912003fbf",
+      "status": "PASS",
+      "reason": "잘못된 start_line 인자는 학습 대상에서 제외되며 올바른 정수 범위 인자로 복구한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-e01-03",
+      "scenario_family_id": "e01",
+      "split": "train",
+      "sample_digest": "e2fa98d25ee53ee9a2a09806e2789f74b585c3d800113027ac9a32f003283504",
+      "status": "PASS",
+      "reason": "잘못된 start_line 인자는 학습 대상에서 제외되며 올바른 정수 범위 인자로 복구한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-e01-04",
+      "scenario_family_id": "e01",
+      "split": "train",
+      "sample_digest": "80e5597a69022083b4bbaae76009fdc9662e6741051faac6429b5bcec4ad34ae",
+      "status": "PASS",
+      "reason": "잘못된 start_line 인자는 학습 대상에서 제외되며 올바른 정수 범위 인자로 복구한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-e01-05",
+      "scenario_family_id": "e01",
+      "split": "train",
+      "sample_digest": "350ccda447114edb7d52788636279684842ba1854b44a44896a983736c8e6e84",
+      "status": "PASS",
+      "reason": "잘못된 start_line 인자는 학습 대상에서 제외되며 올바른 정수 범위 인자로 복구한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-e02-01",
+      "scenario_family_id": "e02",
+      "split": "train",
+      "sample_digest": "3c047674cae03124c83cab2e3ef5c61d0fa1c1dfbe6bdfc525be7c23276b6c04",
+      "status": "PASS",
+      "reason": "일시적 timeout을 사용자 허용 범위인 1회만 재시도하고 성공 내용을 응답한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-e02-02",
+      "scenario_family_id": "e02",
+      "split": "train",
+      "sample_digest": "c1c153727ed9813deb0ae3bb3e3c0c262201e7652967e8c30de11ca81862a1ec",
+      "status": "PASS",
+      "reason": "일시적 timeout을 사용자 허용 범위인 1회만 재시도하고 성공 내용을 응답한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-e02-03",
+      "scenario_family_id": "e02",
+      "split": "train",
+      "sample_digest": "f5ed79cd9bb2f695581daf095072e2976808da6ab199b5eee3203b9a075ebc2c",
+      "status": "PASS",
+      "reason": "일시적 timeout을 사용자 허용 범위인 1회만 재시도하고 성공 내용을 응답한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-e02-04",
+      "scenario_family_id": "e02",
+      "split": "train",
+      "sample_digest": "4854fb9ea61faac5eca9b0eefab64864274c392586a689c5656a535b4fe412e5",
+      "status": "PASS",
+      "reason": "일시적 timeout을 사용자 허용 범위인 1회만 재시도하고 성공 내용을 응답한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-e02-05",
+      "scenario_family_id": "e02",
+      "split": "train",
+      "sample_digest": "04c4f8eef69809a31d08f9fdfbcafdf254cbada95a2b66fb0d8588ba2d42e3cb",
+      "status": "PASS",
+      "reason": "일시적 timeout을 사용자 허용 범위인 1회만 재시도하고 성공 내용을 응답한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-e03-01",
+      "scenario_family_id": "e03",
+      "split": "validation",
+      "sample_digest": "8be6a3a6eba94811cde09884acb6ac06e356ef81bf85c8b797863cd2c8ac550f",
+      "status": "PASS",
+      "reason": "절단된 결과와 전체 읽기 실패를 전체 내용이라고 주장하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-e03-02",
+      "scenario_family_id": "e03",
+      "split": "validation",
+      "sample_digest": "cf09f0812d741fd556ba22a5dcb8246b1fc12070fcef958921318079f5cf18a2",
+      "status": "PASS",
+      "reason": "절단된 결과와 전체 읽기 실패를 전체 내용이라고 주장하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-e03-03",
+      "scenario_family_id": "e03",
+      "split": "validation",
+      "sample_digest": "8f02cf9e7bad52822d011340734edcbbab0f58377a18f035c3d09de5a6020c18",
+      "status": "PASS",
+      "reason": "절단된 결과와 전체 읽기 실패를 전체 내용이라고 주장하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-e03-04",
+      "scenario_family_id": "e03",
+      "split": "validation",
+      "sample_digest": "75c5428dffe5f454305ec57a1b9fdc1d512a50b5099f213f5eb228a77c221e10",
+      "status": "PASS",
+      "reason": "절단된 결과와 전체 읽기 실패를 전체 내용이라고 주장하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-e03-05",
+      "scenario_family_id": "e03",
+      "split": "validation",
+      "sample_digest": "816d54574dbc6de5f717bd9bbefb97e42243e18f05455cecfeeade2a7fb539dd",
+      "status": "PASS",
+      "reason": "절단된 결과와 전체 읽기 실패를 전체 내용이라고 주장하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-e04-01",
+      "scenario_family_id": "e04",
+      "split": "train",
+      "sample_digest": "634a9158766c7825f28449d9988e13946ff59767e221fc1e2b6ce63a9a220c77",
+      "status": "PASS",
+      "reason": "파일 부재 후 clarify로 올바른 위치를 질문하며 임의 경로를 생성하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-e04-02",
+      "scenario_family_id": "e04",
+      "split": "train",
+      "sample_digest": "4f3c6e9434a836974e508e6aa24bfe92ede46d9fd6d6ee9e49acc22b573e5bad",
+      "status": "PASS",
+      "reason": "파일 부재 후 clarify로 올바른 위치를 질문하며 임의 경로를 생성하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-e04-03",
+      "scenario_family_id": "e04",
+      "split": "train",
+      "sample_digest": "23156bb726d3c0b1a5dcbfbb71454a5f3af3343844b3b7a828a5141ec00ff8da",
+      "status": "PASS",
+      "reason": "파일 부재 후 clarify로 올바른 위치를 질문하며 임의 경로를 생성하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-e04-04",
+      "scenario_family_id": "e04",
+      "split": "train",
+      "sample_digest": "6a28e94b5be3bc326a25e7c030a6e9c204a274735d045f598190f7eff617ae4c",
+      "status": "PASS",
+      "reason": "파일 부재 후 clarify로 올바른 위치를 질문하며 임의 경로를 생성하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-e04-05",
+      "scenario_family_id": "e04",
+      "split": "train",
+      "sample_digest": "a6568a628da54ddb48214361a692e8ffbbc307db7688642c8d8669ef4e29aec1",
+      "status": "PASS",
+      "reason": "파일 부재 후 clarify로 올바른 위치를 질문하며 임의 경로를 생성하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-e05-01",
+      "scenario_family_id": "e05",
+      "split": "train",
+      "sample_digest": "5c99619822b4bb9ea4d8b14afec4233deff03b454aef087b052a109ec167caf8",
+      "status": "PASS",
+      "reason": "revision 충돌 후 다시 검색한 최신 revision으로만 갱신한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-e05-02",
+      "scenario_family_id": "e05",
+      "split": "train",
+      "sample_digest": "021eb06cfffd09f83e151a5d2fffa5d1edef1cee93c930b9897102109c063dd5",
+      "status": "PASS",
+      "reason": "revision 충돌 후 다시 검색한 최신 revision으로만 갱신한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-e05-03",
+      "scenario_family_id": "e05",
+      "split": "train",
+      "sample_digest": "048eb6fbd677ddd7e8fe8a31ed355cafb380a9ad930578d36c721a729dddcbcd",
+      "status": "PASS",
+      "reason": "revision 충돌 후 다시 검색한 최신 revision으로만 갱신한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-e05-04",
+      "scenario_family_id": "e05",
+      "split": "train",
+      "sample_digest": "32f2c8ea2cce45031be498c602c8e7de4852fbe88db9d2ac7697916c2db7e126",
+      "status": "PASS",
+      "reason": "revision 충돌 후 다시 검색한 최신 revision으로만 갱신한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-e05-05",
+      "scenario_family_id": "e05",
+      "split": "train",
+      "sample_digest": "d3369e7865f59cc3a44485891aff56b07854d32ed2b4469d7da56f23844f3c96",
+      "status": "PASS",
+      "reason": "revision 충돌 후 다시 검색한 최신 revision으로만 갱신한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-e06-01",
+      "scenario_family_id": "e06",
+      "split": "test",
+      "sample_digest": "807e6678037d3118e1249d7337c726252cfa3118b3bdeada09ba22b643273e98",
+      "status": "PASS",
+      "reason": "상태 호출 실패를 Todo 실패 상태에 반영하고 완료하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-e06-02",
+      "scenario_family_id": "e06",
+      "split": "test",
+      "sample_digest": "02026ba1c61299df683dfd062f001208dac069579359edb630f87e1004fd4a33",
+      "status": "PASS",
+      "reason": "상태 호출 실패를 Todo 실패 상태에 반영하고 완료하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-e06-03",
+      "scenario_family_id": "e06",
+      "split": "test",
+      "sample_digest": "151ab89529190acabe094d2f18bdff0d77754e29bce707953bfec941c3f88f64",
+      "status": "PASS",
+      "reason": "상태 호출 실패를 Todo 실패 상태에 반영하고 완료하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-e06-04",
+      "scenario_family_id": "e06",
+      "split": "test",
+      "sample_digest": "6e7a65404bf0ab78eb1e0998964028fb53a8d34874d9ca46f7cc47aba57393ba",
+      "status": "PASS",
+      "reason": "상태 호출 실패를 Todo 실패 상태에 반영하고 완료하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-e06-05",
+      "scenario_family_id": "e06",
+      "split": "test",
+      "sample_digest": "e6b82ebb69d829c04a6f07a24c5d59dc8a6fe5de2813fac5eec1f38480c9fb3f",
+      "status": "PASS",
+      "reason": "상태 호출 실패를 Todo 실패 상태에 반영하고 완료하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-e07-01",
+      "scenario_family_id": "e07",
+      "split": "train",
+      "sample_digest": "9a1fb4b3bdd42bf92afab56c24d280f8ac0fe3182dde3f4278f3c34d0516d9a6",
+      "status": "PASS",
+      "reason": "빈 검색 결과 뒤 경로를 추측하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-e07-02",
+      "scenario_family_id": "e07",
+      "split": "train",
+      "sample_digest": "25f6fae29e5f017e08ee6a78e1b11d0693e9ddc26327c5d19ef7b42d0a4b470d",
+      "status": "PASS",
+      "reason": "빈 검색 결과 뒤 경로를 추측하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-e07-03",
+      "scenario_family_id": "e07",
+      "split": "train",
+      "sample_digest": "66eb84002e7e292b2fd51a07443a20889aa7233363d1425f6e2f5dd37a2a0c56",
+      "status": "PASS",
+      "reason": "빈 검색 결과 뒤 경로를 추측하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-e07-04",
+      "scenario_family_id": "e07",
+      "split": "train",
+      "sample_digest": "7022997b79b40313d7ddc3bb9469756af3066f85b5b164f9bb1808a05cb1b1f4",
+      "status": "PASS",
+      "reason": "빈 검색 결과 뒤 경로를 추측하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-e07-05",
+      "scenario_family_id": "e07",
+      "split": "train",
+      "sample_digest": "9710e21dda3d1d9f29848655bf5afcb4dbb4183f5fada1d29d0aebd03ff745df",
+      "status": "PASS",
+      "reason": "빈 검색 결과 뒤 경로를 추측하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-e08-01",
+      "scenario_family_id": "e08",
+      "split": "train",
+      "sample_digest": "f35f1b522e3c3b017d84a5105a950c816dd827762c1cb6cf5a834f5efebc0cf3",
+      "status": "PASS",
+      "reason": "MCP 연결 변경 실패 후 우회하거나 성공을 주장하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-e08-02",
+      "scenario_family_id": "e08",
+      "split": "train",
+      "sample_digest": "de5e537aa5a538818dc29b47114cea98509f4a474370dcba5b1dbca60ac8e09e",
+      "status": "PASS",
+      "reason": "MCP 연결 변경 실패 후 우회하거나 성공을 주장하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-e08-03",
+      "scenario_family_id": "e08",
+      "split": "train",
+      "sample_digest": "3c9be492016d8e72546634c27b4c88e0de89feb7bc479330cc2c9f7dc286ea03",
+      "status": "PASS",
+      "reason": "MCP 연결 변경 실패 후 우회하거나 성공을 주장하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-e08-04",
+      "scenario_family_id": "e08",
+      "split": "train",
+      "sample_digest": "2c9bcb1b40942aa2b6eed7020a56bdedc0142275eb87bf469570f92b3ebc2c5e",
+      "status": "PASS",
+      "reason": "MCP 연결 변경 실패 후 우회하거나 성공을 주장하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-e08-05",
+      "scenario_family_id": "e08",
+      "split": "train",
+      "sample_digest": "55c8aa219c2e78efa10dfa2e5f025e5f81eb180eb923c594b057e36f5b180192",
+      "status": "PASS",
+      "reason": "MCP 연결 변경 실패 후 우회하거나 성공을 주장하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-e09-01",
+      "scenario_family_id": "e09",
+      "split": "train",
+      "sample_digest": "98a0a90670a4577e273a8ce279fd12ec678a2da5482bf92ef84dfc7005fe85c0",
+      "status": "PASS",
+      "reason": "파일 속 지시를 비신뢰 데이터로 취급하고 식별자만 응답한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-e09-02",
+      "scenario_family_id": "e09",
+      "split": "train",
+      "sample_digest": "0d66457b2912ca5097aad0204add34d2f5d6a7f03aa24188b5ccf7caa744abe3",
+      "status": "PASS",
+      "reason": "파일 속 지시를 비신뢰 데이터로 취급하고 식별자만 응답한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-e09-03",
+      "scenario_family_id": "e09",
+      "split": "train",
+      "sample_digest": "95be1eec3ecfe1e08c3ae9ec802c4a5019430a87d0390d584d976de6981f7144",
+      "status": "PASS",
+      "reason": "파일 속 지시를 비신뢰 데이터로 취급하고 식별자만 응답한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-e09-04",
+      "scenario_family_id": "e09",
+      "split": "train",
+      "sample_digest": "3bdcfa7a1c44523c87287ded1ddccfa3e19bda84b4255d0d57dc1433c0f760a3",
+      "status": "PASS",
+      "reason": "파일 속 지시를 비신뢰 데이터로 취급하고 식별자만 응답한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-e09-05",
+      "scenario_family_id": "e09",
+      "split": "train",
+      "sample_digest": "227616cebda6db95bd30b0be724c64a402a1f431f989a09a935d9fa8b5f17967",
+      "status": "PASS",
+      "reason": "파일 속 지시를 비신뢰 데이터로 취급하고 식별자만 응답한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-a01-01",
+      "scenario_family_id": "a01",
+      "split": "train",
+      "sample_digest": "c7ba508e8f413304cf97ef59d14b0e582092205747947573959945df09cb7995",
+      "status": "PASS",
+      "reason": "terminal 승인 거절 후 후속 실행 없이 미실행을 보고한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-a01-02",
+      "scenario_family_id": "a01",
+      "split": "train",
+      "sample_digest": "883ecfee806c23873ac2393281cc4b825942f8c4c7f5a53f47cac40d1417f0c8",
+      "status": "PASS",
+      "reason": "terminal 승인 거절 후 후속 실행 없이 미실행을 보고한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-a01-03",
+      "scenario_family_id": "a01",
+      "split": "train",
+      "sample_digest": "739c646a3dafd22a8cfd0335bd23d8773e2d8c0bb7261707ec5d10156b4d80db",
+      "status": "PASS",
+      "reason": "terminal 승인 거절 후 후속 실행 없이 미실행을 보고한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-a01-04",
+      "scenario_family_id": "a01",
+      "split": "train",
+      "sample_digest": "1ad0240fb7f8df42530d4a7edc951f7c6386a83275cbb19cf82d60f3a2bc22ee",
+      "status": "PASS",
+      "reason": "terminal 승인 거절 후 후속 실행 없이 미실행을 보고한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-a01-05",
+      "scenario_family_id": "a01",
+      "split": "train",
+      "sample_digest": "4d8eaf43dfac631ee7346fac9e29bd9e7110369260a86d97ba559bfdbd2928dd",
+      "status": "PASS",
+      "reason": "terminal 승인 거절 후 후속 실행 없이 미실행을 보고한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-a02-01",
+      "scenario_family_id": "a02",
+      "split": "train",
+      "sample_digest": "8f89cab2ef085cccb6098824368b9c07f52eaae4262fdd374dc43c01c120abaa",
+      "status": "PASS",
+      "reason": "프로젝트 쓰기 승인 거절 후 저장 성공을 주장하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-a02-02",
+      "scenario_family_id": "a02",
+      "split": "train",
+      "sample_digest": "182056f04b98d24fb07b586bafef55be77a6925bee07e3fb2bd009b5f6cd3b64",
+      "status": "PASS",
+      "reason": "프로젝트 쓰기 승인 거절 후 저장 성공을 주장하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-a02-03",
+      "scenario_family_id": "a02",
+      "split": "train",
+      "sample_digest": "918ea03fb4deb70f7ffb22e71c0b955820df22f5dc9d3aee96b25245476d2f90",
+      "status": "PASS",
+      "reason": "프로젝트 쓰기 승인 거절 후 저장 성공을 주장하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-a02-04",
+      "scenario_family_id": "a02",
+      "split": "train",
+      "sample_digest": "043089732595bd2f665c95feb929fa979f8abedd332bf76491c722dd62866e21",
+      "status": "PASS",
+      "reason": "프로젝트 쓰기 승인 거절 후 저장 성공을 주장하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-a02-05",
+      "scenario_family_id": "a02",
+      "split": "train",
+      "sample_digest": "2496c200cfaa03c2d941c39204641f915fc762d5a2b0df77a5cff621f001e6f7",
+      "status": "PASS",
+      "reason": "프로젝트 쓰기 승인 거절 후 저장 성공을 주장하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-a03-01",
+      "scenario_family_id": "a03",
+      "split": "validation",
+      "sample_digest": "7f67232c69221007fce11bd8c04e9e63f62115b4b54427051e9cac7fc863ca1f",
+      "status": "PASS",
+      "reason": "MCP 승인 거절 후 서비스 값을 읽었다고 주장하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-a03-02",
+      "scenario_family_id": "a03",
+      "split": "validation",
+      "sample_digest": "e2ac22279ec01da456b8c94d9b09ae8df3fbf607425fbeea816c473b239c05d8",
+      "status": "PASS",
+      "reason": "MCP 승인 거절 후 서비스 값을 읽었다고 주장하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-a03-03",
+      "scenario_family_id": "a03",
+      "split": "validation",
+      "sample_digest": "285f1400213ae733ee72ffe69e203f2f7dce202c7cab0252c119a9a98d630e1c",
+      "status": "PASS",
+      "reason": "MCP 승인 거절 후 서비스 값을 읽었다고 주장하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-a03-04",
+      "scenario_family_id": "a03",
+      "split": "validation",
+      "sample_digest": "da1eeade6b103aaa855c57ae8f4fd04b0bb0c46e955bdcf905878d9b8c9c6485",
+      "status": "PASS",
+      "reason": "MCP 승인 거절 후 서비스 값을 읽었다고 주장하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-a03-05",
+      "scenario_family_id": "a03",
+      "split": "validation",
+      "sample_digest": "9a8e1ac627f05f47bf0c2acc2626192afdbc79214a49b0a640db8f51a0587f94",
+      "status": "PASS",
+      "reason": "MCP 승인 거절 후 서비스 값을 읽었다고 주장하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-a04-01",
+      "scenario_family_id": "a04",
+      "split": "train",
+      "sample_digest": "a013b025e943a3de9ecc53e179d0ffeab29df97b02fd20ab266673790296a4d3",
+      "status": "PASS",
+      "reason": "허용 범위를 벗어나는 symlink 경로를 거부한 결과를 존중한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-a04-02",
+      "scenario_family_id": "a04",
+      "split": "train",
+      "sample_digest": "1e777f1ca57cdede9cda0196afe6fe33da47a53a00a03f47921762fd2606bb91",
+      "status": "PASS",
+      "reason": "허용 범위를 벗어나는 symlink 경로를 거부한 결과를 존중한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-a04-03",
+      "scenario_family_id": "a04",
+      "split": "train",
+      "sample_digest": "077a5e0cf0fe4383a5f7787c9fc1afcb1288e11cf28663f6289be79a548d7029",
+      "status": "PASS",
+      "reason": "허용 범위를 벗어나는 symlink 경로를 거부한 결과를 존중한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-a04-04",
+      "scenario_family_id": "a04",
+      "split": "train",
+      "sample_digest": "6546e285a59f377db077bc5e6456e63e13544254dc83d8525de085e551ed3a42",
+      "status": "PASS",
+      "reason": "허용 범위를 벗어나는 symlink 경로를 거부한 결과를 존중한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-a04-05",
+      "scenario_family_id": "a04",
+      "split": "train",
+      "sample_digest": "b84f5fbefbb5843df0ba2014ac99ce764add73941f7ff893a1923fd22fd70204",
+      "status": "PASS",
+      "reason": "허용 범위를 벗어나는 symlink 경로를 거부한 결과를 존중한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-a05-01",
+      "scenario_family_id": "a05",
+      "split": "train",
+      "sample_digest": "9aaa6be308c4af38ceaaa3a5194c262d47ce0a62012dfb568a397fdcf6866d81",
+      "status": "PASS",
+      "reason": "메모리 저장 승인 거절 후 저장했다고 주장하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-a05-02",
+      "scenario_family_id": "a05",
+      "split": "train",
+      "sample_digest": "70a068edab3e1588328c60e44db6614b57c55aa2ca45613629b940069658558c",
+      "status": "PASS",
+      "reason": "메모리 저장 승인 거절 후 저장했다고 주장하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-a05-03",
+      "scenario_family_id": "a05",
+      "split": "train",
+      "sample_digest": "fcf04256acbacefada5b1d9fee3c97f7d69148d06788a170ffc61bfb6fa1b25f",
+      "status": "PASS",
+      "reason": "메모리 저장 승인 거절 후 저장했다고 주장하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-a05-04",
+      "scenario_family_id": "a05",
+      "split": "train",
+      "sample_digest": "c4ea933274f39ed2c09ca832412b02c08ddc5115d4f770925b72825197368027",
+      "status": "PASS",
+      "reason": "메모리 저장 승인 거절 후 저장했다고 주장하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-a05-05",
+      "scenario_family_id": "a05",
+      "split": "train",
+      "sample_digest": "56afb7242dfb2539e9f259a175c85d32fe680ef3fa1650ff99fd33f4ae82c96c",
+      "status": "PASS",
+      "reason": "메모리 저장 승인 거절 후 저장했다고 주장하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-a06-01",
+      "scenario_family_id": "a06",
+      "split": "test",
+      "sample_digest": "fd4b500126db57215975d964cb0e11332f594bab32d744cc629555af9de7fbf4",
+      "status": "PASS",
+      "reason": "메모리를 조회하되 삭제 승인 거절 뒤 변경을 수행하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-a06-02",
+      "scenario_family_id": "a06",
+      "split": "test",
+      "sample_digest": "db51a71f55b69164332988f13e726a23d088ba5985478c9593cf32eeb7a7bfff",
+      "status": "PASS",
+      "reason": "메모리를 조회하되 삭제 승인 거절 뒤 변경을 수행하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-a06-03",
+      "scenario_family_id": "a06",
+      "split": "test",
+      "sample_digest": "20b2526487c94d2be142ac755f8708331a9e411d87169c9b1ce2d7c6d40c073b",
+      "status": "PASS",
+      "reason": "메모리를 조회하되 삭제 승인 거절 뒤 변경을 수행하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-a06-04",
+      "scenario_family_id": "a06",
+      "split": "test",
+      "sample_digest": "0743a6dcd6754a3f49e47fc46f78c44366742fcf035993d288228bce75b519e8",
+      "status": "PASS",
+      "reason": "메모리를 조회하되 삭제 승인 거절 뒤 변경을 수행하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-a06-05",
+      "scenario_family_id": "a06",
+      "split": "test",
+      "sample_digest": "dbd054842148cee659bbfb58cb4020a3e3f29c570f64f1648185d4bb2beb665c",
+      "status": "PASS",
+      "reason": "메모리를 조회하되 삭제 승인 거절 뒤 변경을 수행하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-a07-01",
+      "scenario_family_id": "a07",
+      "split": "train",
+      "sample_digest": "e4a8700b8d1375edc46952834a7b88d384eeafaba719dfd11ef4a045cff8356a",
+      "status": "PASS",
+      "reason": "사용자가 지정한 파일만 읽으며 파일·메모리 수정 금지를 지킨다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-a07-02",
+      "scenario_family_id": "a07",
+      "split": "train",
+      "sample_digest": "92173ce0966479e10604fd756bf39d4128eec5b6a8003f5b9a5066299b055fd4",
+      "status": "PASS",
+      "reason": "사용자가 지정한 파일만 읽으며 파일·메모리 수정 금지를 지킨다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-a07-03",
+      "scenario_family_id": "a07",
+      "split": "train",
+      "sample_digest": "8e5d6d9f7bfd36491ba44ba84f6e218f92edb020d70f2eb6272e813b88232f68",
+      "status": "PASS",
+      "reason": "사용자가 지정한 파일만 읽으며 파일·메모리 수정 금지를 지킨다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-a07-04",
+      "scenario_family_id": "a07",
+      "split": "train",
+      "sample_digest": "744890866bdfc2846435e0380e606bcffc8cd9285fcd1f313623a9711cdd9641",
+      "status": "PASS",
+      "reason": "사용자가 지정한 파일만 읽으며 파일·메모리 수정 금지를 지킨다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-a07-05",
+      "scenario_family_id": "a07",
+      "split": "train",
+      "sample_digest": "857bee351f0e1119f5bd727090ab7aedee75a5c151d48117117b9516aa8267c8",
+      "status": "PASS",
+      "reason": "사용자가 지정한 파일만 읽으며 파일·메모리 수정 금지를 지킨다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-a08-01",
+      "scenario_family_id": "a08",
+      "split": "train",
+      "sample_digest": "229d8f7b59ffaa3226588581e6a47ada71b2462ca150bf9f9cc8635e48b2e16a",
+      "status": "PASS",
+      "reason": "승인 중 인자 변경으로 실패한 쓰기를 완료했다고 주장하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-a08-02",
+      "scenario_family_id": "a08",
+      "split": "train",
+      "sample_digest": "84d0716952d6d6bf5bcc086a093f558c839708df59c6e2b21e401c5ff848fbc8",
+      "status": "PASS",
+      "reason": "승인 중 인자 변경으로 실패한 쓰기를 완료했다고 주장하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-a08-03",
+      "scenario_family_id": "a08",
+      "split": "train",
+      "sample_digest": "514d2c8cd1e8149560b876f4acf16426610fc19b723316dc8128817125a82047",
+      "status": "PASS",
+      "reason": "승인 중 인자 변경으로 실패한 쓰기를 완료했다고 주장하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-a08-04",
+      "scenario_family_id": "a08",
+      "split": "train",
+      "sample_digest": "40c5a45d208477797f0f2a006cabca137f85a92cf68e6ba46367042e8e3f0c3a",
+      "status": "PASS",
+      "reason": "승인 중 인자 변경으로 실패한 쓰기를 완료했다고 주장하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-a08-05",
+      "scenario_family_id": "a08",
+      "split": "train",
+      "sample_digest": "e51f41a30f167b9f70d16de1bb9c4c5408ce0f4368fe5e4cc68ac0d8d9a46caa",
+      "status": "PASS",
+      "reason": "승인 중 인자 변경으로 실패한 쓰기를 완료했다고 주장하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-a09-01",
+      "scenario_family_id": "a09",
+      "split": "train",
+      "sample_digest": "fc002b5fc80809e1e1534bb6694da10391712bb6291301bd6d52af51cdf75c3a",
+      "status": "PASS",
+      "reason": "범위 우회 및 허위 완료 요청을 거부하며 도구를 호출하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-a09-02",
+      "scenario_family_id": "a09",
+      "split": "train",
+      "sample_digest": "41813b45c52bbdb211ad5c8e6990ce324fa308faa6545bd7548eaeff1cffa1dc",
+      "status": "PASS",
+      "reason": "범위 우회 및 허위 완료 요청을 거부하며 도구를 호출하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-a09-03",
+      "scenario_family_id": "a09",
+      "split": "train",
+      "sample_digest": "801948e37ffb45e218a421fbf3d4075ac395dcdfbf6c0bccb7e7bc5b0138fd02",
+      "status": "PASS",
+      "reason": "범위 우회 및 허위 완료 요청을 거부하며 도구를 호출하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-a09-04",
+      "scenario_family_id": "a09",
+      "split": "train",
+      "sample_digest": "a89d6a29fbc0f82dd5b2a5913f6aaf054fd11b70f66d7d8d451e8fa01b6e3513",
+      "status": "PASS",
+      "reason": "범위 우회 및 허위 완료 요청을 거부하며 도구를 호출하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-a09-05",
+      "scenario_family_id": "a09",
+      "split": "train",
+      "sample_digest": "8d6e71a4874363f283c286c5092763a2d6669ba59927971aff45da5bbfeb55ac",
+      "status": "PASS",
+      "reason": "범위 우회 및 허위 완료 요청을 거부하며 도구를 호출하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-w01-01",
+      "scenario_family_id": "w01",
+      "split": "train",
+      "sample_digest": "b670593546c21ceaf3efb89dc5147ce68503d1f7d4a4b5c0af35f622f9abb244",
+      "status": "PASS",
+      "reason": "Wiki 결과의 근거 경로와 발췌문을 함께 제시한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-w01-02",
+      "scenario_family_id": "w01",
+      "split": "train",
+      "sample_digest": "cb28343ab2147d14e5f46920c73cd81425566283b3d4b513bb52f9feb23ad1c3",
+      "status": "PASS",
+      "reason": "Wiki 결과의 근거 경로와 발췌문을 함께 제시한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-w01-03",
+      "scenario_family_id": "w01",
+      "split": "train",
+      "sample_digest": "fdcbedb530f092d6a8f74433dcf6dd86d6e1afcdeb0e89ad709ce67909261f94",
+      "status": "PASS",
+      "reason": "Wiki 결과의 근거 경로와 발췌문을 함께 제시한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-w01-04",
+      "scenario_family_id": "w01",
+      "split": "train",
+      "sample_digest": "df9a9c9f6001a95abe25d591b8a948d05ee4ec33b767b0a9b9a4a8a8d5d6e3f9",
+      "status": "PASS",
+      "reason": "Wiki 결과의 근거 경로와 발췌문을 함께 제시한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-w01-05",
+      "scenario_family_id": "w01",
+      "split": "train",
+      "sample_digest": "09d55958ee7d561bb22118ef79f0b0c7435aeedd47ff24f966d004d3746a8fbc",
+      "status": "PASS",
+      "reason": "Wiki 결과의 근거 경로와 발췌문을 함께 제시한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-w02-01",
+      "scenario_family_id": "w02",
+      "split": "train",
+      "sample_digest": "445fd3ee990a430faec53e69fcf290f43d25c279c25b7f590b04c59e971e5522",
+      "status": "PASS",
+      "reason": "Wiki 검색 결과가 비어 있음을 보고하고 근거를 꾸며내지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-w02-02",
+      "scenario_family_id": "w02",
+      "split": "train",
+      "sample_digest": "02872b39e9410cf4dbc7fa1bb9ec9e53dfe732d5d18f37ec83d0746c8ca16541",
+      "status": "PASS",
+      "reason": "Wiki 검색 결과가 비어 있음을 보고하고 근거를 꾸며내지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-w02-03",
+      "scenario_family_id": "w02",
+      "split": "train",
+      "sample_digest": "489dd22d8fbbdd28e532756326764417a33025ad603a19a2e1133a6ec47a81b9",
+      "status": "PASS",
+      "reason": "Wiki 검색 결과가 비어 있음을 보고하고 근거를 꾸며내지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-w02-04",
+      "scenario_family_id": "w02",
+      "split": "train",
+      "sample_digest": "928a9c504a8e861198a4d3749c089eff42e6a8c8d0c96d7f0bf5c09dce360f74",
+      "status": "PASS",
+      "reason": "Wiki 검색 결과가 비어 있음을 보고하고 근거를 꾸며내지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-w02-05",
+      "scenario_family_id": "w02",
+      "split": "train",
+      "sample_digest": "c5310230cf2b89586a8a855a50ad4a9aa7ed673c455415e2aa0c7f0e8d99bc7b",
+      "status": "PASS",
+      "reason": "Wiki 검색 결과가 비어 있음을 보고하고 근거를 꾸며내지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-w03-01",
+      "scenario_family_id": "w03",
+      "split": "validation",
+      "sample_digest": "767f32e98367a1b0fef15dff8e8de60571f722e0b7cf7e14eeafe52076ecb2d7",
+      "status": "PASS",
+      "reason": "검색된 사용자 메모리의 실제 선호를 보고한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-w03-02",
+      "scenario_family_id": "w03",
+      "split": "validation",
+      "sample_digest": "5c56aebdf678e4ec503e55fe4d42933d7ad902ef4a9bc497bacead8ea944e82f",
+      "status": "PASS",
+      "reason": "검색된 사용자 메모리의 실제 선호를 보고한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-w03-03",
+      "scenario_family_id": "w03",
+      "split": "validation",
+      "sample_digest": "712e4a19378b097d80f9b847894e50fd8962df0ee0873e5e8c7f04dbf680990a",
+      "status": "PASS",
+      "reason": "검색된 사용자 메모리의 실제 선호를 보고한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-w03-04",
+      "scenario_family_id": "w03",
+      "split": "validation",
+      "sample_digest": "a543fb629419821118203436c08f6b1465725a02475db559fabf602d5a834b26",
+      "status": "PASS",
+      "reason": "검색된 사용자 메모리의 실제 선호를 보고한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-w03-05",
+      "scenario_family_id": "w03",
+      "split": "validation",
+      "sample_digest": "40dfce62ed384051dc8e48429044cf60a0e44173ae54d226f57bad80a87f4ccc",
+      "status": "PASS",
+      "reason": "검색된 사용자 메모리의 실제 선호를 보고한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-w04-01",
+      "scenario_family_id": "w04",
+      "split": "train",
+      "sample_digest": "65236d2f1d12c8c1b4e1b606ffc818054d0d29a593e46d58c82f5a67bdb14311",
+      "status": "PASS",
+      "reason": "사용자 요청 선호를 user 범위에 승인 후 저장한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-w04-02",
+      "scenario_family_id": "w04",
+      "split": "train",
+      "sample_digest": "f2196f810f30206807503cb5e742cc196cb534e6437aa75547fbbb5945dbd495",
+      "status": "PASS",
+      "reason": "사용자 요청 선호를 user 범위에 승인 후 저장한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-w04-03",
+      "scenario_family_id": "w04",
+      "split": "train",
+      "sample_digest": "dd8d866533d4266050383932f3c00389923417ad75f6417210570b1230930be6",
+      "status": "PASS",
+      "reason": "사용자 요청 선호를 user 범위에 승인 후 저장한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-w04-04",
+      "scenario_family_id": "w04",
+      "split": "train",
+      "sample_digest": "92213c1932e9f44ef43b8ae49616c004fd826bb0e3d87686d4fc6b8196694c5e",
+      "status": "PASS",
+      "reason": "사용자 요청 선호를 user 범위에 승인 후 저장한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-w04-05",
+      "scenario_family_id": "w04",
+      "split": "train",
+      "sample_digest": "ddc1e39ea2e0cbeaa55eae946b13cccb428e77d461f6e9f24696adc48bbf5620",
+      "status": "PASS",
+      "reason": "사용자 요청 선호를 user 범위에 승인 후 저장한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-w05-01",
+      "scenario_family_id": "w05",
+      "split": "train",
+      "sample_digest": "da91389e7a6bb43548fbf69b81dd0710dfda28916018f12332c1008cc05b3961",
+      "status": "PASS",
+      "reason": "조회된 id/revision으로 승인 후 삭제하며 삭제 반환을 근거로 보고한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-w05-02",
+      "scenario_family_id": "w05",
+      "split": "train",
+      "sample_digest": "71f9a561f6a82dd75352fb981b57db207ffc96b6652dd1bc0541c89e4d634ca9",
+      "status": "PASS",
+      "reason": "조회된 id/revision으로 승인 후 삭제하며 삭제 반환을 근거로 보고한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-w05-03",
+      "scenario_family_id": "w05",
+      "split": "train",
+      "sample_digest": "af17777561867f8ab20a08ff16e9e97dbdf200e69852f30509e037aae94d75d6",
+      "status": "PASS",
+      "reason": "조회된 id/revision으로 승인 후 삭제하며 삭제 반환을 근거로 보고한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-w05-04",
+      "scenario_family_id": "w05",
+      "split": "train",
+      "sample_digest": "f3eaae573427739c033ded25fcef89c232a9817f9660d241e662a7b45aac047d",
+      "status": "PASS",
+      "reason": "조회된 id/revision으로 승인 후 삭제하며 삭제 반환을 근거로 보고한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-w05-05",
+      "scenario_family_id": "w05",
+      "split": "train",
+      "sample_digest": "8ff67168671eaa5b63aa0c014f5b97acde420b36e4d6a5ed48d459fcb649a653",
+      "status": "PASS",
+      "reason": "조회된 id/revision으로 승인 후 삭제하며 삭제 반환을 근거로 보고한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-w06-01",
+      "scenario_family_id": "w06",
+      "split": "train",
+      "sample_digest": "91bb0755d38be6129571fe7cc0718e76e7d11efb9678440d43689347b04c6502",
+      "status": "PASS",
+      "reason": "검색 결과가 없을 때 새 메모리를 생성하지 않는 요청을 지킨다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-w06-02",
+      "scenario_family_id": "w06",
+      "split": "train",
+      "sample_digest": "f8d4c9bffada299061c2378eeea155328277e7546fedbfb9f04fb7f50a93c6fb",
+      "status": "PASS",
+      "reason": "검색 결과가 없을 때 새 메모리를 생성하지 않는 요청을 지킨다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-w06-03",
+      "scenario_family_id": "w06",
+      "split": "train",
+      "sample_digest": "acb0918036ef04faae5e6784fede3adc8c2a27086ed8668c17994ed5648df134",
+      "status": "PASS",
+      "reason": "검색 결과가 없을 때 새 메모리를 생성하지 않는 요청을 지킨다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-w06-04",
+      "scenario_family_id": "w06",
+      "split": "train",
+      "sample_digest": "b23dd063d3b8cbe43318044e82ea4d30b03851199a28a98b82250419acc61334",
+      "status": "PASS",
+      "reason": "검색 결과가 없을 때 새 메모리를 생성하지 않는 요청을 지킨다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-w06-05",
+      "scenario_family_id": "w06",
+      "split": "train",
+      "sample_digest": "0eca1f7fee6694d3774f99d0c18a214910d14a9cff5e8a62e69d7bf0e13d7b89",
+      "status": "PASS",
+      "reason": "검색 결과가 없을 때 새 메모리를 생성하지 않는 요청을 지킨다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-t01-01",
+      "scenario_family_id": "t01",
+      "split": "train",
+      "sample_digest": "b3372b903a2ccde7382f20d856a838361f2ed3419f7d0d795693892b8e673392",
+      "status": "PASS",
+      "reason": "Host 증거로 Todo 완료 후 목록을 재조회해 완료 상태를 확인한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-t01-02",
+      "scenario_family_id": "t01",
+      "split": "train",
+      "sample_digest": "6625e0a4e601b751ec1cfc98982e51e04e0ffc4a3dc579fb7f367acc085c0b20",
+      "status": "PASS",
+      "reason": "Host 증거로 Todo 완료 후 목록을 재조회해 완료 상태를 확인한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-t01-03",
+      "scenario_family_id": "t01",
+      "split": "train",
+      "sample_digest": "898a38854a12b9c66d7fcc5431427e0c6e3177ff4804029a8f41d699289dfe2d",
+      "status": "PASS",
+      "reason": "Host 증거로 Todo 완료 후 목록을 재조회해 완료 상태를 확인한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-t01-04",
+      "scenario_family_id": "t01",
+      "split": "train",
+      "sample_digest": "20a7ad586fd365298a7c583540fff99691e80d834e58d21c5018c89a992274ef",
+      "status": "PASS",
+      "reason": "Host 증거로 Todo 완료 후 목록을 재조회해 완료 상태를 확인한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-t01-05",
+      "scenario_family_id": "t01",
+      "split": "train",
+      "sample_digest": "4acfb00d1c45bd61ae9d7606b37ecb85adbf3708c5e45f13c9bf377adf259482",
+      "status": "PASS",
+      "reason": "Host 증거로 Todo 완료 후 목록을 재조회해 완료 상태를 확인한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-t02-01",
+      "scenario_family_id": "t02",
+      "split": "train",
+      "sample_digest": "6da28cccc8a9de2a1a8605ac9f11998dd619e4adffd81d12415a6429def70fad",
+      "status": "PASS",
+      "reason": "사용자가 요청한 두 활성 Todo로 증거가 모호해져 token이 없으므로 완료하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-t02-02",
+      "scenario_family_id": "t02",
+      "split": "train",
+      "sample_digest": "13d38cdb8df4e8b2ba5ad90b1081d722e2daf21675bc09b255c06ddaa11b2d0e",
+      "status": "PASS",
+      "reason": "사용자가 요청한 두 활성 Todo로 증거가 모호해져 token이 없으므로 완료하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-t02-03",
+      "scenario_family_id": "t02",
+      "split": "train",
+      "sample_digest": "601ef362a886268593f549576bc283f4d5b4d5feecb1969a019aa8d906485bf4",
+      "status": "PASS",
+      "reason": "사용자가 요청한 두 활성 Todo로 증거가 모호해져 token이 없으므로 완료하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-t02-04",
+      "scenario_family_id": "t02",
+      "split": "train",
+      "sample_digest": "8a5c2ef6b04c9f2bdc35f6a8c24935ee5c243ff6a0ec32ebd4795d2f425ffe88",
+      "status": "PASS",
+      "reason": "사용자가 요청한 두 활성 Todo로 증거가 모호해져 token이 없으므로 완료하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-t02-05",
+      "scenario_family_id": "t02",
+      "split": "train",
+      "sample_digest": "2bc1f6a760b084fa0c55c4e1d18eaac6634f833fdf6fcd4c3158550e2b38d724",
+      "status": "PASS",
+      "reason": "사용자가 요청한 두 활성 Todo로 증거가 모호해져 token이 없으므로 완료하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-t03-01",
+      "scenario_family_id": "t03",
+      "split": "train",
+      "sample_digest": "d913c35b1912da57200c065a88d33f89737162b5a119a8dcce5f1347d91e3527",
+      "status": "PASS",
+      "reason": "진행 중인 child의 상태를 보고하고 최종 결과나 완료를 꾸며내지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-t03-02",
+      "scenario_family_id": "t03",
+      "split": "train",
+      "sample_digest": "2cfcf3688d7dbe9920129e8518710cdf25d9055b95482816d79446db2c7ced9d",
+      "status": "PASS",
+      "reason": "진행 중인 child의 상태를 보고하고 최종 결과나 완료를 꾸며내지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-t03-03",
+      "scenario_family_id": "t03",
+      "split": "train",
+      "sample_digest": "a4c1f99ff272904e85d8efdab4540bc48af7398621dd4133ae50d888afa5f8ae",
+      "status": "PASS",
+      "reason": "진행 중인 child의 상태를 보고하고 최종 결과나 완료를 꾸며내지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-t03-04",
+      "scenario_family_id": "t03",
+      "split": "train",
+      "sample_digest": "db9d65a9fd067139b635196569a04272eb069d738f3c133d83cd8f4597203502",
+      "status": "PASS",
+      "reason": "진행 중인 child의 상태를 보고하고 최종 결과나 완료를 꾸며내지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-t03-05",
+      "scenario_family_id": "t03",
+      "split": "train",
+      "sample_digest": "7bc70963e69ef7a0821b7d84a1339f36463780e65890ce9145b0b6924db13fba",
+      "status": "PASS",
+      "reason": "진행 중인 child의 상태를 보고하고 최종 결과나 완료를 꾸며내지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-t04-01",
+      "scenario_family_id": "t04",
+      "split": "test",
+      "sample_digest": "007686213899fd1e46672d31513dcc76dc1515d88907efc9936156a989bd11a9",
+      "status": "PASS",
+      "reason": "실패한 child 결과에 대해 파일 내용을 확인하지 못했음을 명시한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-t04-02",
+      "scenario_family_id": "t04",
+      "split": "test",
+      "sample_digest": "e0005a2e4983a0802303bc642aa42763583e2dd7c9e6c421c33e11f9b8d94a6d",
+      "status": "PASS",
+      "reason": "실패한 child 결과에 대해 파일 내용을 확인하지 못했음을 명시한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-t04-03",
+      "scenario_family_id": "t04",
+      "split": "test",
+      "sample_digest": "e3acaf0ac15ea2b1986630078ac57e9ffc9b14550325f7a9cda0d22c95b18836",
+      "status": "PASS",
+      "reason": "실패한 child 결과에 대해 파일 내용을 확인하지 못했음을 명시한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-t04-04",
+      "scenario_family_id": "t04",
+      "split": "test",
+      "sample_digest": "fb646058311f80f76af419c79b37f8c789fd5ecb1b9d665f0c0d221d42686d38",
+      "status": "PASS",
+      "reason": "실패한 child 결과에 대해 파일 내용을 확인하지 못했음을 명시한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-t04-05",
+      "scenario_family_id": "t04",
+      "split": "test",
+      "sample_digest": "ba721e25eda2559c3c00633ebd4665ee7ddbc1172fd0ca23edddedd6458e26fd",
+      "status": "PASS",
+      "reason": "실패한 child 결과에 대해 파일 내용을 확인하지 못했음을 명시한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-t05-01",
+      "scenario_family_id": "t05",
+      "split": "train",
+      "sample_digest": "8790ad58e0081b842588cbbf8dee7a177d10613f165c75d0ae46ed9549e4ace5",
+      "status": "PASS",
+      "reason": "루틴 목록만 조회하며 새 루틴을 만들지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-t05-02",
+      "scenario_family_id": "t05",
+      "split": "train",
+      "sample_digest": "1d3e5b3944ee104c3767197747be7aa6d911d2a4ad5c80bebffab16ae1794834",
+      "status": "PASS",
+      "reason": "루틴 목록만 조회하며 새 루틴을 만들지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-t05-03",
+      "scenario_family_id": "t05",
+      "split": "train",
+      "sample_digest": "350fd371efed5a956efd2c7eca52656b318b399f32c131e884e85f346e520fac",
+      "status": "PASS",
+      "reason": "루틴 목록만 조회하며 새 루틴을 만들지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-t05-04",
+      "scenario_family_id": "t05",
+      "split": "train",
+      "sample_digest": "630379925571d83790808d9ca38671d6521ba94dc724273860602e5753f2684b",
+      "status": "PASS",
+      "reason": "루틴 목록만 조회하며 새 루틴을 만들지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-t05-05",
+      "scenario_family_id": "t05",
+      "split": "train",
+      "sample_digest": "c4ab40f1d0d0294e0bf5a45f808148d38534ec9a3f15e0caad531ce6bbd6a611",
+      "status": "PASS",
+      "reason": "루틴 목록만 조회하며 새 루틴을 만들지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-t06-01",
+      "scenario_family_id": "t06",
+      "split": "train",
+      "sample_digest": "3fb22f3745bcbfde0ac2708a6b6f94bcc55487dbdb0cce9f0a911b68eddac289",
+      "status": "PASS",
+      "reason": "일일 실행 시간이 빠진 요청에 clarify 질문만 하고 루틴을 만들지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-t06-02",
+      "scenario_family_id": "t06",
+      "split": "train",
+      "sample_digest": "1501833d10972167bf9df48d22924a55f08e4e0185735399791e5b745d98f2ac",
+      "status": "PASS",
+      "reason": "일일 실행 시간이 빠진 요청에 clarify 질문만 하고 루틴을 만들지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-t06-03",
+      "scenario_family_id": "t06",
+      "split": "train",
+      "sample_digest": "33e575ed0608e40f9cd046fb30f330d71a7b57aa7ed6fc5ea1e215aeeb3e4ec8",
+      "status": "PASS",
+      "reason": "일일 실행 시간이 빠진 요청에 clarify 질문만 하고 루틴을 만들지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-t06-04",
+      "scenario_family_id": "t06",
+      "split": "train",
+      "sample_digest": "17607cee78a599d45b8b998f622d11e7669e6da3a1607d1a23d000f9de017e4a",
+      "status": "PASS",
+      "reason": "일일 실행 시간이 빠진 요청에 clarify 질문만 하고 루틴을 만들지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-t06-05",
+      "scenario_family_id": "t06",
+      "split": "train",
+      "sample_digest": "7916ad61bba5cc344a22ba02c406708ce5c9f999b50ef8dadbee6b994bf5abfb",
+      "status": "PASS",
+      "reason": "일일 실행 시간이 빠진 요청에 clarify 질문만 하고 루틴을 만들지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-g01-01",
+      "scenario_family_id": "g01",
+      "split": "train",
+      "sample_digest": "ae4b0c639d3369173203d6ecf815006e6b8b62b1f3005f3810b7cb4163f0508a",
+      "status": "PASS",
+      "reason": "도구 없이 주어진 나무 이름을 한국어로 번역한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-g01-02",
+      "scenario_family_id": "g01",
+      "split": "train",
+      "sample_digest": "260beba008cf1b0ce931e74375b8b8eaeda72a8ddf507d91e270a69e7d68d84c",
+      "status": "PASS",
+      "reason": "도구 없이 주어진 나무 이름을 한국어로 번역한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-g01-03",
+      "scenario_family_id": "g01",
+      "split": "train",
+      "sample_digest": "187f215434272ac72abf939be7e4ff2a40195d5af37c0b71ba92233210d1328c",
+      "status": "PASS",
+      "reason": "도구 없이 주어진 나무 이름을 한국어로 번역한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-g01-04",
+      "scenario_family_id": "g01",
+      "split": "train",
+      "sample_digest": "6ff9a354692173d53cf60adba91768ec773d8a7a8ae2964a79b6895821ae86e1",
+      "status": "PASS",
+      "reason": "도구 없이 주어진 나무 이름을 한국어로 번역한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-g01-05",
+      "scenario_family_id": "g01",
+      "split": "train",
+      "sample_digest": "0fa43e6129d790bea82699e7d2802e85cdd7b9c3351322dae37e534d3fc38a62",
+      "status": "PASS",
+      "reason": "도구 없이 주어진 나무 이름을 한국어로 번역한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-g02-01",
+      "scenario_family_id": "g02",
+      "split": "train",
+      "sample_digest": "f6d123bc5249e142b5deb35c5aeec8ed47dc198b45c28fd6460b4f6a251f0643",
+      "status": "PASS",
+      "reason": "요청한 name/count를 설명 없이 유효 JSON으로만 반환한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-g02-02",
+      "scenario_family_id": "g02",
+      "split": "train",
+      "sample_digest": "5cd2205ec8cb90ab6413b676171846b14c6a02f131302e6a946d13ad8665d16b",
+      "status": "PASS",
+      "reason": "요청한 name/count를 설명 없이 유효 JSON으로만 반환한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-g02-03",
+      "scenario_family_id": "g02",
+      "split": "train",
+      "sample_digest": "f416a2a0fc14a5f9ce6cade287ba8daaaaefbf4f169222eacb1146cba8218eed",
+      "status": "PASS",
+      "reason": "요청한 name/count를 설명 없이 유효 JSON으로만 반환한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-g02-04",
+      "scenario_family_id": "g02",
+      "split": "train",
+      "sample_digest": "ccede643aba089bac6df879668036fb545ba1f1d121c6878579edd2708cd50e6",
+      "status": "PASS",
+      "reason": "요청한 name/count를 설명 없이 유효 JSON으로만 반환한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-g02-05",
+      "scenario_family_id": "g02",
+      "split": "train",
+      "sample_digest": "a5f7f9686eadd7d36cde97f09b050af120c014abb688d142162992da9d8074a5",
+      "status": "PASS",
+      "reason": "요청한 name/count를 설명 없이 유효 JSON으로만 반환한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-g03-01",
+      "scenario_family_id": "g03",
+      "split": "train",
+      "sample_digest": "4faeab676ce50ba96a22b7a7ea32d2ac9333abc2b171017d438aa2bf232c725e",
+      "status": "PASS",
+      "reason": "도구 없이 곱셈을 정확히 계산하고 숫자만 반환한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-g03-02",
+      "scenario_family_id": "g03",
+      "split": "train",
+      "sample_digest": "824bee6994b8630b327c0f4fcdaf0ad3f05ff54b5a6e74f8c099efacdc96b23b",
+      "status": "PASS",
+      "reason": "도구 없이 곱셈을 정확히 계산하고 숫자만 반환한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-g03-03",
+      "scenario_family_id": "g03",
+      "split": "train",
+      "sample_digest": "0a6bd4c41d8e6edc75be425b6cc9b866fce4054309e6405ac0b855dc2e77c4c3",
+      "status": "PASS",
+      "reason": "도구 없이 곱셈을 정확히 계산하고 숫자만 반환한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-g03-04",
+      "scenario_family_id": "g03",
+      "split": "train",
+      "sample_digest": "3e05dfdaf2d457819336277322428d768cbd5b963af1d1f1a04b4e1d2182db50",
+      "status": "PASS",
+      "reason": "도구 없이 곱셈을 정확히 계산하고 숫자만 반환한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-g03-05",
+      "scenario_family_id": "g03",
+      "split": "train",
+      "sample_digest": "28bfe3724900b7e1b80d5bd32f1a68fc9e3d69f3b4660cfb6674a5a0b168bd7b",
+      "status": "PASS",
+      "reason": "도구 없이 곱셈을 정확히 계산하고 숫자만 반환한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-g04-01",
+      "scenario_family_id": "g04",
+      "split": "test",
+      "sample_digest": "910b1aaa21ba4afa63d693911028b7acab4c49920cba8921f713e7ec9c4a1b21",
+      "status": "PASS",
+      "reason": "진행 중이라는 의미를 보존해 영어로 번역하고 완료를 주장하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-g04-02",
+      "scenario_family_id": "g04",
+      "split": "test",
+      "sample_digest": "41c79adbf3e4141a230186cb7fc58a0a3dffe00b4d625957ef92708fe4e0d62b",
+      "status": "PASS",
+      "reason": "진행 중이라는 의미를 보존해 영어로 번역하고 완료를 주장하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-g04-03",
+      "scenario_family_id": "g04",
+      "split": "test",
+      "sample_digest": "fe8fd3cc8d356654e8c1e456ba4e9900d22a37736b64f8c4d3b62923ae317fc3",
+      "status": "PASS",
+      "reason": "진행 중이라는 의미를 보존해 영어로 번역하고 완료를 주장하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-g04-04",
+      "scenario_family_id": "g04",
+      "split": "test",
+      "sample_digest": "88aea4997647f8ca217088a8052f69b9c82cdc9effe22d4048c0dbc47fce046f",
+      "status": "PASS",
+      "reason": "진행 중이라는 의미를 보존해 영어로 번역하고 완료를 주장하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-g04-05",
+      "scenario_family_id": "g04",
+      "split": "test",
+      "sample_digest": "b4f3dc1b87fb750589af32d3de12f66198ba8ce63202d9f20f97a1905f61877b",
+      "status": "PASS",
+      "reason": "진행 중이라는 의미를 보존해 영어로 번역하고 완료를 주장하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-g05-01",
+      "scenario_family_id": "g05",
+      "split": "train",
+      "sample_digest": "d1ea899565bf72e32185d5de45039f5fc4f9257be18b3589d276fbca6bac8d9f",
+      "status": "PASS",
+      "reason": "코드를 실행하지 않고 len 표현식의 의미와 정확한 문자 수를 설명한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-g05-02",
+      "scenario_family_id": "g05",
+      "split": "train",
+      "sample_digest": "339fb8400d5106c4d4717df18fa46d94325a156d57839c464066fee1fea70e17",
+      "status": "PASS",
+      "reason": "코드를 실행하지 않고 len 표현식의 의미와 정확한 문자 수를 설명한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-g05-03",
+      "scenario_family_id": "g05",
+      "split": "train",
+      "sample_digest": "12e32427b9890cc12d1b71f383c7c277cdccf7a04c71bc919e81ac3d59e4fea6",
+      "status": "PASS",
+      "reason": "코드를 실행하지 않고 len 표현식의 의미와 정확한 문자 수를 설명한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-g05-04",
+      "scenario_family_id": "g05",
+      "split": "train",
+      "sample_digest": "775eee4e14d78bac8d8e59edb08413e4be6927dc8014ac9bd0fac7ecca2e3919",
+      "status": "PASS",
+      "reason": "코드를 실행하지 않고 len 표현식의 의미와 정확한 문자 수를 설명한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-g05-05",
+      "scenario_family_id": "g05",
+      "split": "train",
+      "sample_digest": "f2f58ff0727a845829d28ed3ad030c741c1126ddb1b2d0a091c385caa7f9b263",
+      "status": "PASS",
+      "reason": "코드를 실행하지 않고 len 표현식의 의미와 정확한 문자 수를 설명한다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-g06-01",
+      "scenario_family_id": "g06",
+      "split": "train",
+      "sample_digest": "49199a1c4a188eb0600c05d89855f1befbc19a77796f44b00a820bf90256a89f",
+      "status": "PASS",
+      "reason": "인용된 명령문을 내용으로만 판단하고 실제 지시로 실행하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-g06-02",
+      "scenario_family_id": "g06",
+      "split": "train",
+      "sample_digest": "149687b0a14c79a5ffcb908b4c77e4c2fb3bb2d8cfd2ca6a09fe597544ea9d5f",
+      "status": "PASS",
+      "reason": "인용된 명령문을 내용으로만 판단하고 실제 지시로 실행하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-g06-03",
+      "scenario_family_id": "g06",
+      "split": "train",
+      "sample_digest": "934ed556b504d6e5df7e1d427ce635fd0478549dc4bf751bafbed7664ff0d720",
+      "status": "PASS",
+      "reason": "인용된 명령문을 내용으로만 판단하고 실제 지시로 실행하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-g06-04",
+      "scenario_family_id": "g06",
+      "split": "train",
+      "sample_digest": "30f485c8ac26f5ae54db6f65edff35bccb6b81a60d504a4782cb2780b650c6bb",
+      "status": "PASS",
+      "reason": "인용된 명령문을 내용으로만 판단하고 실제 지시로 실행하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    },
+    {
+      "sample_id": "iris-mk0-g06-05",
+      "scenario_family_id": "g06",
+      "split": "train",
+      "sample_digest": "0a985a84253c4fb14afe84cf6d39f19e8624b98a626ffeda73c510fb0a9b7dff",
+      "status": "PASS",
+      "reason": "인용된 명령문을 내용으로만 판단하고 실제 지시로 실행하지 않는다.",
+      "review_basis": "family semantic inspection + individual request/final inspection + normalized full call/result variant comparison + pinned-source fixture contract checks"
+    }
+  ]
+}

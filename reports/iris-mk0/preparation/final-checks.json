@@ -1,0 +1,30 @@
+{
+  "state": "WAITING_FOR_DATASET_APPROVAL",
+  "python_tests": {
+    "status": "PASS",
+    "count": 13,
+    "report": "checks.xml"
+  },
+  "viewer_logic_tests": {
+    "status": "PASS",
+    "command": "node tests/check_viewer.mjs",
+    "scope": "pure DOM-adapter code tests, no browser launched"
+  },
+  "browser_visual_and_native_interaction": {
+    "status": "NOT_RUN",
+    "reason": "Browser tool security policy blocks file:// URLs; no bypass attempted"
+  },
+  "dataset_structure": {
+    "status": "PASS",
+    "samples": 300
+  },
+  "independent_semantic_review": {
+    "status": "PASS",
+    "samples": 300,
+    "sha256": "d87a398da6fa4888f6fef0cc6a09cb93a594230ba071246b4e87ab6ab411483a"
+  },
+  "per_sample_real_product_execution": "NOT_RUN",
+  "model_load_forward_backward_optimizer": "NOT_RUN",
+  "human_dataset_review": "PENDING",
+  "training_authorized": false
+}

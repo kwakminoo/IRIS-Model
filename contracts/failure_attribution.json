@@ -1,0 +1,57 @@
+{
+  "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+  "reports": [
+    {
+      "file": "docs/code-review/wave18-hotfix2/stage-01-defect-attribution.md",
+      "sha256": "845c69c43f95f79a8619e3694f67066efc31302641eaca970fde9af51b253bf8"
+    },
+    {
+      "file": "docs/code-review/wave18-hotfix2/stage-02-defect-attribution.md",
+      "sha256": "6c65dd1dc55eed58a6a9e0f15aacff0eafc17ef1984502be7e569ab5befd5966"
+    },
+    {
+      "file": "docs/code-review/wave18-hotfix3/phase-03-ui-benchmark-readiness.md",
+      "sha256": "3e0f35c22dbc670147d45b99c3488917a7bda9705ac3aea9262b1d21bac866b4"
+    }
+  ],
+  "classification": [
+    {
+      "label": "MODEL",
+      "verified_correction_samples": 0,
+      "use": "excluded: matched-context six-condition proof insufficient"
+    },
+    {
+      "label": "SYSTEM",
+      "observations": "completion evidence, window restoration, launcher fixture import defects",
+      "use": "contract/test basis only, not model correction"
+    },
+    {
+      "label": "PROVIDER",
+      "observations": "provider/parser cause cannot be isolated from available evidence",
+      "use": "UNKNOWN, no correction target"
+    },
+    {
+      "label": "ENVIRONMENT",
+      "observations": "cloud model availability, installer/live environment readiness",
+      "use": "excluded"
+    },
+    {
+      "label": "CONTEXT",
+      "observations": "matched prompt/schema/context not established for old attempts",
+      "use": "UNKNOWN, no correction target"
+    },
+    {
+      "label": "TEST HARNESS",
+      "observations": "exact proof count and MCP fixture routing failures",
+      "use": "excluded from model correction"
+    },
+    {
+      "label": "UNKNOWN",
+      "observations": "historical Delegate invalid arguments without exact raw call/replay",
+      "use": "excluded"
+    }
+  ],
+  "official_benchmark_problem_or_answer_loaded": false,
+  "private_execution_logs_loaded": false,
+  "reallocation": "45 intended correction + 5 unsupported test samples to validated contracts"
+}

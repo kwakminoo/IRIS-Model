@@ -1,0 +1,8 @@
+# Preserve bytes used by dataset manifests and independent-review hashes.
+/datasets/** -text
+/contracts/** -text
+/configs/** -text
+/reports/** -text
+/tools/dataset-viewer/data.js -text
+/tools/dataset-viewer/meta.js -text
+/scripts/*.sh text eol=lf

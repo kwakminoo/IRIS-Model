@@ -22,3 +22,12 @@ unsloth_compiled_cache/
 !.env.example
 *.pem
 *.key
+
+# B-1 keeps training outputs outside Git.
+*.safetensors
+*.gguf
+*.ckpt
+*.pt
+*.pth
+/checkpoints/
+/adapters/

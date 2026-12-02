@@ -1,0 +1,85 @@
+{
+  "version": "iris-mk0-v0.1",
+  "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+  "contract_sha256": {
+    "contract_snapshot_report.md": "292b953cbdf609aaa5a01379a130b73177a0748f898093d40d8c4f60fd85c5c7",
+    "execution_policy.json": "35f292298f34df53fdb90012cdca72b95c04ad5f9a24c88946121fec909bf00f",
+    "failure_attribution.json": "1db538db7408d08809f3b506272af3573ff0cbf47db23835632a4da3f7dc66dd",
+    "prompt_contract.json": "e219428953d2176bff9392285ec08e04465dae6a4318847f91c38e5e4029f49a",
+    "scenario_catalog.json": "41c30154fb4a7ee6061114d055a44036fa0444d44ad981692d1e9379d9b5d833",
+    "source_manifest.json": "8eb1a0c4989629223371501ee925f4c46a478156d5a87736a9a3fa97ef652d28",
+    "test_evidence_index.json": "13522307a070a8f0c750a1e074c9e189cbd9874ece0d06f843486bc3b7364cd1",
+    "tool_name_mapping.json": "cde077a580b9fa6502126c0d8d7fa79500e2e660d2d87202a0fe72614a172b1c",
+    "tool_schemas.json": "8c62cd7cf09d3030e5e20fe1c9eda6240a9ed9e7e88625029d2d5eacad0bd8c8"
+  },
+  "dataset_fingerprint": "2cc6baf2222550ddeba45d26c1b5187a0208fcf27b3439dcd524ae306656a02d",
+  "samples": 300,
+  "families": 60,
+  "splits": {
+    "train": 240,
+    "validation": 30,
+    "test": 30
+  },
+  "categories": {
+    "Native 및 MCP 도구 사용": 60,
+    "다단계 작업 수행": 60,
+    "오류 처리 및 복구": 45,
+    "사용자 승인 및 권한 관리": 45,
+    "Wiki 및 메모리": 30,
+    "Todo, Routine 및 Delegate": 30,
+    "일반 대화 및 지시 준수": 30
+  },
+  "languages": {
+    "ko": 210,
+    "en": 60,
+    "mixed": 30
+  },
+  "provenance": {
+    "test": 130,
+    "contract": 140,
+    "general": 30
+  },
+  "tokens": {
+    "bins": {
+      "<=1024": 291,
+      "1025-2048": 9,
+      "2049-4096": 0,
+      ">4096": 0
+    },
+    "min": 210,
+    "max": 1109,
+    "smoke_samples": 16,
+    "model_revision": "4e0b9dea13d69ffbe5b848cd5c9b01a32e85dd74",
+    "silent_truncation": false
+  },
+  "verification": {
+    "structure": "PASS",
+    "independent_semantic_review": "PASS",
+    "isolated_contract_tests": "see reports/iris-mk0/preparation/checks.xml",
+    "per_sample_product_execution": "NOT_RUN",
+    "training_backend_collation": "NOT_RUN",
+    "benchmark_contamination": "bounded source/marker review only"
+  },
+  "user_approval": "PENDING",
+  "training_status": "NOT_RUN",
+  "state": "WAITING_FOR_DATASET_APPROVAL",
+  "files_sha256": {
+    "data_card.md": "8cf334cb65ac061e2b126428cec02a9c6debfcdf99cae4e940b5ef8556d65504",
+    "provenance.jsonl": "ab1c03a195aa7e244815795e47c2d7eeb201375c8a1b317587d9f7f52eb7fd12",
+    "review_selection.json": "5821bb29a5056b8047f24ed941a8a4ea6c574fca7100a1a59df6ad720047d793",
+    "scenarios.jsonl": "445e6b19189b2195f119073c03b983dbc0c88c3ac50d5f2d98c87fb345e56ad6",
+    "smoke_train.jsonl": "3c056be235b3e58e911b7e17c101f3df9e8a6154a31740124bd9d1641e3d9b95",
+    "smoke_train.tokens.jsonl": "e8804f0282dc3ed4cda30e99cef1e09358e2f1c9c296bcbfcdd639b9f271a392",
+    "test.jsonl": "27c5b86a318bb5888ea442bb69c11b18ee387d24a45fbd8e0aa7917524f39285",
+    "test.max1024.tokens.jsonl": "7434369cf82a48c88aa6e8b291c43601030e8d7db2f399debfa5ed7ee39683a2",
+    "test.tokens.jsonl": "50f40b6cde8a6894f0a91723212db55eef31551a349c3b276d705c02d2f953c8",
+    "token_distribution.json": "2c801e95afd9e994274acbf47894e4df7e551ff4248963e81b66a53f57eaac69",
+    "train.jsonl": "b9441ee804c9251c27c9e4362de25fc381416a223f042c457d3dc9de06f86268",
+    "train.max1024.tokens.jsonl": "41ea3df429e91c5fba293669de648a38995210c25e2f6971754ff564a5a93624",
+    "train.tokens.jsonl": "6750655c4dc7123eb1e9927d46c114aa52605507f83ad0aec0bc2b60fc041cf0",
+    "validation.jsonl": "2f626313fb22ed06a48b4dbd273a8c716772ee21e65f7c27883b53788ade8d34",
+    "validation.max1024.tokens.jsonl": "b6525db6cecaeb492f85bffd2fcc71b22105602b6d9190b7570dc5d12f6f55b7",
+    "validation.tokens.jsonl": "9761d0c247c9d2096f3995ec5cc9930b8ac2163f8e51f1020d6ea490e8858fc7",
+    "validation_report.json": "f50c000d40b596cc1f9b2a92682b4a6e1a6745bcb85027e8f5c69aa7170d48bf"
+  }
+}
