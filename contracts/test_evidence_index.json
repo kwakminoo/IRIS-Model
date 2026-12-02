@@ -1,0 +1,1042 @@
+[
+  {
+    "file": "tests/test_iris_routines.py",
+    "symbol": "test_no_secret_value_survives_anywhere",
+    "line": 88,
+    "end_line": 92,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_no_secret_value_survives_anywhere",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_iris_routines.py",
+    "symbol": "test_absent_key_says_so_plainly",
+    "line": 94,
+    "end_line": 96,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_absent_key_says_so_plainly",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_iris_routines.py",
+    "symbol": "test_secret_label_detection",
+    "line": 98,
+    "end_line": 101,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_secret_label_detection",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_iris_routines.py",
+    "symbol": "test_state_covers_what_the_user_configured",
+    "line": 103,
+    "end_line": 108,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_state_covers_what_the_user_configured",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_iris_routines.py",
+    "symbol": "test_diff_reports_only_what_changed",
+    "line": 110,
+    "end_line": 113,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_diff_reports_only_what_changed",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_iris_routines.py",
+    "symbol": "test_the_users_sentence_is_stored_verbatim",
+    "line": 135,
+    "end_line": 141,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "할 일을 미리 요약하면 '3개', '한 줄씩' 같은 조건을 잃는다.",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_iris_routines.py",
+    "symbol": "test_default_delivery_is_chat_and_notify",
+    "line": 143,
+    "end_line": 146,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_default_delivery_is_chat_and_notify",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_iris_routines.py",
+    "symbol": "test_delivery_can_be_changed_later",
+    "line": 148,
+    "end_line": 153,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_delivery_can_be_changed_later",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_iris_routines.py",
+    "symbol": "test_first_run_is_today_when_the_hour_has_not_passed",
+    "line": 155,
+    "end_line": 156,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_first_run_is_today_when_the_hour_has_not_passed",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_iris_routines.py",
+    "symbol": "test_changing_the_schedule_moves_the_next_run",
+    "line": 158,
+    "end_line": 161,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_changing_the_schedule_moves_the_next_run",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_iris_routines.py",
+    "symbol": "test_pausing_keeps_the_routine_but_stops_it_running",
+    "line": 163,
+    "end_line": 167,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_pausing_keeps_the_routine_but_stops_it_running",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_iris_routines.py",
+    "symbol": "test_lookup_by_name_so_the_model_can_say_that_routine",
+    "line": 169,
+    "end_line": 172,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_lookup_by_name_so_the_model_can_say_that_routine",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_iris_routines.py",
+    "symbol": "test_runs_at_the_scheduled_minute",
+    "line": 188,
+    "end_line": 191,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_runs_at_the_scheduled_minute",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_iris_routines.py",
+    "symbol": "test_short_delay_still_runs_but_says_it_was_late",
+    "line": 193,
+    "end_line": 196,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_short_delay_still_runs_but_says_it_was_late",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_iris_routines.py",
+    "symbol": "test_app_was_off_too_long_so_the_run_is_skipped_not_backfilled",
+    "line": 198,
+    "end_line": 209,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "새벽에 꺼뒀다 저녁에 켰다고 아침 브리핑이 쏟아지면 안 된다.",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_iris_routines.py",
+    "symbol": "test_success_records_result_and_reschedules",
+    "line": 211,
+    "end_line": 218,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_success_records_result_and_reschedules",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_iris_routines.py",
+    "symbol": "test_failure_is_recorded_without_losing_the_schedule",
+    "line": 220,
+    "end_line": 227,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_failure_is_recorded_without_losing_the_schedule",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_iris_routines.py",
+    "symbol": "test_one_shot_routine_stops_after_running",
+    "line": 229,
+    "end_line": 240,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_one_shot_routine_stops_after_running",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_iris_routines.py",
+    "symbol": "test_a_tick_does_not_run_everything_at_once",
+    "line": 242,
+    "end_line": 248,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_a_tick_does_not_run_everything_at_once",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_iris_routines.py",
+    "symbol": "test_run_prompt_tells_the_model_not_to_ask_back",
+    "line": 250,
+    "end_line": 253,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_run_prompt_tells_the_model_not_to_ask_back",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_iris_routines.py",
+    "symbol": "test_delivery_text_surfaces_lateness",
+    "line": 255,
+    "end_line": 259,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_delivery_text_surfaces_lateness",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_iris_routines.py",
+    "symbol": "test_notify_summary_fits_a_popup",
+    "line": 261,
+    "end_line": 263,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_notify_summary_fits_a_popup",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_iris_routines.py",
+    "symbol": "test_iris_folder_exists_from_the_start",
+    "line": 285,
+    "end_line": 287,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_iris_folder_exists_from_the_start",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_iris_routines.py",
+    "symbol": "test_index_lists_state_and_routines",
+    "line": 289,
+    "end_line": 296,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_index_lists_state_and_routines",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_iris_routines.py",
+    "symbol": "test_index_shows_a_readable_name_not_a_slug",
+    "line": 298,
+    "end_line": 301,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_index_shows_a_readable_name_not_a_slug",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_iris_routines.py",
+    "symbol": "test_index_invites_the_user_when_empty",
+    "line": 303,
+    "end_line": 306,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_index_invites_the_user_when_empty",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_iris_routines.py",
+    "symbol": "test_routine_note_holds_the_request_and_its_history",
+    "line": 308,
+    "end_line": 324,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_routine_note_holds_the_request_and_its_history",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_iris_routines.py",
+    "symbol": "test_note_disappears_with_the_routine",
+    "line": 326,
+    "end_line": 330,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_note_disappears_with_the_routine",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_iris_routines.py",
+    "symbol": "test_disabled_routine_is_shown_unchecked",
+    "line": 332,
+    "end_line": 337,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_disabled_routine_is_shown_unchecked",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_iris_routines.py",
+    "symbol": "test_routine_note_renders_without_a_database",
+    "line": 339,
+    "end_line": 342,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_routine_note_renders_without_a_database",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_iris_routines.py",
+    "symbol": "test_natural_time_forms",
+    "line": 346,
+    "end_line": 349,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_natural_time_forms",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_iris_routines.py",
+    "symbol": "test_korean_and_english_weekdays",
+    "line": 351,
+    "end_line": 354,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_korean_and_english_weekdays",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_iris_routines.py",
+    "symbol": "test_descriptions_read_naturally",
+    "line": 356,
+    "end_line": 361,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_descriptions_read_naturally",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_iris_routines.py",
+    "symbol": "test_deliver_aliases",
+    "line": 363,
+    "end_line": 366,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_deliver_aliases",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_unified_approval_contract.py",
+    "symbol": "test_all_confirmed_actions_use_card_and_fail_closed",
+    "line": 20,
+    "end_line": 29,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_all_confirmed_actions_use_card_and_fail_closed",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_unified_approval_contract.py",
+    "symbol": "test_scoped_approval_binds_workspace_action_and_arguments",
+    "line": 32,
+    "end_line": 48,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_scoped_approval_binds_workspace_action_and_arguments",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_unified_approval_contract.py",
+    "symbol": "test_card_always_persists_narrow_scope_and_can_be_revoked",
+    "line": 51,
+    "end_line": 60,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_card_always_persists_narrow_scope_and_can_be_revoked",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_unified_approval_contract.py",
+    "symbol": "test_scope_rejects_paths_outside_workspace",
+    "line": 63,
+    "end_line": 73,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_scope_rejects_paths_outside_workspace",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_unified_approval_contract.py",
+    "symbol": "test_approval_cannot_change_arguments_before_dispatch",
+    "line": 76,
+    "end_line": 88,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_approval_cannot_change_arguments_before_dispatch",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_unified_approval_contract.py",
+    "symbol": "test_confirmed_action_has_one_use_request_evidence",
+    "line": 91,
+    "end_line": 98,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_confirmed_action_has_one_use_request_evidence",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_unified_approval_contract.py",
+    "symbol": "test_failed_confirmed_action_preserves_approval_evidence",
+    "line": 101,
+    "end_line": 108,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_failed_confirmed_action_preserves_approval_evidence",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_wave17_memory.py",
+    "symbol": "test_native_memory_requires_trusted_local_context_and_human_approval",
+    "line": 12,
+    "end_line": 37,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_native_memory_requires_trusted_local_context_and_human_approval",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_wave17_memory.py",
+    "symbol": "test_scope_revision_and_delete_survive_restart",
+    "line": 39,
+    "end_line": 62,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_scope_revision_and_delete_survive_restart",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_wave17_memory.py",
+    "symbol": "test_disable_and_sensitive_memory",
+    "line": 64,
+    "end_line": 85,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_disable_and_sensitive_memory",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_wave18_clarify_product.py",
+    "symbol": "test_model_cannot_forge_answer_and_gui_ticket_is_one_use",
+    "line": 31,
+    "end_line": 84,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_model_cannot_forge_answer_and_gui_ticket_is_one_use",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_wave18_clarify_product.py",
+    "symbol": "test_cancel_restart_and_expiry_reject_a_pending_answer",
+    "line": 87,
+    "end_line": 129,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_cancel_restart_and_expiry_reject_a_pending_answer",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_wave18_clarify_product.py",
+    "symbol": "test_gui_send_mints_ticket_before_dispatch_and_rejects_changed_authority",
+    "line": 132,
+    "end_line": 166,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_gui_send_mints_ticket_before_dispatch_and_rejects_changed_authority",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_wave18_clarify_product.py",
+    "symbol": "test_gui_explicit_refusal_cancels_only_an_awaiting_question",
+    "line": 169,
+    "end_line": 193,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_gui_explicit_refusal_cancels_only_an_awaiting_question",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_wave18_clarify_product.py",
+    "symbol": "test_host_auto_claims_gui_ticket_once_for_same_authority",
+    "line": 196,
+    "end_line": 220,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_host_auto_claims_gui_ticket_once_for_same_authority",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_wave18_clarify_product.py",
+    "symbol": "test_completed_continuation_allows_same_question_in_a_later_turn",
+    "line": 223,
+    "end_line": 249,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_completed_continuation_allows_same_question_in_a_later_turn",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_wave18_clarify_product.py",
+    "symbol": "test_unclaimed_gui_ticket_is_rejected_on_turn_failure_or_finish",
+    "line": 252,
+    "end_line": 284,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_unclaimed_gui_ticket_is_rejected_on_turn_failure_or_finish",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_wave18_delegate_execution.py",
+    "symbol": "test_spawn_starts_child_and_collects_host_result",
+    "line": 18,
+    "end_line": 35,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_spawn_starts_child_and_collects_host_result",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_wave18_delegate_execution.py",
+    "symbol": "test_registry_close_waits_for_completed_child_engine_cleanup",
+    "line": 38,
+    "end_line": 72,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_registry_close_waits_for_completed_child_engine_cleanup",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_wave18_delegate_execution.py",
+    "symbol": "test_model_cannot_finish_child_with_forged_result",
+    "line": 75,
+    "end_line": 95,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_model_cannot_finish_child_with_forged_result",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_wave18_delegate_execution.py",
+    "symbol": "test_model_budget_is_capped_by_host",
+    "line": 98,
+    "end_line": 122,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_model_budget_is_capped_by_host",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_wave18_delegate_execution.py",
+    "symbol": "test_production_fork_runs_distinct_child_and_filters_tools",
+    "line": 125,
+    "end_line": 179,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_production_fork_runs_distinct_child_and_filters_tools",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_wave18_delegate_execution.py",
+    "symbol": "test_parent_cancel_propagates_to_running_child",
+    "line": 182,
+    "end_line": 221,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_parent_cancel_propagates_to_running_child",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_wave18_delegate_execution.py",
+    "symbol": "test_child_time_budget_stops_turn",
+    "line": 224,
+    "end_line": 259,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_child_time_budget_stops_turn",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_wave18_delegate_execution.py",
+    "symbol": "test_child_cannot_reset_host_depth_with_model_argument",
+    "line": 262,
+    "end_line": 286,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_child_cannot_reset_host_depth_with_model_argument",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_wave18_delegate_execution.py",
+    "symbol": "test_delegate_scoped_engine_does_not_offer_mcp_bindings",
+    "line": 289,
+    "end_line": 316,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_delegate_scoped_engine_does_not_offer_mcp_bindings",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_wave18_delegate_execution.py",
+    "symbol": "test_child_sidecar_hides_ungranted_speak_schemas",
+    "line": 319,
+    "end_line": 340,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_child_sidecar_hides_ungranted_speak_schemas",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_wave18_delegate_execution.py",
+    "symbol": "test_spawn_rejects_already_cancelled_parent",
+    "line": 343,
+    "end_line": 361,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_spawn_rejects_already_cancelled_parent",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_wave18_delegate_execution.py",
+    "symbol": "test_failed_child_start_closes_fork",
+    "line": 364,
+    "end_line": 379,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_failed_child_start_closes_fork",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_wave18_delegate_execution.py",
+    "symbol": "test_model_schema_excludes_host_owned_completion",
+    "line": 382,
+    "end_line": 390,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_model_schema_excludes_host_owned_completion",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_wave18_delegate_execution.py",
+    "symbol": "test_fork_started_after_parent_cancel_never_runs_child",
+    "line": 393,
+    "end_line": 420,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_fork_started_after_parent_cancel_never_runs_child",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_wave18_delegate_execution.py",
+    "symbol": "test_reset_registry_cancels_live_child",
+    "line": 423,
+    "end_line": 437,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_reset_registry_cancels_live_child",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_wave18_host_evidence.py",
+    "symbol": "test_explicit_shell_command_requires_host_execution",
+    "line": 48,
+    "end_line": 65,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_explicit_shell_command_requires_host_execution",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_wave18_host_evidence.py",
+    "symbol": "test_connected_service_exact_reply_requires_mcp_result",
+    "line": 68,
+    "end_line": 79,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_connected_service_exact_reply_requires_mcp_result",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_wave18_host_evidence.py",
+    "symbol": "test_explicit_file_and_service_work_requires_both_results",
+    "line": 82,
+    "end_line": 105,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_explicit_file_and_service_work_requires_both_results",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_wave18_host_evidence.py",
+    "symbol": "test_mixed_service_result_recovers_only_requested_file_read",
+    "line": 108,
+    "end_line": 123,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_mixed_service_result_recovers_only_requested_file_read",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_wave18_host_evidence.py",
+    "symbol": "test_mixed_truncated_read_is_recovered_before_exact_completion",
+    "line": 126,
+    "end_line": 145,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_mixed_truncated_read_is_recovered_before_exact_completion",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_wave18_host_evidence.py",
+    "symbol": "test_product_tool_result_data_is_completion_evidence",
+    "line": 148,
+    "end_line": 158,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_product_tool_result_data_is_completion_evidence",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_wave18_host_evidence.py",
+    "symbol": "test_unverified_completion_is_result_grounding_failure",
+    "line": 161,
+    "end_line": 162,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_unverified_completion_is_result_grounding_failure",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_wave18_host_evidence.py",
+    "symbol": "test_explicit_search_then_read_requires_both_related_host_results",
+    "line": 165,
+    "end_line": 180,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_explicit_search_then_read_requires_both_related_host_results",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_wave18_host_evidence.py",
+    "symbol": "test_host_grounded_hyphen_variant_lands_as_exact_file_value",
+    "line": 183,
+    "end_line": 199,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_host_grounded_hyphen_variant_lands_as_exact_file_value",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_wave18_host_evidence.py",
+    "symbol": "test_one_matching_search_result_can_recover_one_safe_read",
+    "line": 202,
+    "end_line": 220,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_one_matching_search_result_can_recover_one_safe_read",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_wave18_host_evidence.py",
+    "symbol": "test_bounded_read_recovery_rejects_path_escape",
+    "line": 223,
+    "end_line": 235,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_bounded_read_recovery_rejects_path_escape",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_wave18_host_evidence.py",
+    "symbol": "test_truncated_read_cannot_verify_exact_content",
+    "line": 238,
+    "end_line": 252,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_truncated_read_cannot_verify_exact_content",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_wave18_host_evidence.py",
+    "symbol": "test_bounded_read_recovery_failure_is_not_success",
+    "line": 255,
+    "end_line": 268,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_bounded_read_recovery_failure_is_not_success",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_wave18_host_evidence.py",
+    "symbol": "test_korean_explicit_work_is_guarded_but_howto_question_is_chat",
+    "line": 271,
+    "end_line": 276,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_korean_explicit_work_is_guarded_but_howto_question_is_chat",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_wave18_host_evidence.py",
+    "symbol": "test_failed_or_denied_tool_is_not_completion_evidence",
+    "line": 279,
+    "end_line": 283,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_failed_or_denied_tool_is_not_completion_evidence",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_wave18_host_evidence.py",
+    "symbol": "test_normal_chat_does_not_require_tool_or_trigger_handler",
+    "line": 286,
+    "end_line": 290,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_normal_chat_does_not_require_tool_or_trigger_handler",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_wave18_host_evidence.py",
+    "symbol": "test_cancelled_turn_does_not_dispatch_or_report_success",
+    "line": 293,
+    "end_line": 298,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_cancelled_turn_does_not_dispatch_or_report_success",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_wave18_host_evidence.py",
+    "symbol": "test_explicit_skill_view_goal_requires_successful_host_evidence",
+    "line": 301,
+    "end_line": 316,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_explicit_skill_view_goal_requires_successful_host_evidence",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_wave18_host_evidence.py",
+    "symbol": "test_skill_view_exact_answer_can_quote_result_from_longer_skill_text",
+    "line": 319,
+    "end_line": 327,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_skill_view_exact_answer_can_quote_result_from_longer_skill_text",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_wave18_hotfix2_provider_e2e.py",
+    "symbol": "test_provider_call_ledger_records_length_before_recovery",
+    "line": 109,
+    "end_line": 134,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_provider_call_ledger_records_length_before_recovery",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_wave18_hotfix2_provider_e2e.py",
+    "symbol": "test_provider_boundary_native_read_has_real_host_evidence",
+    "line": 138,
+    "end_line": 263,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_provider_boundary_native_read_has_real_host_evidence",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_wave18_hotfix2_provider_e2e.py",
+    "symbol": "test_provider_boundary_mcp_uses_real_server_and_evidence",
+    "line": 267,
+    "end_line": 359,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_provider_boundary_mcp_uses_real_server_and_evidence",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_wave18_hotfix2_provider_e2e.py",
+    "symbol": "test_provider_boundary_todo_and_delegate_contracts",
+    "line": 363,
+    "end_line": 440,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_provider_boundary_todo_and_delegate_contracts",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_wave18_hotfix2_provider_e2e.py",
+    "symbol": "test_provider_boundary_skill_excerpt_uses_real_host_view",
+    "line": 444,
+    "end_line": 496,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_provider_boundary_skill_excerpt_uses_real_host_view",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_wave18_skill_product.py",
+    "symbol": "test_approved_custom_skill_remains_visible_after_many_bundled_skills",
+    "line": 8,
+    "end_line": 35,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_approved_custom_skill_remains_visible_after_many_bundled_skills",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_wave18_skill_product.py",
+    "symbol": "test_named_skill_view_is_not_capped_by_list_window",
+    "line": 38,
+    "end_line": 57,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_named_skill_view_is_not_capped_by_list_window",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_wave18_skill_product.py",
+    "symbol": "test_skill_view_resource_normalizes_to_skill_md",
+    "line": 60,
+    "end_line": 77,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_skill_view_resource_normalizes_to_skill_md",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_wave18_todo_product.py",
+    "symbol": "test_bound_success_mints_scoped_single_use_proof",
+    "line": 42,
+    "end_line": 61,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_bound_success_mints_scoped_single_use_proof",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_wave18_todo_product.py",
+    "symbol": "test_gui_context_turn_id_can_differ_from_engine_protocol_turn_id",
+    "line": 64,
+    "end_line": 74,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_gui_context_turn_id_can_differ_from_engine_protocol_turn_id",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_wave18_todo_product.py",
+    "symbol": "test_failed_or_ambiguous_result_cannot_mint",
+    "line": 77,
+    "end_line": 87,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_failed_or_ambiguous_result_cannot_mint",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_wave18_todo_product.py",
+    "symbol": "test_unrelated_tool_result_is_not_a_todo_completion",
+    "line": 90,
+    "end_line": 98,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_unrelated_tool_result_is_not_a_todo_completion",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_wave18_todo_product.py",
+    "symbol": "test_unbound_or_self_certifying_result_cannot_mint",
+    "line": 101,
+    "end_line": 116,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_unbound_or_self_certifying_result_cannot_mint",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_wave18_todo_product.py",
+    "symbol": "test_proof_rejects_foreign_session_changed_action_and_reuse",
+    "line": 119,
+    "end_line": 136,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_proof_rejects_foreign_session_changed_action_and_reuse",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_wave18_todo_product.py",
+    "symbol": "test_cancelled_turn_clears_active_todos_but_keeps_partial_completion",
+    "line": 139,
+    "end_line": 159,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_cancelled_turn_clears_active_todos_but_keeps_partial_completion",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_wave18_todo_product.py",
+    "symbol": "test_opaque_product_session_uses_default_persistence",
+    "line": 162,
+    "end_line": 172,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_opaque_product_session_uses_default_persistence",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_wave18_tool_surface_compact.py",
+    "symbol": "test_compact_prompt_keeps_explicit_get_state_token_visible",
+    "line": 15,
+    "end_line": 28,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_compact_prompt_keeps_explicit_get_state_token_visible",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_wave18_tool_surface_compact.py",
+    "symbol": "test_compact_surface_has_get_state_ambient_visibility",
+    "line": 31,
+    "end_line": 43,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_compact_surface_has_get_state_ambient_visibility",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  },
+  {
+    "file": "tests/test_wave18_tool_surface_compact.py",
+    "symbol": "test_compact_todo_intent_keeps_get_state_ambient",
+    "line": 46,
+    "end_line": 59,
+    "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+    "purpose": "test_compact_todo_intent_keeps_get_state_ambient",
+    "execution_status": "NOT_RUN",
+    "use": "contract evidence; negative fixtures are not assistant targets"
+  }
+]

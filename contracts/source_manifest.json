@@ -1,0 +1,3994 @@
+{
+  "source_commit": "1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+  "observed_head": "c75b75cdeb497429224457488ec5044b5eaa5832",
+  "working_tree_status": "",
+  "snapshot_path": "C:\\Users\\kwakm\\.iris-light\\training\\source-snapshots\\1ef693859ad9ab3f2c124ea03bc56102953b68fa",
+  "scope": "tracked iris Python source plus 10 named test files; no user stores or execution logs",
+  "files": [
+    {
+      "path": "iris/__init__.py",
+      "sha256": "14de4c1e4580e133e776d2446f02ac25b58a385113b10ccbb654e81a3c01e55a",
+      "bytes": 312
+    },
+    {
+      "path": "iris/__main__.py",
+      "sha256": "a2829c1544838ec73860b568d9165724fc52e8ae63b816cbc88be8d6d5fcfb02",
+      "bytes": 6715
+    },
+    {
+      "path": "iris/agent/__init__.py",
+      "sha256": "e07e889c2725d483012c51e7b8e7c0d03fb0bd2dde832458f691dd719b7d307d",
+      "bytes": 1741
+    },
+    {
+      "path": "iris/apps/__init__.py",
+      "sha256": "57facd723e680db7a28b70a781a10df2e10c94ae933a1fcee23aa8bf19d7140b",
+      "bytes": 51
+    },
+    {
+      "path": "iris/apps/_check_app_consent.py",
+      "sha256": "c4305b79dc931cae78cf5787eff00f0ae6a0c875818fd1e207bfae4d8c443ac4",
+      "bytes": 5377
+    },
+    {
+      "path": "iris/apps/_check_app_directory.py",
+      "sha256": "a7dd1399e1f108bca5d496c4fa1258d46e551253306b8519f557ab4fb3c3b2e3",
+      "bytes": 3992
+    },
+    {
+      "path": "iris/apps/_check_app_mention.py",
+      "sha256": "f5196c7bd62d24729ed8d3a6c8bde54e7068d11154200a39e5d18271cedd729f",
+      "bytes": 2072
+    },
+    {
+      "path": "iris/apps/_check_app_recommend.py",
+      "sha256": "e721388780f9bc5f85298082c7674edc6d97bf4884f6e0cbd7afb33e4e330e16",
+      "bytes": 1331
+    },
+    {
+      "path": "iris/apps/_check_chat_app_offer.py",
+      "sha256": "84f45ac2942592d2fc1fa0bb3187471feda5b2408006be22be0d57581fda3825",
+      "bytes": 2715
+    },
+    {
+      "path": "iris/apps/consent.py",
+      "sha256": "17de694e241d3caa4ab2ea3bfbeacd3a6baa8ea26ce77c09ad0aff1ba30f278d",
+      "bytes": 3625
+    },
+    {
+      "path": "iris/apps/directory.py",
+      "sha256": "c5526417e10b473f06313dc33e5fd3415b4414cadeffce568eb991fe28db4cda",
+      "bytes": 5338
+    },
+    {
+      "path": "iris/apps/mcp_resource.py",
+      "sha256": "beb02aaa88e89406cd0a889068b17acb07849aadbdd07e5a119fd88cc2b32006",
+      "bytes": 4675
+    },
+    {
+      "path": "iris/apps/mention.py",
+      "sha256": "8f67766a4f1497f57d610673ea21478674c5f6cc3eb342020c0451ad4a8f0075",
+      "bytes": 2775
+    },
+    {
+      "path": "iris/apps/offer.py",
+      "sha256": "479462402ae3aa8a224d494400e83590abd9a69e4dfd1f6ab1af7819b3d64c46",
+      "bytes": 4542
+    },
+    {
+      "path": "iris/apps/recommend.py",
+      "sha256": "d2b19fb102eed3234905b181065a4164178634efab4979f580166c4a611250ec",
+      "bytes": 1298
+    },
+    {
+      "path": "iris/assets/__init__.py",
+      "sha256": "87e2ce5c51856027914f3e68e48a65066f2347d3ef753a9b0a34c287ab356ded",
+      "bytes": 316
+    },
+    {
+      "path": "iris/assets/branding.py",
+      "sha256": "618d4c8cf42646b08794615eeb428be298dcd3c1911beef88d67c3362341183a",
+      "bytes": 1027
+    },
+    {
+      "path": "iris/assets/setup_logos.py",
+      "sha256": "0c5574a21e46191876c5c6ab9698394f1912e85995da22ce81a07a1c6c6a1578",
+      "bytes": 3512
+    },
+    {
+      "path": "iris/assets/windows_taskbar.py",
+      "sha256": "9437a4439de009208a4cdfc2bfef5f7231a2b8fd8804c3633c267b26dfcb51b0",
+      "bytes": 12838
+    },
+    {
+      "path": "iris/assistant/__init__.py",
+      "sha256": "1f31a2e325c131d6ef2bdbefdcaa050850493934e840271784f638d8b0fcfee3",
+      "bytes": 351
+    },
+    {
+      "path": "iris/assistant/external_agent_adapter.py",
+      "sha256": "1aab89f497b61aa2042e1406a81fbd52dbee837964ea117e7762f566ee41158c",
+      "bytes": 613
+    },
+    {
+      "path": "iris/audio/__init__.py",
+      "sha256": "3e6b2dd2c1b3a4815acc2ec04cd2c5b7a0c8bf6b8a010cfe3bb326493e71c516",
+      "bytes": 364
+    },
+    {
+      "path": "iris/audio/aec.py",
+      "sha256": "4b70a658a4f6370af6e6a4496e1882f1b0d2a79f6e762364067b1a3bf516c3c8",
+      "bytes": 4969
+    },
+    {
+      "path": "iris/audio/alert_speech.py",
+      "sha256": "66caf7521c5f134b2125cb2ab3483d83d3e129f04b7fbaf8cb422b5cfbdd7db1",
+      "bytes": 7934
+    },
+    {
+      "path": "iris/audio/mic_level.py",
+      "sha256": "6b66bf4b6d555cfada8ebc425e4121edec131b534bed32ded05dd23291e4cb02",
+      "bytes": 1003
+    },
+    {
+      "path": "iris/audio/mic_state.py",
+      "sha256": "a753c0197d206a298fb220dfbe8c001dccf5297c420318b729c982e21569854f",
+      "bytes": 629
+    },
+    {
+      "path": "iris/audio/microphone_controller.py",
+      "sha256": "75d9d89b44bc6f3b762072ec02898b51662e809acbc831ba5780248b198e01aa",
+      "bytes": 6973
+    },
+    {
+      "path": "iris/audio/pcm_convert.py",
+      "sha256": "548f37ee9f5dc940d8f545b3a7573cb9ecb8afc3cfc64c0b84b9aec14cc07052",
+      "bytes": 3255
+    },
+    {
+      "path": "iris/audio/pcm_player.py",
+      "sha256": "a0330aa2da6ced158e7979fecb9ed0113c7a470d8ad9cfb521cbe509f5bf6dcc",
+      "bytes": 7518
+    },
+    {
+      "path": "iris/audio/pcm_stream.py",
+      "sha256": "2a417a0143c7295c48da2a62dc9b4fb7d8683cf4bdf45f90ffb8f69612cc2880",
+      "bytes": 1715
+    },
+    {
+      "path": "iris/audio/pitch_shift.py",
+      "sha256": "b21f3daf5b473871272f3c51195d1171e609a6e8871f5cbd9ea8e9177fe316a6",
+      "bytes": 8098
+    },
+    {
+      "path": "iris/audio/recorder.py",
+      "sha256": "9d5569f45fc30326bd47e4ac5de2f4aab9a6aa8542eb3e839f2b2409c9730531",
+      "bytes": 14274
+    },
+    {
+      "path": "iris/audio/silero_vad.py",
+      "sha256": "2784ff70deb10cbf25f722067d4df89da35094449b91354263e74ecef2c6788b",
+      "bytes": 8455
+    },
+    {
+      "path": "iris/audio/speech_gate.py",
+      "sha256": "6edf9cd4c1ca9e3b31cb270390ff370e796a5ebe84e1d1297fa0a75af6494344",
+      "bytes": 4940
+    },
+    {
+      "path": "iris/audio/stt_queue.py",
+      "sha256": "9373138eea6bee1c8fe900dc79f9ed9be7f1feee5b66fc2647ad3fcfe2b33056",
+      "bytes": 4459
+    },
+    {
+      "path": "iris/audio/text_normalizer.py",
+      "sha256": "d456e208ba1101f504a98efc77e629768b983b4cf0acca0a65ac38191b48d682",
+      "bytes": 5893
+    },
+    {
+      "path": "iris/audio/tts_pipeline.py",
+      "sha256": "484e41867850aea8930df721ae72373d5e682b73980c75c7625e181309bcf12d",
+      "bytes": 12124
+    },
+    {
+      "path": "iris/audio/voice_effects.py",
+      "sha256": "21df45550fd16a7e121fe7b19beeda5724749ca5c345223f06d81ec6da3c7036",
+      "bytes": 4534
+    },
+    {
+      "path": "iris/audio/voice_runtime_client.py",
+      "sha256": "b67b6207d34676949b457360c68ea9b06d92e28aa71f5adfc56fb57bbc1284de",
+      "bytes": 12614
+    },
+    {
+      "path": "iris/audio/voice_runtime_manager.py",
+      "sha256": "e9dc32cdfb6545a05e9ef25e9110bf7ba7c1045d369b9bba28be10787084d59e",
+      "bytes": 10691
+    },
+    {
+      "path": "iris/audio/workers.py",
+      "sha256": "519e54ecaea3cb9a318c02f16f6d19e9e9bd2fb9cdce731c641952758041612b",
+      "bytes": 10915
+    },
+    {
+      "path": "iris/automation/__init__.py",
+      "sha256": "ae1a997120869680864e7333ecfcd7bb0c2d78b3eadbcfb1ad68318a6a1f6903",
+      "bytes": 277
+    },
+    {
+      "path": "iris/automation/ide_input.py",
+      "sha256": "833a9300534c5be1b24f3793d5b0ee11764f9e74d3203ee12f495a0733b61ec7",
+      "bytes": 18848
+    },
+    {
+      "path": "iris/automation/window_controller.py",
+      "sha256": "96c815ccea56b6cd27d8ab03da98c689d2bb8625f21502a6d9764e4909669940",
+      "bytes": 13254
+    },
+    {
+      "path": "iris/browser/__init__.py",
+      "sha256": "a83f402de3888710a98570490da8210452ac475628e832ab3b939f3c4ea9c9b7",
+      "bytes": 938
+    },
+    {
+      "path": "iris/browser/_check_bridge_frames.py",
+      "sha256": "ece7c71411b4f33084c91f109efbc839e413c8edbf9ca05791a6079733c5d978",
+      "bytes": 6334
+    },
+    {
+      "path": "iris/browser/_check_bridge_snapshot.py",
+      "sha256": "04fd8ae341e443cd2bf6406078dc36093f12bb3dec92f04f8306caaf88f2146d",
+      "bytes": 6604
+    },
+    {
+      "path": "iris/browser/_check_intent.py",
+      "sha256": "0eaefa8e32f946c72869069d623264dcf25d74fafbbf75b874cd117903d0f58e",
+      "bytes": 13190
+    },
+    {
+      "path": "iris/browser/_driver.py",
+      "sha256": "003ba7601daaef64025cd0a78a2821d0117d8824f455e0e6ce745d6245e75d63",
+      "bytes": 33222
+    },
+    {
+      "path": "iris/browser/observation.py",
+      "sha256": "588f2bff52bbe4410a40f58558045ecf5af505d625752128c0b5e953eda2a83a",
+      "bytes": 9566
+    },
+    {
+      "path": "iris/browser/registry.py",
+      "sha256": "db1105d1499098c39ee4b6641c5838fa7ec5d90e5f015a953b4781d8980fc033",
+      "bytes": 10265
+    },
+    {
+      "path": "iris/browser/search.py",
+      "sha256": "4fde7f59f43ef65107f22e49a271fdd37e237f3af2335a7bebd5975275e17c2c",
+      "bytes": 976
+    },
+    {
+      "path": "iris/browser/session.py",
+      "sha256": "fdf0421ab531364514318bb560938901f0256ec05d3429d5b475975760e4108a",
+      "bytes": 25400
+    },
+    {
+      "path": "iris/browser/stale_ref.py",
+      "sha256": "bca404d6f2e3d0b20b1c328128d5644c95c35eea77fd1db464779f20d7c4d1ac",
+      "bytes": 2899
+    },
+    {
+      "path": "iris/browser/types.py",
+      "sha256": "bef346abe1d8945047a84c514dea98bc5fe73760695dd33af3efee6b8db425b9",
+      "bytes": 10474
+    },
+    {
+      "path": "iris/browser/youtube.py",
+      "sha256": "1394098edde881cdc9dc829b926696a31b5ee58faf1ee890d2d1e11474b75111",
+      "bytes": 1797
+    },
+    {
+      "path": "iris/config/__init__.py",
+      "sha256": "b9f05806c2215c342f12c9ccecf84ef25fe7c2ea91ef28646d29afb46a65a0bf",
+      "bytes": 276
+    },
+    {
+      "path": "iris/config/_check_iris_agent_policy_settings.py",
+      "sha256": "d389ac049e480818e5474927606431354a52b80abaa9cad38f09c9718d8e2b4a",
+      "bytes": 1519
+    },
+    {
+      "path": "iris/config/_check_iris_agent_settings_names.py",
+      "sha256": "6f6f629bae87f1035f72338d76883dce9cc2b112fc1d87e5c5b0916ea887c4bc",
+      "bytes": 750
+    },
+    {
+      "path": "iris/config/settings.py",
+      "sha256": "2e586ea714bd0cc46f6b0bd657aea4159bef85f1fde4535df9c72d1344cb9691",
+      "bytes": 3249
+    },
+    {
+      "path": "iris/context_budget.py",
+      "sha256": "b5aec4184cb4efafbc3b740f2a7d20ce63ad6481b481b14a3f17c81da8f53881",
+      "bytes": 575
+    },
+    {
+      "path": "iris/core/__init__.py",
+      "sha256": "80eb0bba661eda8e0041959f3bab6d48d889fc5953d3bf7d07ec4de12d0ea781",
+      "bytes": 249
+    },
+    {
+      "path": "iris/core/activity_privacy.py",
+      "sha256": "e7d7fccb5cbd059b1aadf453f591a8b1f5039f918574c78f4f479b1fb5a4b317",
+      "bytes": 7639
+    },
+    {
+      "path": "iris/core/activity_sink.py",
+      "sha256": "adfa0674c3ecbb08cd6e720b739882d3dbc8b27f4b919e5fc1e65ef844e924f4",
+      "bytes": 795
+    },
+    {
+      "path": "iris/core/chat_block_parser.py",
+      "sha256": "1a8394cde27d439eb41726dff8364f5f58804ab169b049228a33e1ef4ada4202",
+      "bytes": 11721
+    },
+    {
+      "path": "iris/core/chat_citations.py",
+      "sha256": "b060c58fa22bd80defb478ed9f65a25cd500fc137640b6ea662c4f2cdb6d42e3",
+      "bytes": 5392
+    },
+    {
+      "path": "iris/core/markdown_text.py",
+      "sha256": "ac4494f97c1ebae2166b712b68cc3c8130255c5a3bad80126ae8b92c5ca72e15",
+      "bytes": 3190
+    },
+    {
+      "path": "iris/core/message_parts.py",
+      "sha256": "257f117f4517c91834c4cc363e4dae39a296dc2f2879319b02786a3976bbbc4b",
+      "bytes": 11051
+    },
+    {
+      "path": "iris/core/part_contract.py",
+      "sha256": "2ddc0322d1f296e36480550acc6cc4833bcbd21343cf820318aac14742f35b40",
+      "bytes": 9395
+    },
+    {
+      "path": "iris/core/part_stream.py",
+      "sha256": "4791acc99ed91b205059607f21bc99f0240cb174136c03cb820331a835ced87c",
+      "bytes": 7771
+    },
+    {
+      "path": "iris/core/state_machine.py",
+      "sha256": "337eade51b0c187bd20bb494d6d6af4338ac43c2b1e346bbecd9cef79beb7c26",
+      "bytes": 1176
+    },
+    {
+      "path": "iris/csv_parser.py",
+      "sha256": "7319003c52e2116fdefbce531f34a3b12e94e198ef08d2cdc5d5f1111fefc6a8",
+      "bytes": 1249
+    },
+    {
+      "path": "iris/engine/__init__.py",
+      "sha256": "0078662edfece7078fb5195ad71942ac50b646847fd3eeb58e5babe400a97d21",
+      "bytes": 1428
+    },
+    {
+      "path": "iris/engine/_check_agent_entry_owned.py",
+      "sha256": "a0d4e67a63b7957e82228ea093dee1244d3d2f585d4f09871d0177ad6e9104e4",
+      "bytes": 1642
+    },
+    {
+      "path": "iris/engine/_check_app_ui_event.py",
+      "sha256": "017b5cb69f7b69889110d022970adddc9b49d73cf33e65a9b8047b508114eaab",
+      "bytes": 4219
+    },
+    {
+      "path": "iris/engine/_check_billing_fail.py",
+      "sha256": "64e6eb59619fa35ae87c4f985d9f72e0f2affa3aa11aa96281bb45a8e08703db",
+      "bytes": 1760
+    },
+    {
+      "path": "iris/engine/_check_cancel_propagation.py",
+      "sha256": "bf60756a1dc3a6ba21690ec76af3f4f7eb0a1573cbcc9a17117a91c80b651041",
+      "bytes": 6767
+    },
+    {
+      "path": "iris/engine/_check_ensure_ready_ollama_options_guard.py",
+      "sha256": "57008194b849c2b2c212386e176d3c0d9a063e4e221a0b83ad76a7a00f15a44e",
+      "bytes": 4090
+    },
+    {
+      "path": "iris/engine/_check_external_app_ui.py",
+      "sha256": "b8bd4a9a2f3f84eb053f834305df153163b97370e63633bee7df6923f85a23f5",
+      "bytes": 8821
+    },
+    {
+      "path": "iris/engine/_check_iris_agent_sidecar_only.py",
+      "sha256": "1fceb4931a4343e98cc84ded5355c7d34c2ee3658b689fba26af9b47336f3c43",
+      "bytes": 2813
+    },
+    {
+      "path": "iris/engine/_check_post_turn_end_stall.py",
+      "sha256": "2f4e55359b1eaa32e7341eba7d76b0ba6a196a4b4b67b9b05ae5a99ed4606c5c",
+      "bytes": 7223
+    },
+    {
+      "path": "iris/engine/_check_shell_assist_nudge.py",
+      "sha256": "5068117e49d56ca6b4bc76063fef339f9febc2f575c9eaf18c8edf3ca80776b7",
+      "bytes": 2087
+    },
+    {
+      "path": "iris/engine/_check_sidecar_app_ui_emit.py",
+      "sha256": "5baa934ea9009353584308729b21e256ae1ee4b5c1d55d82a6ab450dc54034c8",
+      "bytes": 3092
+    },
+    {
+      "path": "iris/engine/_check_sidecar_utf8.py",
+      "sha256": "279f3d0c45d2a404ca0a0c63088fcbacdae4708ffc548a5f49ff332d934b2271",
+      "bytes": 1959
+    },
+    {
+      "path": "iris/engine/_check_tool_surface.py",
+      "sha256": "d868139e05ef0ccc8cd0321b9932a858081323966e856ea5bc8cb82b042c0085",
+      "bytes": 2946
+    },
+    {
+      "path": "iris/engine/_check_tool_use_line.py",
+      "sha256": "7d43bc61612c0b4c95f731b881d379fa8cb5a590bfc87a7c528b3d9e3ba6fa40",
+      "bytes": 2779
+    },
+    {
+      "path": "iris/engine/_check_turn_idle.py",
+      "sha256": "669583346141540be64564aa025b468a1e09c0236e41c26f10720be404c87656",
+      "bytes": 2699
+    },
+    {
+      "path": "iris/engine/_home.py",
+      "sha256": "5ff00059146173b2c903af097d82606419c59f3122a1bc5d346d19d648b33e66",
+      "bytes": 6078
+    },
+    {
+      "path": "iris/engine/_sidecar.py",
+      "sha256": "fb9c7c107a5d6e06ed1271ec191382c7e1acee6fe4e4451e8955019f497495c5",
+      "bytes": 2763
+    },
+    {
+      "path": "iris/engine/_sidecar_main.py",
+      "sha256": "de9827c798f9346e00cc60fe1bd714861a651b5ef1274c09dd434a3965f81ae6",
+      "bytes": 69167
+    },
+    {
+      "path": "iris/engine/agent_entry.py",
+      "sha256": "195475fccd5ea34487f97d1cc34e39fbc15936cddc873bcbbeb26e4d7573eb73",
+      "bytes": 373
+    },
+    {
+      "path": "iris/engine/app_ui.py",
+      "sha256": "c521843a1e4df15fce0c7f4add745935e9142eb20e0525a66616d2cda30f956b",
+      "bytes": 6789
+    },
+    {
+      "path": "iris/engine/diagram_tool_nudge.py",
+      "sha256": "b0a7abae0918ddfe22f9d60c59e29bdc380c732fc231a490aa66cddfdbd153c0",
+      "bytes": 4435
+    },
+    {
+      "path": "iris/engine/runtime.py",
+      "sha256": "8d3c3006671b32e1864f5979dd6260ec7a0e087ee7f1b98d89f592be469a358c",
+      "bytes": 60471
+    },
+    {
+      "path": "iris/engine/shell_assist_nudge.py",
+      "sha256": "fb8c10fc42a93330c4b52ce53d8e8ccc0c5aca940215305804795a3d8e1672fa",
+      "bytes": 3526
+    },
+    {
+      "path": "iris/engine/tool_error_budget.py",
+      "sha256": "265ab65434d4cc918030a033eccc805ae921371be605329bf156cc7fe4735996",
+      "bytes": 2916
+    },
+    {
+      "path": "iris/engine/tool_surface.py",
+      "sha256": "28853282537d6bf5dceb6b5b3ed55c21e1bc501a6bdeacd6e6cb54cd69b38fe4",
+      "bytes": 16958
+    },
+    {
+      "path": "iris/engine/types.py",
+      "sha256": "acc7d91ab407b82bbf596e6f7369fb9a3e372be6d4cc88f381f70f02aaf6843d",
+      "bytes": 10313
+    },
+    {
+      "path": "iris/infrastructure/__init__.py",
+      "sha256": "b390f605c7e38a7e32909d9658b540ed462c8823ac5801c36f4f4bf40c5f8b52",
+      "bytes": 352
+    },
+    {
+      "path": "iris/infrastructure/_check_absorbed_tool_aliases.py",
+      "sha256": "b99a5b1f34c223d5f9902a898ac9df2afd5ed49cedd520f75d1f0ec9027bdae5",
+      "bytes": 6482
+    },
+    {
+      "path": "iris/infrastructure/_check_absorbed_tool_wire.py",
+      "sha256": "e4daa3298830b02c8958c75c71af17ac5e84a4c8b48646ee7b814007bdfbec42",
+      "bytes": 15799
+    },
+    {
+      "path": "iris/infrastructure/_check_api_model_eol_loop.py",
+      "sha256": "1b82a77224093ebf439c4d5ec02a92b8be34419419c519e704c5867d40040fd0",
+      "bytes": 1619
+    },
+    {
+      "path": "iris/infrastructure/_check_ffc03_residual_absorb.py",
+      "sha256": "cf0ada15e03855e2af8493a88ef8522a6a83aea56754cce96356e7029492dc30",
+      "bytes": 6502
+    },
+    {
+      "path": "iris/infrastructure/_check_local_model_catalog.py",
+      "sha256": "06b6ad10f4f9eef21caf1e376d0f82ef6c2b6121ca098bb57be7dedaf0029b9d",
+      "bytes": 2918
+    },
+    {
+      "path": "iris/infrastructure/_check_local_vision_delete.py",
+      "sha256": "622c9ef6e4e987bf0697f09a5c7c4e2bf59bc54cfdd3636a5b31bd7fbd8740c8",
+      "bytes": 2406
+    },
+    {
+      "path": "iris/infrastructure/_check_model_blurb_ko.py",
+      "sha256": "4d372aba51e407a2ea87ec2e474b06013b5f73b6361cd1b042b7676bdec77826",
+      "bytes": 1520
+    },
+    {
+      "path": "iris/infrastructure/_check_model_roster.py",
+      "sha256": "31fa6b1bb63a4ad70c4904df8d9f56b1c7438b99c060deaf83cc8c67a58b21ec",
+      "bytes": 10511
+    },
+    {
+      "path": "iris/infrastructure/_check_model_roster_persist.py",
+      "sha256": "a6d338b9f4c845e236a0b0bbeeecc329e32577a100765f50bd2d719b56d77bb4",
+      "bytes": 4685
+    },
+    {
+      "path": "iris/infrastructure/_check_native_tool_binding.py",
+      "sha256": "660193b31a69533f8b3d6310754adb320530284267dad286d13e6328cea64958",
+      "bytes": 7642
+    },
+    {
+      "path": "iris/infrastructure/_check_native_tool_hermes_disabled.py",
+      "sha256": "9b9b3fbc96f5ae68b09f821433592b7d6fb4702252fe39df9c073e6bce49fd21",
+      "bytes": 6682
+    },
+    {
+      "path": "iris/infrastructure/_check_provider_resolve.py",
+      "sha256": "3c5703156d5b41a323d5d65d60fdf0820bb6471c5eb9e666b429d701aabebe13",
+      "bytes": 9963
+    },
+    {
+      "path": "iris/infrastructure/_check_pull_progress_throttle.py",
+      "sha256": "8c13514daf750fdb8fb117e16debe7f10c683ca66c5ac9ead20955db7108f151",
+      "bytes": 2581
+    },
+    {
+      "path": "iris/infrastructure/_check_speak_surface_shell.py",
+      "sha256": "9d323e5a81884b15dbcba83fe90da1fc79484f86663fc824a87b601318aa25a0",
+      "bytes": 2405
+    },
+    {
+      "path": "iris/infrastructure/_check_tool_contract.py",
+      "sha256": "62cb2ce86aad8f72b1f7a0f6ff7f5ad2f360cdedff7a149650578e414403da1c",
+      "bytes": 16321
+    },
+    {
+      "path": "iris/infrastructure/_check_tool_json_as_content.py",
+      "sha256": "ed22a3f5915d7ddb854200a795671d34cf40e04fab01c9ace825aa07f78cda5b",
+      "bytes": 2349
+    },
+    {
+      "path": "iris/infrastructure/_check_unified_runtime_baseline.py",
+      "sha256": "2ca73825637ca71644b0e15c8e6ecb1b784e05aea50138bd002f29a39420711e",
+      "bytes": 4552
+    },
+    {
+      "path": "iris/infrastructure/absorbed_tool_aliases.py",
+      "sha256": "44448f3c948eda1800e028510aa67343425da85c4080e303ad73916aefe9cc0d",
+      "bytes": 4524
+    },
+    {
+      "path": "iris/infrastructure/agent_runtime.py",
+      "sha256": "2fea04404be7ee5ab0161e9b0a65cf1f386c37a47672f209f4c39494ee9fed3f",
+      "bytes": 24051
+    },
+    {
+      "path": "iris/infrastructure/agent_tool_registry.py",
+      "sha256": "66435438db8f83e61a90ac170046fd35c8e859f7517d38efdcaad67e75029ca5",
+      "bytes": 21609
+    },
+    {
+      "path": "iris/infrastructure/api_model_meta.py",
+      "sha256": "f53a7a1ab5cf5f4473e5aa086aab1b793a025ce585eefb1afb9bd4f01b44c9f9",
+      "bytes": 6193
+    },
+    {
+      "path": "iris/infrastructure/api_quota.py",
+      "sha256": "1bc1d58aab602b25857629caa7441f378eae82e750e7bd6c44ab6784b7ad49d0",
+      "bytes": 6515
+    },
+    {
+      "path": "iris/infrastructure/calendar_agent.py",
+      "sha256": "7838ac0176af9fc53742c8fac0c2883fadd6e961d2304f13b66ad9c084c4fd07",
+      "bytes": 3315
+    },
+    {
+      "path": "iris/infrastructure/email_client.py",
+      "sha256": "cb7e278353bdd76d1d6645f63ea465c61216b024c38029bd79f536be13732863",
+      "bytes": 25579
+    },
+    {
+      "path": "iris/infrastructure/external_api_keys.py",
+      "sha256": "87320741a66b20ef49647950508bd890a3e257371409bc5ec85c6899f08d6ab8",
+      "bytes": 14848
+    },
+    {
+      "path": "iris/infrastructure/iris_agent_client.py",
+      "sha256": "f360163b1132ce181657940f0cfdaf1150bb49da7e2b918e4f847e74f5319875",
+      "bytes": 44254
+    },
+    {
+      "path": "iris/infrastructure/iris_agent_credentials.py",
+      "sha256": "285f1364882b90c5712ee7f36654e8505736deeab4be943020c8651ba6ad3e2c",
+      "bytes": 2361
+    },
+    {
+      "path": "iris/infrastructure/iris_agent_errors.py",
+      "sha256": "52bc2f4e49b968986d82c9d0f9cd4642d7fc72ffaed25bf340bb7bf9ee3876ce",
+      "bytes": 12777
+    },
+    {
+      "path": "iris/infrastructure/iris_ide_client.py",
+      "sha256": "55e99b37d5545c12bf18504f6918079cb99be8e47feacf7a2bf88cf657f5088d",
+      "bytes": 11819
+    },
+    {
+      "path": "iris/infrastructure/kr_holiday_client.py",
+      "sha256": "8e32ea439baaafaa707be5271b5f5aac2950322592ad24f52b1dc51d7fe4ba31",
+      "bytes": 4137
+    },
+    {
+      "path": "iris/infrastructure/local_model_catalog.py",
+      "sha256": "7e616e0a31e170673e8fb04239e5c3091e03e3d5a9293022ff30bc0bd87b192c",
+      "bytes": 3924
+    },
+    {
+      "path": "iris/infrastructure/local_vision.py",
+      "sha256": "0516926460330c771bb9b74581c71efbf2d0aba68befeb88e2d6e68bfb3455bf",
+      "bytes": 8341
+    },
+    {
+      "path": "iris/infrastructure/map_place_search.py",
+      "sha256": "8facb8cf5d73afa2619f3419afc068162058d3ae5b40ec1616a26f08f52d0dc2",
+      "bytes": 2749
+    },
+    {
+      "path": "iris/infrastructure/model_blurb_ko.py",
+      "sha256": "bc3d59484baaab4e9e0942389c383f749f300a5d0540b128e1aa8e4a62fb7e60",
+      "bytes": 3272
+    },
+    {
+      "path": "iris/infrastructure/model_descriptions.py",
+      "sha256": "92db69e957425cbe9c09eb56a74ade43704c91d0e94a2a4a47f17ed036292cfd",
+      "bytes": 4182
+    },
+    {
+      "path": "iris/infrastructure/model_roster.py",
+      "sha256": "07f3738cfea0bdfd92973844dd529cf73bd4196efc0a43aaf978efa8a338261a",
+      "bytes": 14403
+    },
+    {
+      "path": "iris/infrastructure/ollama_client.py",
+      "sha256": "38a2a400105ff113fbff63ec8bcacc84392aee84ca730f6df5120b9dc2ffdb74",
+      "bytes": 34609
+    },
+    {
+      "path": "iris/infrastructure/ollama_usage.py",
+      "sha256": "e9ed295254ec18f649244f023b19b253bf9b01aeef50819f9de5fdaa04182c17",
+      "bytes": 10802
+    },
+    {
+      "path": "iris/infrastructure/openai_compat_client.py",
+      "sha256": "927128fab5bd8ce0bb12fd98f6232277fd3b430ac60c7f4bb5a9ac4149401505",
+      "bytes": 16529
+    },
+    {
+      "path": "iris/infrastructure/serpapi_client.py",
+      "sha256": "ac616fcfc12b3f5e7730a49801d64f976e75c62bafd2d4cf97820a8879708d6e",
+      "bytes": 3328
+    },
+    {
+      "path": "iris/infrastructure/speak_capability.py",
+      "sha256": "ed4733c4a4c51fa7cae6248c1f00e62345b30e2bfaf4c191ba601849accfa1c2",
+      "bytes": 87023
+    },
+    {
+      "path": "iris/iris_agent_login_warm_cli.py",
+      "sha256": "33faa5b65c459d5af799d88860aa6c7b2fd115e7d57f2d9c3e1af89b8097abe9",
+      "bytes": 2113
+    },
+    {
+      "path": "iris/knowledge/__init__.py",
+      "sha256": "ea0d6bbdec3af883e65328e367b4476c91521df5bcdd0e28c15eda7c1194f315",
+      "bytes": 322
+    },
+    {
+      "path": "iris/knowledge/_check_extraction_cache.py",
+      "sha256": "f8f3d0651c10c237ddf68f24bd7519bf41dabe19c130daa88e5da2cad1839fb8",
+      "bytes": 6220
+    },
+    {
+      "path": "iris/knowledge/_check_grid_extract.py",
+      "sha256": "34527894cf609b817255c26e53f19db70435759971352df2ed86adc344c5ed48",
+      "bytes": 2622
+    },
+    {
+      "path": "iris/knowledge/_check_ocr_cancel.py",
+      "sha256": "a4fbf1e02f2cf02e4750a6a10f88387b6587b95b5c7ad88ff076ff2c1a1f3f75",
+      "bytes": 4121
+    },
+    {
+      "path": "iris/knowledge/_check_wiki_filing.py",
+      "sha256": "a5f40b6052eaefe3d7560cbf24cc681b039a348b38c11266b9595bab99c34238",
+      "bytes": 9606
+    },
+    {
+      "path": "iris/knowledge/_ffc05_pdf_fixture.py",
+      "sha256": "ed43632d484da57c7904b352ad9249138e9c16c3e5d58b24e054cc7947112cf5",
+      "bytes": 1259
+    },
+    {
+      "path": "iris/knowledge/answer_grounding.py",
+      "sha256": "12713faefcdf4dcf22eb5c0cbd167ef4cf5b3cedacbb2711964e313e7c9e61a2",
+      "bytes": 7749
+    },
+    {
+      "path": "iris/knowledge/code_index.py",
+      "sha256": "0e5c3835fe4959396b01a85fcb8b38b868d72bc1f9e12a1306401fc766f21404",
+      "bytes": 3919
+    },
+    {
+      "path": "iris/knowledge/code_note_prompt.py",
+      "sha256": "3e6b7f4257ea2c14bb56781c98c788b03d81f61eae9dad301b16385f29994122",
+      "bytes": 7168
+    },
+    {
+      "path": "iris/knowledge/content_extract.py",
+      "sha256": "d221742fff478ca6409d6bf4213be3ed60efa1de13cf672389699fcd4a3f020c",
+      "bytes": 36798
+    },
+    {
+      "path": "iris/knowledge/extraction_cache.py",
+      "sha256": "e91cf3a2b65b2e7c4d3356d78b7b71d5987b93fd83e51185dde3a19488287466",
+      "bytes": 11818
+    },
+    {
+      "path": "iris/knowledge/grid_extract.py",
+      "sha256": "e4bf70480491724224b09e63a6fefc73b7db03cff7d73c991ed9e3f91136eb86",
+      "bytes": 11938
+    },
+    {
+      "path": "iris/knowledge/history_index.py",
+      "sha256": "8d47e40850f9b9058b48c07d9ac43be8b3d900dfc100073fa0cc35db3e63e571",
+      "bytes": 24716
+    },
+    {
+      "path": "iris/knowledge/history_store.py",
+      "sha256": "b132b2f4cbc50df665c99b2b64971c25f768a23e9957a0602409590a1261cca8",
+      "bytes": 15194
+    },
+    {
+      "path": "iris/knowledge/ide_project_log.py",
+      "sha256": "382656517b79235b420515aa58db177cdc8196d0e8a07bc8cf2ae5e8480f2a2c",
+      "bytes": 4443
+    },
+    {
+      "path": "iris/knowledge/iris_state.py",
+      "sha256": "a8687f6e9df57422103b0c56f3573380015ccba949177454c72081a65f0fe4c1",
+      "bytes": 15935
+    },
+    {
+      "path": "iris/knowledge/iris_wiki.py",
+      "sha256": "fbe7dfef48898e13d37fa0e742a8fb737f93399a411abdbfa88772826bf23aa5",
+      "bytes": 18626
+    },
+    {
+      "path": "iris/knowledge/lab_script_dump.py",
+      "sha256": "e9dbb9cd47e29de7b5d5a0bd222f63bdcecdd38d22ef174e60057d205302f377",
+      "bytes": 11429
+    },
+    {
+      "path": "iris/knowledge/material_excerpt.py",
+      "sha256": "56af3cf8a3ad783f905bd98b1f6f6aff21c789e1d806705b9dd6517304f91508",
+      "bytes": 8284
+    },
+    {
+      "path": "iris/knowledge/obsidian_vault.py",
+      "sha256": "6c418396116503540d38759a68b18e738605a5b1b7552f0a4c8426f285e27095",
+      "bytes": 1725
+    },
+    {
+      "path": "iris/knowledge/page_vision.py",
+      "sha256": "a50439051ec14c2135a37260fea3a588fedcce24f67a80dc58b76253de753e1f",
+      "bytes": 3459
+    },
+    {
+      "path": "iris/knowledge/pdf_export.py",
+      "sha256": "d49af66ff24b4b884a6678e6c4f4808a2b1bc7c8df10a4a6b51c77a2629f5a17",
+      "bytes": 10274
+    },
+    {
+      "path": "iris/knowledge/pdf_job.py",
+      "sha256": "e868b9d9974b35548f143e5e1b2d0225c46cdec83b794fcaf8a9cae6857c93ed",
+      "bytes": 3165
+    },
+    {
+      "path": "iris/knowledge/project_wiki.py",
+      "sha256": "2abf99f3eb8a8413e1a1c983f99cd92c5dbfe5102e5244e1baeba65e21da6c64",
+      "bytes": 5130
+    },
+    {
+      "path": "iris/knowledge/wiki_claim.py",
+      "sha256": "8e2dd04bf1dbc4d74c032a71efc91038aa407f3e250e9032383084d223ddc952",
+      "bytes": 2600
+    },
+    {
+      "path": "iris/knowledge/wiki_classify.py",
+      "sha256": "f20a3a4568710009032ae2d4119f9b6c84d52c7a25baedf280f683b56667358f",
+      "bytes": 7813
+    },
+    {
+      "path": "iris/knowledge/wiki_command.py",
+      "sha256": "307793495e00335e8aae30a86fbfcf8d32691dadd4d58288efe8ce22a640a11c",
+      "bytes": 10161
+    },
+    {
+      "path": "iris/knowledge/wiki_filing.py",
+      "sha256": "ea86533dec7dba3b457a1f9896b64cfa0454a642fbd01049dd2b8939f36debd1",
+      "bytes": 4871
+    },
+    {
+      "path": "iris/knowledge/wiki_import_ops.py",
+      "sha256": "bb12462c6ac12a1e8a79b6f812a821826cec46fbb2a1e933386580883f8a234e",
+      "bytes": 10872
+    },
+    {
+      "path": "iris/knowledge/wiki_links.py",
+      "sha256": "9f659f29acb186fe8b11817b216e11a0333e805ad6a4af3d78b5b2df5de5332f",
+      "bytes": 2286
+    },
+    {
+      "path": "iris/knowledge/wiki_move.py",
+      "sha256": "e9cf96164a7dab920c9e76536998ac55458954da6b983ede07c778c64052c570",
+      "bytes": 6340
+    },
+    {
+      "path": "iris/knowledge/wiki_note_index.py",
+      "sha256": "6fd3451b842afedecef410cc2c8ebc1580e035a386382631d4718fe8ff1c0b06",
+      "bytes": 16681
+    },
+    {
+      "path": "iris/knowledge/wiki_ops.py",
+      "sha256": "71cb4e9d07e6db6c98cdd5d172e2438342a3e996f6a8bc27265315c381383712",
+      "bytes": 14112
+    },
+    {
+      "path": "iris/knowledge/wiki_original.py",
+      "sha256": "4a88fd0a270f46176f23f8230dd4f59b87282ae3b03b13a0026c3cd4b15b415a",
+      "bytes": 14037
+    },
+    {
+      "path": "iris/knowledge/wiki_places.py",
+      "sha256": "33195f29f1bcc3e4bf72b052ba49a8291afe6976c8575d9d842f2a4526b7b4d9",
+      "bytes": 4952
+    },
+    {
+      "path": "iris/knowledge/wiki_quote.py",
+      "sha256": "159649a088ba1b9c52cbbb4f31cd6537e86340fcd842b4d7cd997c03c732d0f0",
+      "bytes": 2780
+    },
+    {
+      "path": "iris/knowledge/wiki_save_intent.py",
+      "sha256": "b568258d206a3d93822583f1243b348fb6a1cfe3384707d7643b778d4ccd116d",
+      "bytes": 6705
+    },
+    {
+      "path": "iris/knowledge/wiki_session.py",
+      "sha256": "e846a8a49e53a7b007ffdac582aeeff4fc21b59dd21947e076b8d9243319f799",
+      "bytes": 5617
+    },
+    {
+      "path": "iris/knowledge/wiki_summarize.py",
+      "sha256": "cdd8d428d10e339be9245e68d782be98e4232a1fb7016d7198431ea711679a92",
+      "bytes": 4916
+    },
+    {
+      "path": "iris/knowledge/wiki_term_explain.py",
+      "sha256": "996ff69eec19449ea5ae1e0d65c63ada4627d6a43403563825fd53445ba4cd77",
+      "bytes": 2947
+    },
+    {
+      "path": "iris/learning/__init__.py",
+      "sha256": "68972c6328abd7340450e3683a51048fac28a3fb197d9d2ccbebacd274b99d6e",
+      "bytes": 639
+    },
+    {
+      "path": "iris/learning/aloha_adapter.py",
+      "sha256": "8c9d5933a35d6b6dacad9011177d4bd6039fd9dcf36e8170f4a49077f8dc55b3",
+      "bytes": 5112
+    },
+    {
+      "path": "iris/learning/aloha_executor.py",
+      "sha256": "efe34edee861f5bad76f18e9ed1e12c2a85d0d52b28eb849a4ae9b4da14c42cb",
+      "bytes": 8881
+    },
+    {
+      "path": "iris/learning/aloha_learner.py",
+      "sha256": "16b203afbf7b0c937af07635ca6121a268ffd2e3aae4e53efbf41c23f9414956",
+      "bytes": 18365
+    },
+    {
+      "path": "iris/learning/aloha_runtime.py",
+      "sha256": "3c02bc4a5e97233eeffc970ee2d87e96f726915c9453720589ae7bc50d63f036",
+      "bytes": 4498
+    },
+    {
+      "path": "iris/learning/elevation.py",
+      "sha256": "740ab6bc980088c75de655ebba870585e450d0247d53ce69b48b7954e7e275da",
+      "bytes": 7705
+    },
+    {
+      "path": "iris/learning/hangul.py",
+      "sha256": "12103573a16e77052df69315928f700a7169134886c8301917e38259692ef949",
+      "bytes": 3745
+    },
+    {
+      "path": "iris/learning/hook_probe.py",
+      "sha256": "9ff4b2bca654d6fcfd9898b0d0f9862f6557d6a3bbb1b4b5d682156976fa96c0",
+      "bytes": 3759
+    },
+    {
+      "path": "iris/learning/local_executor.py",
+      "sha256": "af43607a497795d573b80519cade88dba5757b0ab058d22b96cf46d1c9d81e05",
+      "bytes": 25199
+    },
+    {
+      "path": "iris/learning/local_learner.py",
+      "sha256": "13f7985dd51ac4ef5778ae729d2b02b9a9919f0d5d9ae2f67b3f7235be353ab0",
+      "bytes": 11136
+    },
+    {
+      "path": "iris/learning/manager.py",
+      "sha256": "4257fffbc81395bbc51c735f81d40b2836e83355390bca661ed18c77b78096c1",
+      "bytes": 10932
+    },
+    {
+      "path": "iris/learning/models.py",
+      "sha256": "27f919bf99d571409f52fa6c3adf68bb25326a7a87af50d6d5f39c6cc1345b4d",
+      "bytes": 2298
+    },
+    {
+      "path": "iris/learning/naming.py",
+      "sha256": "80bd6b667529920e4ffbd25da0a935de526f5fb79741f1bd916fa6e6ebb346b4",
+      "bytes": 4029
+    },
+    {
+      "path": "iris/learning/paths.py",
+      "sha256": "9d31bae71bd120c0b53b951f66968aa1b0bc1d296ca928439b35e2d716514981",
+      "bytes": 939
+    },
+    {
+      "path": "iris/learning/permission.py",
+      "sha256": "aa9e803816088caa601630dd6bdeb96576dc9fd7bcbe177ca76a4510a1f4df5a",
+      "bytes": 3409
+    },
+    {
+      "path": "iris/learning/privacy.py",
+      "sha256": "3f02d226a6b245d30af0a8098e854faf96acdca9d6b0335393a73dbfbdec1932",
+      "bytes": 3025
+    },
+    {
+      "path": "iris/learning/recorder.py",
+      "sha256": "24ba709c1765ea468b424cde754d3a4faadeed6bcddb25dd389541bd1930746c",
+      "bytes": 27045
+    },
+    {
+      "path": "iris/learning/skill.py",
+      "sha256": "bc617aa4b272869a29c09f222aa30d6c73216d6d5b7ea1f0cc65e16bf9a8d453",
+      "bytes": 13706
+    },
+    {
+      "path": "iris/learning/skill_router.py",
+      "sha256": "96de05b48067d504c4fde1ebcab4e84a62348f43fb53d28d09cd3e54dff16d8e",
+      "bytes": 3922
+    },
+    {
+      "path": "iris/learning/typing_capture.py",
+      "sha256": "e99c0315c039b912844fe835757985a855ebb0b8fc2de6d52512177572b639a8",
+      "bytes": 10285
+    },
+    {
+      "path": "iris/learning/vlm_policy.py",
+      "sha256": "01c6c4727273fc50f65fbba2daf4359c3f816fa1a360a8e5085a77a454a1b19a",
+      "bytes": 4776
+    },
+    {
+      "path": "iris/learning/win32_hooks.py",
+      "sha256": "523f3e9c722b232bdebb6fa84be22da4b0903897b4a59dce1d86ed8fcef2b6bd",
+      "bytes": 6943
+    },
+    {
+      "path": "iris/learning/workflow_registry.py",
+      "sha256": "fc84d2a0c04368691b17e3d7ffb209c0d93d052db0e3c72355059a9910a99160",
+      "bytes": 6811
+    },
+    {
+      "path": "iris/mcp/__init__.py",
+      "sha256": "46be425f4de2453b817fffefbfe85d100d6ce41af275812865efd10683fa4374",
+      "bytes": 389
+    },
+    {
+      "path": "iris/mcp/_check_multiserver_reconnect.py",
+      "sha256": "cb803e7dec2727fad4cd563be679cc6c285759637d71c543014e0d010d2e7d03",
+      "bytes": 5906
+    },
+    {
+      "path": "iris/mcp/_check_schema_refuse_after_approval.py",
+      "sha256": "7fa2a99fec5c66888e56c10a05908f8caa746fd9fa7ee84b4fba5213c97621e4",
+      "bytes": 2750
+    },
+    {
+      "path": "iris/mcp/iris_control_stdio.py",
+      "sha256": "d347696f57e4d2f2aa09b0da1ea6e476ec2f4907c024d327f61da4b0c67e42dc",
+      "bytes": 484
+    },
+    {
+      "path": "iris/mcp/native_manager.py",
+      "sha256": "2ed04850d971e460848cde6dcd5c136c50a862b0c1662c33fdd8cca5cf3c3898",
+      "bytes": 28795
+    },
+    {
+      "path": "iris/monitoring/__init__.py",
+      "sha256": "48db0d0f11addcf81670254680ea9d3916fcb8f4fc81c3fd9d4121669d55283b",
+      "bytes": 300
+    },
+    {
+      "path": "iris/monitoring/call_monitor.py",
+      "sha256": "9f80d99126c9d6eeffe3b090b8ed97c5f059c56306001e83adaeeb86a7db846c",
+      "bytes": 7406
+    },
+    {
+      "path": "iris/monitoring/models.py",
+      "sha256": "50e738e12eb4ae0af8670350992ec0734a3d99a8678418e8414b06ca4cce24f9",
+      "bytes": 1840
+    },
+    {
+      "path": "iris/monitoring/notification_policy.py",
+      "sha256": "01fd55ade80a1ce5bdd8671f54a32d1b6d1ce912587e38aecedf8366a518d54f",
+      "bytes": 3110
+    },
+    {
+      "path": "iris/monitoring/pin_store.py",
+      "sha256": "590b2e767c16d267020ef5f95386f71f550b4c730aec87a81b4fd07ed291411d",
+      "bytes": 12193
+    },
+    {
+      "path": "iris/monitoring/pinned_monitor.py",
+      "sha256": "afe68a631c008d3ff03022ec725fe4988d5303eb9dd726b0c860b99c038720fd",
+      "bytes": 17489
+    },
+    {
+      "path": "iris/monitoring/screen_capture.py",
+      "sha256": "a237879305ac5a6f4b6731be2a715201ab3ec414c3740c37416079158997dbaf",
+      "bytes": 7310
+    },
+    {
+      "path": "iris/monitoring/state_detector.py",
+      "sha256": "a6bfea540bc4c4dfd4e86f5f6fa9df3671f76ec093347090df6c9ed1a5d3387c",
+      "bytes": 5233
+    },
+    {
+      "path": "iris/routine_cli.py",
+      "sha256": "f264481526e40cfa7272c0fe82e89f5a1fd40c81deede08e9dee6b39a6c63c48",
+      "bytes": 13148
+    },
+    {
+      "path": "iris/runtime/__init__.py",
+      "sha256": "a97f6d69366970260032ccc8e6ade324c3edc1f16e816a94c78423e63829a735",
+      "bytes": 551
+    },
+    {
+      "path": "iris/runtime/_check_agent_log_activity.py",
+      "sha256": "b4ba4521700b890a05568d19e2235a831cf16281141c5ecd7f14269b88e47702",
+      "bytes": 4093
+    },
+    {
+      "path": "iris/runtime/_check_chat_code_exec.py",
+      "sha256": "dae43910f85a332f302699af9adc813f26a2facf11463bbf9c8d910cc4897713",
+      "bytes": 1615
+    },
+    {
+      "path": "iris/runtime/_check_chat_ownership.py",
+      "sha256": "47a357af7adffc86b20b8944baf5cf4d9d1c35b19e79b4b4d92d065832689010",
+      "bytes": 2328
+    },
+    {
+      "path": "iris/runtime/_check_clarify_manage_host.py",
+      "sha256": "60921c2555d9af3583d21481d93482a95df68b3b688948ae4f6582e063b374c0",
+      "bytes": 5535
+    },
+    {
+      "path": "iris/runtime/_check_clarify_wait.py",
+      "sha256": "f9c07d2cc2e5bec11bceeeb87218faa0ca6695c913db0de440be4366f879616c",
+      "bytes": 4709
+    },
+    {
+      "path": "iris/runtime/_check_delegate_manage_host.py",
+      "sha256": "1bc861858971896b9d20ede06820a42b5baaf4a59710af23d2e2c563352743c0",
+      "bytes": 5125
+    },
+    {
+      "path": "iris/runtime/_check_delegate_session.py",
+      "sha256": "a7072c507db9e790e6e16a658fd56ee499d9b9a851d88acbac00fc822c1984bc",
+      "bytes": 6948
+    },
+    {
+      "path": "iris/runtime/_check_ocr_fast_path.py",
+      "sha256": "1fd974bc7ecdfc266d76665c5640eeb047cba619e664dcf5273c9872712894c1",
+      "bytes": 450
+    },
+    {
+      "path": "iris/runtime/_check_todo_manage_host.py",
+      "sha256": "ebc8f197bf8946091d19015ceb53f4f370cc69ede97a598aee16c54e40394959",
+      "bytes": 4454
+    },
+    {
+      "path": "iris/runtime/_check_tool_force.py",
+      "sha256": "1b3f3cb827cf264367d7a77c7a38eee6ffb8675e45f3d373673bc07bf682bbb4",
+      "bytes": 4882
+    },
+    {
+      "path": "iris/runtime/_check_turn_todo_evidence.py",
+      "sha256": "0e9c6f72ce926c5b714762c0a769102c13cb79b25570988c86d0a99a98544267",
+      "bytes": 3429
+    },
+    {
+      "path": "iris/runtime/_check_turn_todo_host_attest.py",
+      "sha256": "3d395d4865ab1b0e3128cef6ad796232c283664e550371b98ad13f76e3ad0748",
+      "bytes": 5052
+    },
+    {
+      "path": "iris/runtime/_check_turn_verify.py",
+      "sha256": "73f191d71adc61a3ec53ddb2cd0d9717c6b88f500cb638cfab2758b92dc6fcf0",
+      "bytes": 4436
+    },
+    {
+      "path": "iris/runtime/agent_local_gate.py",
+      "sha256": "1de67dde5b9fcdf94f5949f6c4caa7e4651125919e1547a247e44f1e74cc8a0c",
+      "bytes": 343
+    },
+    {
+      "path": "iris/runtime/agent_log_activity.py",
+      "sha256": "75d551ba51629ccff1397a1fafc49fbbd9cf7bf27a7ed213282c5dd155ebfff1",
+      "bytes": 3631
+    },
+    {
+      "path": "iris/runtime/attachment_context.py",
+      "sha256": "967c432df798496003f8f1e4fc030921a598da53243902840af5876ba976b9c9",
+      "bytes": 25834
+    },
+    {
+      "path": "iris/runtime/attachment_store.py",
+      "sha256": "6370d4e73da81036fdd9d8efe062aef96ad8407811073cb158c3fb2a3e931f40",
+      "bytes": 25697
+    },
+    {
+      "path": "iris/runtime/backend_route.py",
+      "sha256": "b6474df3c38aec28444824e6670db6fa3d5381a869c8c931fdc61368580ff7fc",
+      "bytes": 11944
+    },
+    {
+      "path": "iris/runtime/benchmark_profile.py",
+      "sha256": "602f0d7972a4b35b39f6125a0bc6f6fb659493cc42e9b5f8cafad317400a02b1",
+      "bytes": 16372
+    },
+    {
+      "path": "iris/runtime/chat_canonical.py",
+      "sha256": "49769cfabad3ca5f4fee0f6f14c61eea4e285d234f559268070650677a6a9dea",
+      "bytes": 967
+    },
+    {
+      "path": "iris/runtime/chat_code_exec.py",
+      "sha256": "bc61b9c357d0a50f2ef8d35692c360ad771706bab1e1a837742517a02539956d",
+      "bytes": 4263
+    },
+    {
+      "path": "iris/runtime/chat_context.py",
+      "sha256": "10006a072446f96806bbf4ca5c7839c3f387154d4133cacae7a7f9f3ccd268e9",
+      "bytes": 8589
+    },
+    {
+      "path": "iris/runtime/chat_run_slot.py",
+      "sha256": "99b3be90641f752274df1e6813dcc339a2389c2428b1b2ef42180fdbfc052880",
+      "bytes": 3051
+    },
+    {
+      "path": "iris/runtime/chat_session.py",
+      "sha256": "b3dedd2b036bf3b1426adbf5bcb5d1863e2920113e1f6a752bd81f97f0112b46",
+      "bytes": 5646
+    },
+    {
+      "path": "iris/runtime/chat_turn_gate.py",
+      "sha256": "96bf2a7ada4578adada98068cba92d3f077f62b89b396e68b859fc238042f5f2",
+      "bytes": 1258
+    },
+    {
+      "path": "iris/runtime/chat_worktree.py",
+      "sha256": "571478c481645beb233b5daca73c1d30c365a882d883d3d196db2b3dbf54ecc2",
+      "bytes": 6465
+    },
+    {
+      "path": "iris/runtime/clarify_host.py",
+      "sha256": "9d20b0e2d34157c79f67a63a7bff4b3f32c29aeed9097c2eb39ba8822c38ed8b",
+      "bytes": 5383
+    },
+    {
+      "path": "iris/runtime/clarify_wait.py",
+      "sha256": "057a954ce446851948c9216f314ce73a53194392a2c9f9b58c535d38374bddc9",
+      "bytes": 9691
+    },
+    {
+      "path": "iris/runtime/context_archive.py",
+      "sha256": "6853a7641baa6c963e933f99392b7becd9be7b728e18d2a706ee672b0d489bab",
+      "bytes": 15425
+    },
+    {
+      "path": "iris/runtime/context_handoff.py",
+      "sha256": "fd6f963250f9e83ac26d6d0ae75989ca115af2396f2d2bf2e0b1803cd27a888e",
+      "bytes": 15283
+    },
+    {
+      "path": "iris/runtime/delegate_host.py",
+      "sha256": "4e7fa78ee4e06b54b88a94c088663cc2233eecd7a4ee3ab3dcf4f2b8649023da",
+      "bytes": 9019
+    },
+    {
+      "path": "iris/runtime/delegate_session.py",
+      "sha256": "bda79271b598d8b45d46826b63acb66e2f877f490532a47b3d84338a6f9d7846",
+      "bytes": 10614
+    },
+    {
+      "path": "iris/runtime/model_failover.py",
+      "sha256": "69f55e9a97712a08c14964b3130951767d34fff79440a04e8491d9a77b247d4c",
+      "bytes": 15555
+    },
+    {
+      "path": "iris/runtime/model_switch.py",
+      "sha256": "7cb1db8882afee5c5f183b472cbfa9ab4b4aef6dcd7ac2b722620a4f9431928b",
+      "bytes": 19286
+    },
+    {
+      "path": "iris/runtime/past_chats.py",
+      "sha256": "b5c5c00e66b8bfa4d86f12e60c009751a6439fd528d48e9ad3dcf11f22683ce0",
+      "bytes": 13387
+    },
+    {
+      "path": "iris/runtime/routine_runner.py",
+      "sha256": "0dc780951b2e421271f46fd7bf209112712863a6ee15e9a7b117429dec3f0c3c",
+      "bytes": 11184
+    },
+    {
+      "path": "iris/runtime/routine_schedule.py",
+      "sha256": "6caca560fc233dff16b2615cb32cd6cca6dc4f1a8ed0a0abb1c5fa74f6fd9e06",
+      "bytes": 11584
+    },
+    {
+      "path": "iris/runtime/routine_search.py",
+      "sha256": "1a41c8075146a41c01d1362cc8cea2ab9eea6f5ae0dd5144cb98a3a53d95dc02",
+      "bytes": 8330
+    },
+    {
+      "path": "iris/runtime/session_write_lock.py",
+      "sha256": "53227889bbf714a9df6ded6ba6f20675cda3287649de2f0e9058dc85a2d1b460",
+      "bytes": 7230
+    },
+    {
+      "path": "iris/runtime/stream_usage.py",
+      "sha256": "c73d0b743ba1282d5f8be97bcba54b028c01a6c17ac6a7954e40937243583166",
+      "bytes": 1151
+    },
+    {
+      "path": "iris/runtime/todo_evidence_ledger.py",
+      "sha256": "055612098db8e8e30eca1fe39f573fed93fbc9a4e0ab3ccda4f21af91b47b316",
+      "bytes": 4170
+    },
+    {
+      "path": "iris/runtime/todo_host.py",
+      "sha256": "2fbeb3fa9bed8eedeb1b2c6983a06d058c8bc1d206cbf5248b816881fa9e11d8",
+      "bytes": 3070
+    },
+    {
+      "path": "iris/runtime/tool_force.py",
+      "sha256": "2ba0ff2b034a52e7a4ee9689d1f6ed2c0c1ce99df0cbfb52fba5cc898295c442",
+      "bytes": 3811
+    },
+    {
+      "path": "iris/runtime/turn_followthrough.py",
+      "sha256": "a5d1b01b1e8422f6a4e8b79e5c6697c79c8f5cde0400042eac2a06bc6c9e4bb9",
+      "bytes": 8208
+    },
+    {
+      "path": "iris/runtime/turn_todo.py",
+      "sha256": "006fe3c569418bdffce0a3a27c21856e764af398d68159ff632a8813b78d007d",
+      "bytes": 15581
+    },
+    {
+      "path": "iris/runtime/turn_verify.py",
+      "sha256": "e52b3c1d66b242c6b10916c4da9ff13951b463db94a6f7cc84d14e5565a415f5",
+      "bytes": 4499
+    },
+    {
+      "path": "iris/runtime/user_turn.py",
+      "sha256": "27ea855cb35d793b482f68f30d2635b5c3fcf3081a0aca88d22784b3f286caaf",
+      "bytes": 486
+    },
+    {
+      "path": "iris/runtime/user_turn_dispatcher.py",
+      "sha256": "3ad995312b7374c1534e40f1069529a83bf40dcb27015494adb825f236c3615e",
+      "bytes": 5801
+    },
+    {
+      "path": "iris/runtime/voice_intents.py",
+      "sha256": "d008c2b1180333e8c5197ba81e025f008544e37cf54dd75858144a6e242f9ea1",
+      "bytes": 13001
+    },
+    {
+      "path": "iris/storage/__init__.py",
+      "sha256": "0b6e274e771e9ee218f8fe76a7082d8c5d4160499cc6fee35402f8662d09900e",
+      "bytes": 300
+    },
+    {
+      "path": "iris/storage/_check_brand_roster_sync.py",
+      "sha256": "45212bc37034afb7c27800127284a2c25b999a64cecda29ca7867c757d32559a",
+      "bytes": 5260
+    },
+    {
+      "path": "iris/storage/ai_analytics.py",
+      "sha256": "f0fcf36932345a212097e8b6bfd913719f4c6a58954691af3fae91809ab4d64d",
+      "bytes": 3078
+    },
+    {
+      "path": "iris/storage/ai_catalog.py",
+      "sha256": "2cbac74fc97c27f136c67f0b745b881277697a959d7a311344798727e1418aa2",
+      "bytes": 3859
+    },
+    {
+      "path": "iris/storage/api_providers.py",
+      "sha256": "fceaa827ec57324f4124bcea526ab1425043e98f96b25744597901bbd4e3a94b",
+      "bytes": 26680
+    },
+    {
+      "path": "iris/storage/calendar_events.py",
+      "sha256": "55510e8b2d4f6647816b085233030a29c25ba9cd26ba2c5aa4aab369ac2a5c22",
+      "bytes": 5211
+    },
+    {
+      "path": "iris/storage/chat_projects.py",
+      "sha256": "51117a2b65dc57a4ac75b27b27cf5c3ca35c0432efc3e1b6255a0b48b0c5844d",
+      "bytes": 6077
+    },
+    {
+      "path": "iris/storage/chat_title.py",
+      "sha256": "40e106897a33a01178188bb459273d085c77c37237c5201f8745f36d5cb6d5f5",
+      "bytes": 7057
+    },
+    {
+      "path": "iris/storage/conversations.py",
+      "sha256": "523fd2595ecd161e0afcae679af69e5c6617446f7283bc6156d23661c587f924",
+      "bytes": 26946
+    },
+    {
+      "path": "iris/storage/database.py",
+      "sha256": "5d21fca3dc40f746b60e9c32dd5a445f05dae49b5d6fd9cf1314048181d126ed",
+      "bytes": 14956
+    },
+    {
+      "path": "iris/storage/email_accounts.py",
+      "sha256": "c427eba5e1aacf909ebff06d5f74079022bc9b96ebbb530a3db6997ab8d69892",
+      "bytes": 3183
+    },
+    {
+      "path": "iris/storage/execution_history.py",
+      "sha256": "10d857b8137e690f4be76d332a8aae73506e2d719b1603c9cdf5c8c0a346cb54",
+      "bytes": 10684
+    },
+    {
+      "path": "iris/storage/failover_prefs.py",
+      "sha256": "997601dde170a319204080dbe9df7885c73c1f728ad77dfd8892fc037c97b8be",
+      "bytes": 7719
+    },
+    {
+      "path": "iris/storage/gateway.py",
+      "sha256": "3fe6f16c8fff15cafdbf8ee9350a1e0a07f142669366232af0537e54137fb44f",
+      "bytes": 14851
+    },
+    {
+      "path": "iris/storage/ide_recent_folders.py",
+      "sha256": "8b9e2c7806149a9deae1608ddf26633fe6cd116cd27a805670f9042c21be69fe",
+      "bytes": 2756
+    },
+    {
+      "path": "iris/storage/iris_agent_login_warm_prefs.py",
+      "sha256": "6bb9e8128b4a8134a0f05c6a0e4626c3cc9f6e4e2a26e118da56adb7837a5a41",
+      "bytes": 1934
+    },
+    {
+      "path": "iris/storage/learned_workflows.py",
+      "sha256": "d27cc00f6af81274dbc71197bed8105f56a07984e53263ba52a9d1192cac4b97",
+      "bytes": 236
+    },
+    {
+      "path": "iris/storage/learning_prefs.py",
+      "sha256": "8e12e12814919600b0462401edac2392f0bb85a7dd9b4d124d8ab0c69b1ec458",
+      "bytes": 2308
+    },
+    {
+      "path": "iris/storage/local_access_prefs.py",
+      "sha256": "a9a9b9d0bee41a209802db7570d314f118266a3741970866be6eddd2ffaaceea",
+      "bytes": 832
+    },
+    {
+      "path": "iris/storage/memory.py",
+      "sha256": "1944fd19d4e130d5456dffe544bf37a37b75c93cab76cd7c5ce4b58b12969f51",
+      "bytes": 9297
+    },
+    {
+      "path": "iris/storage/model_favorite_prefs.py",
+      "sha256": "d33b00d4b4a14df6d9f3ccc54e531b0a3a11faeba855b5ecde3d7afc09b9c6fd",
+      "bytes": 1051
+    },
+    {
+      "path": "iris/storage/model_prefs.py",
+      "sha256": "6ce3555b68052a43ef64e189f2dfe693f17cc65149e439b46af01ab5c0d62422",
+      "bytes": 2274
+    },
+    {
+      "path": "iris/storage/routines.py",
+      "sha256": "e25dea7165ddd12ec6f333d02a80123e4b1c77dde16d91ce7830ddc090ec92ec",
+      "bytes": 19755
+    },
+    {
+      "path": "iris/storage/secret_store.py",
+      "sha256": "6e05913b03cc10f50bcbee2bd7c7bdae76fd8ab3410e120f75199c99da4b27bc",
+      "bytes": 1766
+    },
+    {
+      "path": "iris/storage/update_notify_prefs.py",
+      "sha256": "3a041fb8434605d6a3f26196be9fa68d5443c686cacf51424126f0af3dff9521",
+      "bytes": 2775
+    },
+    {
+      "path": "iris/storage/user_profile.py",
+      "sha256": "3a2e016f84cd24c10029acb6c2fc29aa8ed08b17a944056fdc1bcc3528ac153e",
+      "bytes": 2504
+    },
+    {
+      "path": "iris/storage/voice_prefs.py",
+      "sha256": "040489987695d1f9455dd6be4ea0fdf063657573ceb6b632aa3b74f88761ba11",
+      "bytes": 9560
+    },
+    {
+      "path": "iris/storage/wiki_page_memos.py",
+      "sha256": "06bceffdda2402f4dc811a89365533ea9a3896013ab558785146d38cf1d8ca17",
+      "bytes": 4628
+    },
+    {
+      "path": "iris/system/__init__.py",
+      "sha256": "12daaf41f563855356fe11ed9bf9ca232b5e0db5726e7001dbf5ed8445d4a96d",
+      "bytes": 428
+    },
+    {
+      "path": "iris/system/_check_agent_readable_headers.py",
+      "sha256": "a9ef8935ba4d45f93a6e76d7d0f8b3ad74be2c4b7d4d74c1c3a68f08c3bace6a",
+      "bytes": 1057
+    },
+    {
+      "path": "iris/system/_check_archify_render.py",
+      "sha256": "fe19336e360b844c4353c59a1b838903d4cd2272c1b47d24b16b118f011fa741",
+      "bytes": 3608
+    },
+    {
+      "path": "iris/system/_check_bind_project_run_argv.py",
+      "sha256": "0d738803599b196a4836651c9607a64ee552860a1e43f58addc2fafc8e7ce52b",
+      "bytes": 3301
+    },
+    {
+      "path": "iris/system/_check_bound_inspect.py",
+      "sha256": "aa0130f1885f202d02123e87f3cf3e2592713e7a64474cf2de83f2b9329468e1",
+      "bytes": 4367
+    },
+    {
+      "path": "iris/system/_check_bridge_resolve_env.py",
+      "sha256": "b774ae32cc4684224f5f1c477029fd3a0e07c0892f6ae8724739e3b7aadf114d",
+      "bytes": 1480
+    },
+    {
+      "path": "iris/system/_check_bridge_resolve_path.py",
+      "sha256": "1735f97e4b3af9e2745d89441c748b544b821a8cd92c8f235bf3a7a5b4d8a92a",
+      "bytes": 1051
+    },
+    {
+      "path": "iris/system/_check_browser_hermes_play.py",
+      "sha256": "69083a9f90b293eef2929b9e6540d2cc3bdb02fffce1ed97a6ffb1a1bb88cdf8",
+      "bytes": 4934
+    },
+    {
+      "path": "iris/system/_check_browser_scenarios.py",
+      "sha256": "8e3e4fbb8fa7ee50cc1a552fbeac0e5e26f0c2521ac361571575a4328c4ff200",
+      "bytes": 7493
+    },
+    {
+      "path": "iris/system/_check_build_run_shell.py",
+      "sha256": "c768d0733ecfbcad7891591f814a1ca79deb9320f97a484ed4997c5b4251f8ad",
+      "bytes": 1656
+    },
+    {
+      "path": "iris/system/_check_control_http_contract.py",
+      "sha256": "e98092022a6f89ce8b517b32ec6450121181d5bd83df338928f7fa62637124da",
+      "bytes": 7092
+    },
+    {
+      "path": "iris/system/_check_elevate_singleton_order.py",
+      "sha256": "dcf2e4888b8ad8f7b82b493a2c59ad769471e841f21cf15ed174213c2ff0c7b1",
+      "bytes": 4962
+    },
+    {
+      "path": "iris/system/_check_engine_speak_tools_unit3.py",
+      "sha256": "abd6747a67a4e058c7c17c391680521f089497a0fe344c4edf30b7c7291ec365",
+      "bytes": 3781
+    },
+    {
+      "path": "iris/system/_check_execution_context.py",
+      "sha256": "07a91a6972ca962b1e29d4bf5c06293a5702bf3beac1ef9b2d73bbe75e3f292b",
+      "bytes": 13936
+    },
+    {
+      "path": "iris/system/_check_execution_policy.py",
+      "sha256": "d455df1a890f7e44ae082d47655026bbe2c14095e6eb30a2605c124e69a99193",
+      "bytes": 8159
+    },
+    {
+      "path": "iris/system/_check_execution_runtime.py",
+      "sha256": "fdd94daae2817846d6a82d8565d2cff56558ce8091118a292fa04b4cfe1d77a7",
+      "bytes": 25556
+    },
+    {
+      "path": "iris/system/_check_ffc05_agent_recovery.py",
+      "sha256": "7da6110c2cd7aa9558304e585d742409761a4f4e5138c7ef7c8bd7ebe5702e71",
+      "bytes": 10571
+    },
+    {
+      "path": "iris/system/_check_file_patch_engine.py",
+      "sha256": "745b717248a82d2641ae3df047c58319e127c3f685610cf92d0acd577e25a6f8",
+      "bytes": 20697
+    },
+    {
+      "path": "iris/system/_check_foundation_data.py",
+      "sha256": "a18dffa710b203926383b3198087717590231635dc4c3b014ac23da77999f9b9",
+      "bytes": 4404
+    },
+    {
+      "path": "iris/system/_check_fpr13_runner.py",
+      "sha256": "0c80574ce92ffa7c457481930842c0c0557cb8080be87fb96fc200b44b863c1b",
+      "bytes": 14659
+    },
+    {
+      "path": "iris/system/_check_gateway_legacy_isolated.py",
+      "sha256": "ce3642847f8f101f216ddf240056472f1f3a0bf0fcaf5bd1d328ea90ce0bb5f8",
+      "bytes": 1477
+    },
+    {
+      "path": "iris/system/_check_gateway_retired_product_surface.py",
+      "sha256": "693703a6e387360051ae4d936d6ffce3c71ff58d1d4a9befeea39d846c851b4a",
+      "bytes": 3526
+    },
+    {
+      "path": "iris/system/_check_gateway_setup_step.py",
+      "sha256": "7e8d3867ab1d17992311ac4d957d15906bac7fca792d5352301d98e0ea50da79",
+      "bytes": 317
+    },
+    {
+      "path": "iris/system/_check_gateway_webhook_connector.py",
+      "sha256": "0cda6c1ac07cc3758781ad85b6d208369d0b0ae2c09199e936ec6b9ee84a34a7",
+      "bytes": 6849
+    },
+    {
+      "path": "iris/system/_check_github_extension_install.py",
+      "sha256": "f178831870d8309fa41bb5de4fbc7fb5e393cd46850ce71db36e1225749554a3",
+      "bytes": 17532
+    },
+    {
+      "path": "iris/system/_check_gui_singleton.py",
+      "sha256": "d6c9223ff9b4cdf750e0408120b57f8697de4e81824b3497b938ddb65c10b62b",
+      "bytes": 5521
+    },
+    {
+      "path": "iris/system/_check_hermes_computer_use_enabled.py",
+      "sha256": "4149fe288089a542f2e8019e710b8cab722aad73daf151ee879311e0d8d5d456",
+      "bytes": 1611
+    },
+    {
+      "path": "iris/system/_check_hermes_gateway_diagnostics.py",
+      "sha256": "998548d0b2d8e9a1a2a46cc4724cca1b6648287c0a3fd21d060bbfe36c25a2bd",
+      "bytes": 4798
+    },
+    {
+      "path": "iris/system/_check_hermes_terminal_disabled.py",
+      "sha256": "6d1644c6ed0684d47f7b2fd6e6b8850f43ca1068767be6fb26a32276b57e8270",
+      "bytes": 1009
+    },
+    {
+      "path": "iris/system/_check_hermes_update.py",
+      "sha256": "b6c6ef4a6ff7fd8952b5690f844e882606ea6346e61460feb84d2f58aae9ba70",
+      "bytes": 1160
+    },
+    {
+      "path": "iris/system/_check_ide_link.py",
+      "sha256": "370bef794918a6981c1cb2ca7b95fa713987cd52bfc2a87a58ceb276176a602e",
+      "bytes": 19746
+    },
+    {
+      "path": "iris/system/_check_ide_new_window.py",
+      "sha256": "d97b514049a31176e65c6fc6f831f59ce13bfb405b058f2b0ff0ea058d5a3fe3",
+      "bytes": 6210
+    },
+    {
+      "path": "iris/system/_check_iris_agent_absorbed_toolsets.py",
+      "sha256": "c4b3e4ebc772069edb8e6a1a99b9b773699f0dffd0b8667413c59744ed5085a7",
+      "bytes": 5974
+    },
+    {
+      "path": "iris/system/_check_iris_agent_active_docs.py",
+      "sha256": "97d76dbb4192e425334b8bdb7b80d5f18459c1a1cb5a51a37330a3f8ad39b537",
+      "bytes": 1129
+    },
+    {
+      "path": "iris/system/_check_iris_agent_api_rename.py",
+      "sha256": "0901f84582c833d843c8f269f992de09f90646d022e51e4613b27012f2fd4ab0",
+      "bytes": 3310
+    },
+    {
+      "path": "iris/system/_check_iris_agent_cli_rename.py",
+      "sha256": "da734d0674292e62467e012557e0023b37926fb20ea85f98b6117891674aecc6",
+      "bytes": 6636
+    },
+    {
+      "path": "iris/system/_check_iris_agent_cli_shim.py",
+      "sha256": "976c368f947ea0348448241269502ddf7a9b42c8cb1f79315a6048945b4ba392",
+      "bytes": 3030
+    },
+    {
+      "path": "iris/system/_check_iris_agent_engine_setup_step.py",
+      "sha256": "7339b36517240937720970eb0209146c6d00c7c839498ea16be3787d44e28244",
+      "bytes": 996
+    },
+    {
+      "path": "iris/system/_check_iris_agent_facade.py",
+      "sha256": "c65628963926f2474232bb30db1dc38443fae9d96125c29064bbfb7ab08e7097",
+      "bytes": 4715
+    },
+    {
+      "path": "iris/system/_check_iris_agent_home_phase4.py",
+      "sha256": "e431fb192c5958bd2b90a7527097daf3513889b565f2871b315f80c61a34a374",
+      "bytes": 5707
+    },
+    {
+      "path": "iris/system/_check_iris_agent_install_overlay_before_sync.py",
+      "sha256": "faa1463a351c4a6f96e1dc46b993046462866b13cc4462ba583d1384b7eb31a5",
+      "bytes": 2360
+    },
+    {
+      "path": "iris/system/_check_iris_agent_inventory_freeze.py",
+      "sha256": "77dc7d8d77a5ce1c68d6b829c8c7291c0c2083741ae3262b9871c7e6ce7e5d4d",
+      "bytes": 6051
+    },
+    {
+      "path": "iris/system/_check_iris_agent_no_compat_aliases.py",
+      "sha256": "e9e8e7956c79aab603af4e4a0506ba60b2b1333a25140432e5cd948f179aac28",
+      "bytes": 1833
+    },
+    {
+      "path": "iris/system/_check_iris_agent_owned_install.py",
+      "sha256": "fc2a83c8ee47f3977747eb305557739477158d9cd9ddb84d5f35e3e30eca979f",
+      "bytes": 3085
+    },
+    {
+      "path": "iris/system/_check_iris_agent_package_identity.py",
+      "sha256": "a32fca23072d5c2231f088bc18c90c89762705dd6bcf8f36f1f7cff9e106f382",
+      "bytes": 4878
+    },
+    {
+      "path": "iris/system/_check_iris_agent_phase5_merge.py",
+      "sha256": "210315de8bf2c69e3b8762c45a4d72ce4e3d45ede272cd8960401ec7135b36cc",
+      "bytes": 1710
+    },
+    {
+      "path": "iris/system/_check_iris_agent_phase5_prove0.py",
+      "sha256": "cc4eff5b63bd5ca18e6bd38e151424144381e9611f872028c2b5df1831c55013",
+      "bytes": 4314
+    },
+    {
+      "path": "iris/system/_check_iris_agent_phase5_prove1.py",
+      "sha256": "fa81af1dab2d0b1e57401f29d19927bd9eda6dd62644144592cd191f30c83439",
+      "bytes": 7812
+    },
+    {
+      "path": "iris/system/_check_iris_agent_phase5_prove2.py",
+      "sha256": "446746c0c9a49971c59dc94e3e4809747dd735b614e7cf0cf1d4c47529852b53",
+      "bytes": 7031
+    },
+    {
+      "path": "iris/system/_check_iris_agent_phase5_prove3.py",
+      "sha256": "bf5c4731c3e7ebe21d45702419f1fc8ab8a17de5ae2480d37f322bd65dd03557",
+      "bytes": 5216
+    },
+    {
+      "path": "iris/system/_check_iris_agent_product_residue.py",
+      "sha256": "ac1f5a2f11712e1bd13a646fd499a81dda8d51a6d82c664e39be8f6976efacca",
+      "bytes": 7725
+    },
+    {
+      "path": "iris/system/_check_iris_agent_repo_dir.py",
+      "sha256": "ecc40f364817ea9c6925d96885886be39327f12acec7a3b1a5763218b643e1f4",
+      "bytes": 5956
+    },
+    {
+      "path": "iris/system/_check_iris_agent_runtime_entry.py",
+      "sha256": "a85df932b61a44968632bf5551e675e87459ecb28782c3095b2671da203b0058",
+      "bytes": 635
+    },
+    {
+      "path": "iris/system/_check_iris_agent_runtime_phase1.py",
+      "sha256": "b1d22cb731253fb37abb1e9b0e44235573a03c9b453ff3af493b4eca5f38af0d",
+      "bytes": 4102
+    },
+    {
+      "path": "iris/system/_check_iris_agent_supervisor_phase4b.py",
+      "sha256": "4921fc2c3ba0cb7768e673b2a8791b6c5f47f5c29e56dca582509815bea7ed17",
+      "bytes": 3392
+    },
+    {
+      "path": "iris/system/_check_iris_agent_tool_registry_phase2.py",
+      "sha256": "2be3aeadf83d9e3e98a2692691d933d3b6c2d38d673b291e5284d15360068513",
+      "bytes": 3583
+    },
+    {
+      "path": "iris/system/_check_iris_agent_tool_registry_phase2_2.py",
+      "sha256": "148b9b56e4a446a0bc14e0eb5b361abe1ccd2dd4d0d3d24c1ceb01e8689ed1f2",
+      "bytes": 3157
+    },
+    {
+      "path": "iris/system/_check_iris_agent_tool_registry_phase2_3.py",
+      "sha256": "c797eb02f7c7783ada2e237d8796551c4c3567abf7359b7e97b94c7c71ccdb99",
+      "bytes": 4195
+    },
+    {
+      "path": "iris/system/_check_iris_agent_tool_registry_phase2_4.py",
+      "sha256": "0b84ea144b1b575698e42f84fc71deee26e9e7b544dabf211f23c58015c32776",
+      "bytes": 5284
+    },
+    {
+      "path": "iris/system/_check_iris_agent_tool_registry_phase2_5.py",
+      "sha256": "686a013d931d9bda975eed5b403c14ff3c3ddd1442f3c0c7d7d246282e79c8bd",
+      "bytes": 7925
+    },
+    {
+      "path": "iris/system/_check_iris_control_mcp_compat_live.py",
+      "sha256": "811cbe9759064e67becefee62987aa21d62c586cb066c660d69237172e0ce77a",
+      "bytes": 1706
+    },
+    {
+      "path": "iris/system/_check_iris_ide_bridge.py",
+      "sha256": "398ab92a17452297b7a35746aa1eeff7000ff0b5818d692506b117c17cbbce9b",
+      "bytes": 7374
+    },
+    {
+      "path": "iris/system/_check_iris_ide_bridge_nav.py",
+      "sha256": "117c14d0b03cf1da0e83b3da9d0c69ef4b75fe45e51c13b0c3b1e56a7d3fcc9d",
+      "bytes": 7549
+    },
+    {
+      "path": "iris/system/_check_iris_ide_bridge_state.py",
+      "sha256": "fbde9a393198ba8048da77f05bfc5637a98c4cdaa16ed50664f93b7df1eb411d",
+      "bytes": 12258
+    },
+    {
+      "path": "iris/system/_check_iris_ide_ffmpeg_stub.py",
+      "sha256": "dcdc1d9c7468d9003d4fedb1ac52f8efc0b7a499abe3ee4731b1787e001a59cd",
+      "bytes": 4538
+    },
+    {
+      "path": "iris/system/_check_iris_ide_live.py",
+      "sha256": "3614c64344b5e641413a0163cf51fc805f97908dbb93964588699f02664595c8",
+      "bytes": 1195
+    },
+    {
+      "path": "iris/system/_check_iris_ide_marketplace.py",
+      "sha256": "43e90df49289bd3da51331c6662a9610d715b2a9dc7b5a4f989c3c029bbfd956",
+      "bytes": 846
+    },
+    {
+      "path": "iris/system/_check_iris_ide_runtime.py",
+      "sha256": "dd5d151d0f1fbb4eb601acfb70b8654bfaabb9d708da74233363baef844e0a4c",
+      "bytes": 3420
+    },
+    {
+      "path": "iris/system/_check_iris_shell.py",
+      "sha256": "27a8050bb633c329055245d489a3d6a0351aac313dfbb835da24cdeb5bc516d6",
+      "bytes": 2645
+    },
+    {
+      "path": "iris/system/_check_owned_lifecycle.py",
+      "sha256": "e0122169287967442c1ddc6c0e284c2a56fce0b0088106241db16de17fc6d1d3",
+      "bytes": 5321
+    },
+    {
+      "path": "iris/system/_check_owned_live_hello.py",
+      "sha256": "c949332b507592fde55f657c675a2388ed5b80e6beba6068b73a14c6fdbe366a",
+      "bytes": 4209
+    },
+    {
+      "path": "iris/system/_check_owned_live_shell.py",
+      "sha256": "e2f363e779c88f420480852910fbbdb2d2de5423f71ef43a7686d3a6d95d296f",
+      "bytes": 10753
+    },
+    {
+      "path": "iris/system/_check_process_manage.py",
+      "sha256": "c7140fdbce445701edf959895ef99d5ea2efa14770f2552c53b2ac28ea904972",
+      "bytes": 20307
+    },
+    {
+      "path": "iris/system/_check_product_no_gateway_spawn.py",
+      "sha256": "5f3fadfab88030109303add47ab4c914a61b889019712cad64cfd216350c9a08",
+      "bytes": 1839
+    },
+    {
+      "path": "iris/system/_check_product_no_iris_control_mcp.py",
+      "sha256": "128beac29a5ed4e7334b6cf4d35484fd4a9d089b3129131de6384d64b2090cfc",
+      "bytes": 9054
+    },
+    {
+      "path": "iris/system/_check_product_ready_no_gateway.py",
+      "sha256": "99119533a9b5cef02afb13f997ec38aa73f743351d8653b073be4e3ff49979ac",
+      "bytes": 1643
+    },
+    {
+      "path": "iris/system/_check_project_delete.py",
+      "sha256": "ff211d127035edba8a97db6bdc84f7763ae29be87567b5e2e4242a6549d1e662",
+      "bytes": 3557
+    },
+    {
+      "path": "iris/system/_check_project_run_status.py",
+      "sha256": "3b99d5b1b557b9a742bae7ffc5abc501155dc10c5f028c0c311bd813cdd0b366",
+      "bytes": 1816
+    },
+    {
+      "path": "iris/system/_check_request_approval.py",
+      "sha256": "65cf6c52b18519476eeb00589eabd196942e6564097ac55db463a2eb28c46671",
+      "bytes": 6214
+    },
+    {
+      "path": "iris/system/_check_run_env.py",
+      "sha256": "ca184b946f1ed2ccfd0d6b0e667e7152c4260326d60dd6d75329f9e62d459a73",
+      "bytes": 3729
+    },
+    {
+      "path": "iris/system/_check_run_path_runtime_wire.py",
+      "sha256": "eed72a8b8131c0d49c373f2fecfcde0cddfcaf62d13b399bf66f66d6a64cb487",
+      "bytes": 6683
+    },
+    {
+      "path": "iris/system/_check_speak_tools_no_mcp_seed_path.py",
+      "sha256": "3461fe7167eef182d3c5bac9923da21eb58891581171bf55928819b7c26ad861",
+      "bytes": 2582
+    },
+    {
+      "path": "iris/system/_check_speak_tools_phase4.py",
+      "sha256": "0bb86d83e93ba28a1409ffac3173439bc39e069991641b945056978a4132d250",
+      "bytes": 8626
+    },
+    {
+      "path": "iris/system/_check_speaktools_single_authority.py",
+      "sha256": "c59f5d6d4c1697262c372f82ad8bfd2738194b12a122b131eb0d84884b65381b",
+      "bytes": 1720
+    },
+    {
+      "path": "iris/system/_check_uv_probe_boost_no_editable.py",
+      "sha256": "90ffe48242d06769bba33503ca3adcc8358dbf2c6cc8f6795333ba786a536e17",
+      "bytes": 4646
+    },
+    {
+      "path": "iris/system/_check_uv_probe_boost_only.py",
+      "sha256": "bc55ee294c0734a63ab7ca31f7c0792a65d70afa74cea05b01a247695ef18504",
+      "bytes": 4897
+    },
+    {
+      "path": "iris/system/_check_workspace_environment.py",
+      "sha256": "ef7451bcf0c5b43147f2139310135a681cebaed91dac1b149fe02d28a5dce845",
+      "bytes": 18906
+    },
+    {
+      "path": "iris/system/_check_workspace_shell_sync.py",
+      "sha256": "4f7e4aa79aec32144d3b8355c18268477f4c231f07647be3b2bbd49f2128809a",
+      "bytes": 1392
+    },
+    {
+      "path": "iris/system/agent_recovery.py",
+      "sha256": "5a1054bd8ca04c49510d6f1e08ab39b1f7d24ab888a7dc0e223f9a7e59e4951a",
+      "bytes": 7999
+    },
+    {
+      "path": "iris/system/android_emulator.py",
+      "sha256": "ece7f97f6140c19dc67d23f7b7b48101423c35bce893a1cd61825b26eb4c8db9",
+      "bytes": 56218
+    },
+    {
+      "path": "iris/system/android_sdk_install.py",
+      "sha256": "6a613c809e733e34cf27daff453c39309691f6938f8e9e0a1187d52b0e3fe28e",
+      "bytes": 11666
+    },
+    {
+      "path": "iris/system/api_quota_worker.py",
+      "sha256": "2b02c0bbc6288ab7441cb49e3ee597fc99fcb3a9f4c79ae6c26d1541997e3dbe",
+      "bytes": 3136
+    },
+    {
+      "path": "iris/system/app_update.py",
+      "sha256": "ec1d20d54dfbc0774c8fa90087bfa054a5dc13854f39f7f143ec79297bd4fa96",
+      "bytes": 8544
+    },
+    {
+      "path": "iris/system/archify_render.py",
+      "sha256": "3c626ded872420c047f39d6a4a729366e273281ef12f267eb4257b9101d135db",
+      "bytes": 5133
+    },
+    {
+      "path": "iris/system/bound_inspect.py",
+      "sha256": "702de75bc19095a6028f4e74ab43acf9a4c24f2884defa2ed3df4d7fd562f8ff",
+      "bytes": 15593
+    },
+    {
+      "path": "iris/system/control_http_client.py",
+      "sha256": "1e22c6131afd2021704d3ab20152289b35bb62b37f7675518e7f1e1847f724de",
+      "bytes": 4782
+    },
+    {
+      "path": "iris/system/control_surface.py",
+      "sha256": "ea03fd799121d3533a910672d8e522083b510665b649aa4716d2679bf3bd834f",
+      "bytes": 35037
+    },
+    {
+      "path": "iris/system/desktop_toast.py",
+      "sha256": "dd328bb18305d9c1259feafcebbb9499f133d6d1904a16fe8f3a2520fd541014",
+      "bytes": 8813
+    },
+    {
+      "path": "iris/system/executable_resolve.py",
+      "sha256": "f9d4e75196695adf061fda3c3933bb52100a1a12050929cdd91a5a1c04ddba44",
+      "bytes": 2461
+    },
+    {
+      "path": "iris/system/execution_context.py",
+      "sha256": "84a753451f3da1789bf93749593d59543f1ffe46e254b017c3e1e4e713391d38",
+      "bytes": 7318
+    },
+    {
+      "path": "iris/system/execution_policy.py",
+      "sha256": "ca505645cbaf0635d72873aa92c6d1d0c5c3f8e4e629df24d425cdd184f6129e",
+      "bytes": 7841
+    },
+    {
+      "path": "iris/system/execution_runtime.py",
+      "sha256": "500d456a400cba3a4b7c5664353c851ad4fc26f2e56be784bd508e99d6a9ba23",
+      "bytes": 33594
+    },
+    {
+      "path": "iris/system/extension_scope.py",
+      "sha256": "68f8a754db801ba6578662c6f52efeffe996e7fc331be1d93f3f5523bc1f43ef",
+      "bytes": 1127
+    },
+    {
+      "path": "iris/system/file_patch.py",
+      "sha256": "b581694929b149e6c336c0952daed982e135742cf6538829ccb9d8df81e308ca",
+      "bytes": 22613
+    },
+    {
+      "path": "iris/system/github_extension_install.py",
+      "sha256": "9422e41e9f68948de80351ec2cb37d68eb258cf2385461b8c6570b2c1e6bd59c",
+      "bytes": 61790
+    },
+    {
+      "path": "iris/system/gpu_provider.py",
+      "sha256": "886fb7428d03577aacbcd19b472098fcb2c4f995b5a125b45a1326552b3762c4",
+      "bytes": 2951
+    },
+    {
+      "path": "iris/system/gui_python.py",
+      "sha256": "edcca85944413a1cb4ab6109a433502a7030c77238141c354a422d89e45ac5b3",
+      "bytes": 2787
+    },
+    {
+      "path": "iris/system/gui_singleton.py",
+      "sha256": "4da9b9ad0e36de144ee3e6a1985ac7be3252f795e6f65721dc7da87d3ef47ee1",
+      "bytes": 6668
+    },
+    {
+      "path": "iris/system/ide_launcher.py",
+      "sha256": "208074ef854384a65e40f534d16eea527fb9ccbd77c5382c62077ed2df6dcc3f",
+      "bytes": 28469
+    },
+    {
+      "path": "iris/system/ide_link.py",
+      "sha256": "a5b5e8d661a89b76e047c1b9e137535da7f068371deab40ca2e79617d12da099",
+      "bytes": 8221
+    },
+    {
+      "path": "iris/system/ide_tiler.py",
+      "sha256": "816ea8f5c3f6e35b78d4529ec40aafd8978ebaa4021999588f64f7397b681459",
+      "bytes": 15693
+    },
+    {
+      "path": "iris/system/iris_agent_absorbed_toolsets.py",
+      "sha256": "6d75b4d37c582631912dc3523104100b465385f94ad10409e0d931372f3c05b8",
+      "bytes": 6641
+    },
+    {
+      "path": "iris/system/iris_agent_cli_rename_overlay.py",
+      "sha256": "51248211ba08ad0b13c7d1541977d67ab62566fd98a7f675539eb838bd0e0590",
+      "bytes": 8469
+    },
+    {
+      "path": "iris/system/iris_agent_cli_shim_overlay.py",
+      "sha256": "092f9febf2910bb0ec40547d831c9de2b53086306fdc240a7761c8cb2b09cae7",
+      "bytes": 3551
+    },
+    {
+      "path": "iris/system/iris_agent_control_sync.py",
+      "sha256": "3732b99dfc029feab9298c18114ec324dd0b78f8a21a70c2226e2ceb089ece6e",
+      "bytes": 47283
+    },
+    {
+      "path": "iris/system/iris_agent_gateway.py",
+      "sha256": "6ace4be7aec15ce5d844658cb946b7e45ad7ce472bd594151b7458c4f244cb52",
+      "bytes": 66972
+    },
+    {
+      "path": "iris/system/iris_agent_install.py",
+      "sha256": "195ad7fbe0bd498713e8ad6c7d9b174c464df2682a84775dfe478a60a544e8b7",
+      "bytes": 47459
+    },
+    {
+      "path": "iris/system/iris_agent_login_warm.py",
+      "sha256": "450b4e03c0231255c3ce0937703744be40b5c0a00e42a60719de843353c68db1",
+      "bytes": 7293
+    },
+    {
+      "path": "iris/system/iris_agent_memory_nudge.py",
+      "sha256": "aca33dab7419ed67a5347638b6e21e95ecc3fb0ce1d42f48db4c165406750055",
+      "bytes": 17251
+    },
+    {
+      "path": "iris/system/iris_agent_ollama_guard.py",
+      "sha256": "73588d266b312b578a1a567652b46982430c601575b7215d9069e2b50c451ebe",
+      "bytes": 7610
+    },
+    {
+      "path": "iris/system/iris_agent_package_identity.py",
+      "sha256": "acd29c297e7a07efa3b6903d0755cd95e06e6e7817b578fcd94f3006ae533072",
+      "bytes": 5778
+    },
+    {
+      "path": "iris/system/iris_agent_soul_sync.py",
+      "sha256": "258faa909c14f205fde9a0af1d27fc773d1275ab5fa6fd65514c44e7293952d5",
+      "bytes": 1970
+    },
+    {
+      "path": "iris/system/iris_agent_tool_choice.py",
+      "sha256": "f82c08c0e3abaa34d7c5a3d8267d26da33fa15b5a5e189cc3e30a23cf38b1e59",
+      "bytes": 13394
+    },
+    {
+      "path": "iris/system/iris_agent_update.py",
+      "sha256": "5fd899576eeefd97675ae697b5bf46855db72bd50dbe0c56c83c6da6f1228789",
+      "bytes": 2550
+    },
+    {
+      "path": "iris/system/iris_ide_runtime.py",
+      "sha256": "f329d5b6d52e847099426906ba085d51e9cba32d939f622cb988cb04d8345328",
+      "bytes": 33404
+    },
+    {
+      "path": "iris/system/iris_shell.py",
+      "sha256": "072fadf474c669b9b839892e5c274a11dfed7932fb10b8669674507e457423c8",
+      "bytes": 10883
+    },
+    {
+      "path": "iris/system/iris_web.py",
+      "sha256": "1441bf7ac9135a54553bfb5798b80a9c5c1ceecf32246c2a53c70d91bccf2ce7",
+      "bytes": 12279
+    },
+    {
+      "path": "iris/system/metrics_snapshot.py",
+      "sha256": "6d28c174ab348c162c1821a02e291fe7b1ff0d06daf4a7c12b7dd9b730f892c7",
+      "bytes": 347
+    },
+    {
+      "path": "iris/system/metrics_worker.py",
+      "sha256": "3552d72ee28bd4594e5351b4f9feddf386470167449c38ed66ed7c0304920557",
+      "bytes": 2189
+    },
+    {
+      "path": "iris/system/native_gateway.py",
+      "sha256": "916ebef0cbd62252aaadfa9f2b1795581ae4ca6f537d959ad2987672c3f4be1a",
+      "bytes": 25026
+    },
+    {
+      "path": "iris/system/node_runtime.py",
+      "sha256": "db17b4fa89398b56be506085297caab1f587705dc9af009de3cd5fd62307e80d",
+      "bytes": 5225
+    },
+    {
+      "path": "iris/system/ollama_server.py",
+      "sha256": "3b73e515021a07e787e833276a418d3fed6399263f28ee9e782378ea27300584",
+      "bytes": 7002
+    },
+    {
+      "path": "iris/system/orb_activity.py",
+      "sha256": "e78d93a46fc95f946b095978560063dc5acc57b173165965651a5ef01a1a5e67",
+      "bytes": 1574
+    },
+    {
+      "path": "iris/system/patch_buffer_sync.py",
+      "sha256": "7329fdbd6c9c7e38983c8495598b32033dd834fb9d0222bc7821c249b6eaefc4",
+      "bytes": 13302
+    },
+    {
+      "path": "iris/system/phone_control.py",
+      "sha256": "e653cb37ca3b17e6abfe2959759b3a5279d2f932c3f78394bb5206200d7b9369",
+      "bytes": 11243
+    },
+    {
+      "path": "iris/system/process_start_plan.py",
+      "sha256": "b7c46c9e31c47203e9d6d340ab32575503ec2876eae6d9937247398ccac27b33",
+      "bytes": 5527
+    },
+    {
+      "path": "iris/system/project_marketplace.py",
+      "sha256": "618f474f3976b7cdab2a6c78119e4eaeea99bbcc5043593e1b9c528f3732be97",
+      "bytes": 8551
+    },
+    {
+      "path": "iris/system/project_ops.py",
+      "sha256": "c78dc0b5731675bc3b88fd1e35704c829f1846f0aac35dd0207cceb8036012c7",
+      "bytes": 50260
+    },
+    {
+      "path": "iris/system/request_approval.py",
+      "sha256": "e7586de696c69becd01659729613ebe419761204dcae807559e01c1c3269ae08",
+      "bytes": 9715
+    },
+    {
+      "path": "iris/system/routine_wake.py",
+      "sha256": "dc2b87d462e4752a29bc6fc617bc9806f7dc52aab3ec8153cd939e4515818206",
+      "bytes": 6744
+    },
+    {
+      "path": "iris/system/run_env.py",
+      "sha256": "30118695c024909cdb079e118dff7084011ada157d033312bb0a414636776cac",
+      "bytes": 3326
+    },
+    {
+      "path": "iris/system/setup_protocol.py",
+      "sha256": "92aa2677dd9a34020aff7c3c515d8bd283803ded4bf5942c7a2f20045d04a91f",
+      "bytes": 147780
+    },
+    {
+      "path": "iris/system/source_launch.py",
+      "sha256": "9a6bb66398f0fce053b883c1aafc5aafc8a69ab7def301b70adc73b9352a1542",
+      "bytes": 3544
+    },
+    {
+      "path": "iris/system/terminal_output_mirror.py",
+      "sha256": "10378de6dc9ae9eb415e31b1e715e7cd868962c0f5b2e255338f1b582bf7bb35",
+      "bytes": 2140
+    },
+    {
+      "path": "iris/system/uri_handler.py",
+      "sha256": "0e8a8c7a20fa9eec605cf7bf23790e1a75a19de0a430c9e6be7a4e871bb4a7ae",
+      "bytes": 5391
+    },
+    {
+      "path": "iris/system/win_subprocess.py",
+      "sha256": "cad68be6521f01b87d4e4d144d4621638b999bf0f250564451e30c02fb952bbc",
+      "bytes": 4967
+    },
+    {
+      "path": "iris/system/workspace_env.py",
+      "sha256": "033a3c81e81373fa8f2ee2f76f7e736d1fdbaf72a2dc59816ba59439a8224124",
+      "bytes": 15568
+    },
+    {
+      "path": "iris/ui/__init__.py",
+      "sha256": "edb9183581c98066484ef4bdf2b0afec6462d540a54b4b8227380f962bc94c8e",
+      "bytes": 381
+    },
+    {
+      "path": "iris/ui/_check_agent_confirm_path.py",
+      "sha256": "6a8eb047dc6bf4e5c52553b6ba04f1b593564239109d847926ab67ba7aeb27db",
+      "bytes": 11759
+    },
+    {
+      "path": "iris/ui/_check_agent_turn_tools.py",
+      "sha256": "19fc79350f8f7f07daa2f40b78a5d03aed8b5561f68cac0b18a443bcb6206dcc",
+      "bytes": 3465
+    },
+    {
+      "path": "iris/ui/_check_ai_hub.py",
+      "sha256": "0296ab75ad222d0935e6247b57b722db10c82b0a968c6b9a51c33e915b82f893",
+      "bytes": 9741
+    },
+    {
+      "path": "iris/ui/_check_api_providers.py",
+      "sha256": "027be02c78ba21ac23b15c85c3d2fe31332807a9526024f61def2f54946d526e",
+      "bytes": 2140
+    },
+    {
+      "path": "iris/ui/_check_app_update.py",
+      "sha256": "319bce6481f27035c5ea36ec31cc9d83dfad7aa96644c561f0a0d38b71d1c123",
+      "bytes": 2148
+    },
+    {
+      "path": "iris/ui/_check_attachment_prefetch.py",
+      "sha256": "9fdd75508e142cb990a2acf134db3dcd250dac358b9ae8ec40fa89c3028d186a",
+      "bytes": 781
+    },
+    {
+      "path": "iris/ui/_check_bound_work_root.py",
+      "sha256": "23e98379a90dd51f5c55771efe5cd5d106f3a9452b23cd992184c5c8d245879b",
+      "bytes": 2670
+    },
+    {
+      "path": "iris/ui/_check_calendar.py",
+      "sha256": "edef4eb2d00fe07adec3ad582cad0549e1b875c83b1625bd2be7b58bac1780cb",
+      "bytes": 2980
+    },
+    {
+      "path": "iris/ui/_check_chat_block_parser.py",
+      "sha256": "4c3489c76b948a7ba0c7b84d63017e049d549f28f67cf7a41248d3fb724e0526",
+      "bytes": 2732
+    },
+    {
+      "path": "iris/ui/_check_chat_blocks.py",
+      "sha256": "98f114ce1e97302ee03ed5072d08980b8b9cdc4329f6d5a53a6b5db5f0da7d28",
+      "bytes": 228
+    },
+    {
+      "path": "iris/ui/_check_chat_citations_spacing.py",
+      "sha256": "7d37231bde6c957ceba8d70cd6ecf66f7b4c2d180f6ce81548398dfa5f72968f",
+      "bytes": 3681
+    },
+    {
+      "path": "iris/ui/_check_chat_full_view.py",
+      "sha256": "6a16247f6490bedd9a28b0674512781cb892d3a69678fd8b261693f96c318845",
+      "bytes": 224
+    },
+    {
+      "path": "iris/ui/_check_chat_images.py",
+      "sha256": "bd8da701f649dc2a9c2a6ed57df5faf84bfd28720add01e612246b4e565518df",
+      "bytes": 3068
+    },
+    {
+      "path": "iris/ui/_check_chat_landing_contract.py",
+      "sha256": "61ea2a8a9b5c55cdf99953522263068e29e85cef25a5127e6bb4c39c99d023a5",
+      "bytes": 16064
+    },
+    {
+      "path": "iris/ui/_check_chat_render_ide_trigger.py",
+      "sha256": "0b4345b1883de704f01bdf85df72d921c4a4fac81e27fbc5400c5d1d6ff3f074",
+      "bytes": 4928
+    },
+    {
+      "path": "iris/ui/_check_chat_sessions.py",
+      "sha256": "50b0db32db7dbcf100fd955542170305e87c723b970ce504a68a75f8968e1aab",
+      "bytes": 10213
+    },
+    {
+      "path": "iris/ui/_check_chat_set_title.py",
+      "sha256": "ebccd20a8dc2398532dc3edf4aead802d9ff65580de566254badb810f4841f2d",
+      "bytes": 1994
+    },
+    {
+      "path": "iris/ui/_check_chat_stop_button.py",
+      "sha256": "8bd440a28120ba6ca99a54b70cc27af6a36ce32fba919bf37d186c9d4a1b20a5",
+      "bytes": 2397
+    },
+    {
+      "path": "iris/ui/_check_chat_switch_shortcut.py",
+      "sha256": "78bbec3785560c3fa4fdb20a56e7903f5cb17d1ccc8676d60024b4e4ef17744e",
+      "bytes": 7090
+    },
+    {
+      "path": "iris/ui/_check_chat_typing_anchor.py",
+      "sha256": "bd5015d1b9e857945fabed9666ea6fbcbb3d0f7b5d55a554a3939bcd5e5613a8",
+      "bytes": 454
+    },
+    {
+      "path": "iris/ui/_check_chip_pdf_enrich.py",
+      "sha256": "95474ab14744aaeb145fa2e30e2cc5fb88957265b976b107ab421831baa56c1d",
+      "bytes": 7667
+    },
+    {
+      "path": "iris/ui/_check_content_extract.py",
+      "sha256": "b7ca2bff6b023759e18de11f321737dabd470989c6a9e2788133e51ec954eeab",
+      "bytes": 2307
+    },
+    {
+      "path": "iris/ui/_check_control_action_split.py",
+      "sha256": "ee1f9fb86dee6f375bdc79e5818f833d0514771b21783312ccdb903703121a73",
+      "bytes": 5557
+    },
+    {
+      "path": "iris/ui/_check_control_scenarios.py",
+      "sha256": "017c3abfdcb15b77aa1dd8f9797faac73c4d702f1fa93adde44c1e840d4653ad",
+      "bytes": 10003
+    },
+    {
+      "path": "iris/ui/_check_conversation_switch_cancel.py",
+      "sha256": "ce7dc302287aac8570c9d91dfe342005d41646bce2dec3552254a2e4d51457e1",
+      "bytes": 8614
+    },
+    {
+      "path": "iris/ui/_check_diagram_card.py",
+      "sha256": "ee1ee2cb51a96ff9a44b0d981fcf2bd7e3dd16886cbfcb20afd269cd1f235153",
+      "bytes": 2269
+    },
+    {
+      "path": "iris/ui/_check_emulator_adb.py",
+      "sha256": "9a04ee7617a14f1c46d16fadba5495c52aae461ab1a9eb61553c748851d9a651",
+      "bytes": 2594
+    },
+    {
+      "path": "iris/ui/_check_ffc05_pdf_201p.py",
+      "sha256": "f97ca1c3e091b6ae483e899f7b26bb97628494b50384e353c55a6732825bc864",
+      "bytes": 2768
+    },
+    {
+      "path": "iris/ui/_check_file_write_claim.py",
+      "sha256": "c44f83a7ca79ee8fd73ad76c75dfe67f9714c499a8e70c4abb6602ad20eec910",
+      "bytes": 15857
+    },
+    {
+      "path": "iris/ui/_check_fpr_product_gui.py",
+      "sha256": "2252b4832f91b61bc0c457605b12446ef7110b131ff13d9c66cb99619f935ce7",
+      "bytes": 13785
+    },
+    {
+      "path": "iris/ui/_check_hermes_required.py",
+      "sha256": "a0a93cfeec66e15102f5d9f4502311faa981ac89ff2a33c5b97dcceeb8ab8b05",
+      "bytes": 3052
+    },
+    {
+      "path": "iris/ui/_check_hermes_update.py",
+      "sha256": "3f233ca2d81809526ae31ef451e133f622f4ab6a9636258c367abac77a5b9119",
+      "bytes": 1166
+    },
+    {
+      "path": "iris/ui/_check_hermes_user_branding_p4.py",
+      "sha256": "e10830b2fc7bcdfef8135c07be5ab915276d41853763cc16e78ba092de6712e7",
+      "bytes": 4779
+    },
+    {
+      "path": "iris/ui/_check_history_handoff.py",
+      "sha256": "8852fcd462e04bca1b0a99bdb1e07d99afcd682fe38ea8a1c4fc178a4268ab0d",
+      "bytes": 6021
+    },
+    {
+      "path": "iris/ui/_check_ide_coding_samples.py",
+      "sha256": "2e532935a06aecc86e1d46386f10aff664df334f605f8f8e0b6676a18f0c795f",
+      "bytes": 7214
+    },
+    {
+      "path": "iris/ui/_check_ide_companion_windows.py",
+      "sha256": "5ad9775ecf82c8b66ae11e29e42372323ac1435101c69544c4f29e18ed60a6b6",
+      "bytes": 2216
+    },
+    {
+      "path": "iris/ui/_check_ide_control_scenarios.py",
+      "sha256": "face6c9b925467a967110e79840ad97942b6fb051452561a9429c851ccf8dad5",
+      "bytes": 12197
+    },
+    {
+      "path": "iris/ui/_check_ide_request_tools.py",
+      "sha256": "6b4c09a6ea527d61bd6cf249ff589f605288f96f5179fc13bd37508c32f113b0",
+      "bytes": 6880
+    },
+    {
+      "path": "iris/ui/_check_ide_run_python.py",
+      "sha256": "0dcbd43e6cbb1af655c042bb0c90c1da02b4ebedacd058d0a07bd54cb007a03b",
+      "bytes": 3608
+    },
+    {
+      "path": "iris/ui/_check_ide_scenarios_v2.py",
+      "sha256": "a1d87c2376daa12aea129b7de9b577527295184b6d064aebe6e8ddb55a0e2fd0",
+      "bytes": 9803
+    },
+    {
+      "path": "iris/ui/_check_ide_workspace_sync.py",
+      "sha256": "03c430e70aac8aa61b810f902b610038c11a3f10349411e00abfb7c86b3d83c3",
+      "bytes": 4607
+    },
+    {
+      "path": "iris/ui/_check_iris_agent_product_docs_brand.py",
+      "sha256": "6ee1795930083e3f3000a3b4123ab76e6530fc11dccc2687735ab6b3031b602d",
+      "bytes": 2201
+    },
+    {
+      "path": "iris/ui/_check_iris_agent_rules_brand.py",
+      "sha256": "f106b6f59002532d00b066355659b12067dd8ecb7f60673ab0dab6821fe7f301",
+      "bytes": 3006
+    },
+    {
+      "path": "iris/ui/_check_iris_agent_settings_phase3.py",
+      "sha256": "ba6aab135521a7f1f0fb18d1398372ba76d6e14ec10aac838fbfb53c2fc604ed",
+      "bytes": 2839
+    },
+    {
+      "path": "iris/ui/_check_iris_agent_vault_brand.py",
+      "sha256": "f975a13ab3d312785dbb4a905f47ddc6e5f26e8a1cc65ea588644979ac1a4800",
+      "bytes": 1909
+    },
+    {
+      "path": "iris/ui/_check_iris_branding_product_copy.py",
+      "sha256": "de9f75f72f4e5193cafe4986de3ede94e51081ccafa91da0f9822ad432fb8177",
+      "bytes": 2508
+    },
+    {
+      "path": "iris/ui/_check_iris_branding_user_strings.py",
+      "sha256": "f80fd212747c5d1d083e29692cb8ce6e1f0af6022183bc91e9297142d846cfec",
+      "bytes": 2550
+    },
+    {
+      "path": "iris/ui/_check_iris_branding_worker_aliases.py",
+      "sha256": "1bb9bb96094cde0f824541843451997668da4a136b9476f4f3a67324d014cd7b",
+      "bytes": 2352
+    },
+    {
+      "path": "iris/ui/_check_iris_ide_branding.py",
+      "sha256": "2fa9cd527ae42eeb5ddfd7cd5c9f190d12e50072ad4ea1724351f1a9e60928ea",
+      "bytes": 2482
+    },
+    {
+      "path": "iris/ui/_check_iris_ide_companion_tile.py",
+      "sha256": "d8d3c4da256356868f01e3ca70117f351c2ce84c166004eb12f64db7ab0787de",
+      "bytes": 9577
+    },
+    {
+      "path": "iris/ui/_check_iris_ide_settings.py",
+      "sha256": "3dd71c7f8c3fe3f20cb5aa0c4f9fe7ee53b53fe032c53fd6b3f480e72f8069f8",
+      "bytes": 605
+    },
+    {
+      "path": "iris/ui/_check_iris_ide_setup.py",
+      "sha256": "5d648c6d3cd68e34e2a03c8ff3ff51f33dfa6108244628c1433c2524750001cf",
+      "bytes": 878
+    },
+    {
+      "path": "iris/ui/_check_iris_ide_window.py",
+      "sha256": "b0cfed089121cf08661071fc3453a533e875e5ca451cad574dcf43009795b394",
+      "bytes": 3702
+    },
+    {
+      "path": "iris/ui/_check_iris_pdf_viewer.py",
+      "sha256": "1fc7515d092d9304a8bdd121405c4baaf9c24e3788309629ab69c0da3562e6b6",
+      "bytes": 2861
+    },
+    {
+      "path": "iris/ui/_check_iris_routines.py",
+      "sha256": "b2e4fe65df1df42676940a318347d65b33c1adace3eaa97c7c7197e300fbddbb",
+      "bytes": 7051
+    },
+    {
+      "path": "iris/ui/_check_iris_shell_action.py",
+      "sha256": "bc47ead1f0e485d964c499ade935df963fd3b4c0c197bbeb77501058ce88a7b8",
+      "bytes": 4812
+    },
+    {
+      "path": "iris/ui/_check_iris_startup.py",
+      "sha256": "c120924a2cc282291f77878de6c43047e9a0771695e391a64a36c6e111e78be1",
+      "bytes": 783
+    },
+    {
+      "path": "iris/ui/_check_lab_script_dump.py",
+      "sha256": "f75821d73e691e6f46e71dca84e024ac38b807885690f7aa2987a4f05c37ef45",
+      "bytes": 3863
+    },
+    {
+      "path": "iris/ui/_check_learning_button.py",
+      "sha256": "d3b2a90582bd5c93881355d4e308f1c2e3fcbbc172f8ffdd9dd09c69404e5e69",
+      "bytes": 2097
+    },
+    {
+      "path": "iris/ui/_check_lifecycle_close_exit.py",
+      "sha256": "6bd9f76d077010e0adf59a45ac7a239458c8849b82e54d741d9fc8954fd59fb0",
+      "bytes": 4627
+    },
+    {
+      "path": "iris/ui/_check_live_activity_reasoning.py",
+      "sha256": "b03606f120fcb1e39fede6537958f599ce7070cfccaa8bbcc9729e89112126a7",
+      "bytes": 7458
+    },
+    {
+      "path": "iris/ui/_check_local_vibe_smoke.py",
+      "sha256": "b6bf855bdcb88b11e90eed025d7ed4ce9085273770173e54f0c24b1bde3d3df5",
+      "bytes": 7144
+    },
+    {
+      "path": "iris/ui/_check_material_excerpt.py",
+      "sha256": "cce4b21e7d4e44dd10eb4305f1e05378f038cd270e018b4139fa4c45f33ca2ea",
+      "bytes": 5464
+    },
+    {
+      "path": "iris/ui/_check_mcp_tool_error.py",
+      "sha256": "59dc5ca2f1836ba3b066e8f8cab16425e2ffb3711f422a126c060f703b431f40",
+      "bytes": 3561
+    },
+    {
+      "path": "iris/ui/_check_mic_listen_stop.py",
+      "sha256": "11c6cd00d5a81794ee4b3dbba50ea9fc19d2b910121e0dc48f8cd374443646b7",
+      "bytes": 1807
+    },
+    {
+      "path": "iris/ui/_check_model_picker_tiers.py",
+      "sha256": "5f96c1005242ba6f68f52a07bcae94233839abafdddd593d0cdfd929e5596e05",
+      "bytes": 4072
+    },
+    {
+      "path": "iris/ui/_check_new_chat_shortcut.py",
+      "sha256": "fce225f158f452053c9af589d637aab01418bc74a263956a5df7f23af32895c3",
+      "bytes": 3332
+    },
+    {
+      "path": "iris/ui/_check_no_toolcalls_gate.py",
+      "sha256": "3812e45872449398155fc89de6a38598c653f4faa38ab569dd042365885f2046",
+      "bytes": 4015
+    },
+    {
+      "path": "iris/ui/_check_ollama_quota_refresh.py",
+      "sha256": "c1bd10c2c4676879e89321d5014d587f207e244f48e737ac8e189becb5a24b63",
+      "bytes": 4387
+    },
+    {
+      "path": "iris/ui/_check_ollama_research_citations.py",
+      "sha256": "5ccc83f749af42b6a6c2338e583e2e7fc2c5ed9bb1fb74b3897b32782c2960cd",
+      "bytes": 3464
+    },
+    {
+      "path": "iris/ui/_check_open_folder_flow.py",
+      "sha256": "28d15fe6cf985c5e106b7f8757b69b9c60b47d0ea84437899a5f663f270ed5f5",
+      "bytes": 5663
+    },
+    {
+      "path": "iris/ui/_check_open_path_paste.py",
+      "sha256": "c74d66246f04383fcd38541890318ff2428d3c080d09db65d812e63935cfb461",
+      "bytes": 2972
+    },
+    {
+      "path": "iris/ui/_check_optimistic_you.py",
+      "sha256": "7f3d0d7463f7aad730eaf4f33d7ee0c38b24de7196f7d7d004f216fc9b5c9674",
+      "bytes": 3501
+    },
+    {
+      "path": "iris/ui/_check_pdf_export.py",
+      "sha256": "2b6d4575c97e44d8b1b2cb1ff010fc6c34b73adcf45134de5496f86d00be060e",
+      "bytes": 8043
+    },
+    {
+      "path": "iris/ui/_check_pdf_ocr.py",
+      "sha256": "1c5807d48516645c78ced39a51a9366c9543f3baafc586f24193ba9740b41e55",
+      "bytes": 1507
+    },
+    {
+      "path": "iris/ui/_check_pdf_page_range.py",
+      "sha256": "a83f1e034f319141e75f73ce0478daf0efd582a99f19dc63030030722e400b9e",
+      "bytes": 7687
+    },
+    {
+      "path": "iris/ui/_check_project_python.py",
+      "sha256": "d397cbac9f7e97899dc2f553ae32385517e5760d782f672e3bff315ab106a9f7",
+      "bytes": 1012
+    },
+    {
+      "path": "iris/ui/_check_project_read_file.py",
+      "sha256": "7e4ffb12737c234808a7ffd279581f53fe3576af27c6bbe4fa2a2799935d6dae",
+      "bytes": 3964
+    },
+    {
+      "path": "iris/ui/_check_project_read_list_edit_live.py",
+      "sha256": "3c306b34031a3180200b6e309132529bb615573e50ef049d4ed96bc078907d56",
+      "bytes": 5541
+    },
+    {
+      "path": "iris/ui/_check_project_run_terminal.py",
+      "sha256": "4d334d0aa5ecf1c45df1326dea4a8fa0189ad0a15b936503fa255f6ff50e12f0",
+      "bytes": 3555
+    },
+    {
+      "path": "iris/ui/_check_route_cooldown_live.py",
+      "sha256": "fc19b22749b2808e5906bc96f87cdef2058a13e189cc3a4538ca471eac6f1c15",
+      "bytes": 2148
+    },
+    {
+      "path": "iris/ui/_check_settings_boot_fix.py",
+      "sha256": "7c00d729c6ee99d71071560e7d714472d9bcae9b6ce77e350a0d54aa093922d2",
+      "bytes": 2622
+    },
+    {
+      "path": "iris/ui/_check_setup_hermes_live.py",
+      "sha256": "9385f38c365552d4b344c84aba1ea205a8b4a17fe1fca565dc40956982a52816",
+      "bytes": 2079
+    },
+    {
+      "path": "iris/ui/_check_setup_protocol.py",
+      "sha256": "4388956ba84b2ad540df6500653211609d0d50ad49583b768be80da99df4834a",
+      "bytes": 2573
+    },
+    {
+      "path": "iris/ui/_check_sidecar_done_landing.py",
+      "sha256": "632de0d43b8e758a5d18173c9fadbc65f28d19ccdf072e77e487297dfdd96540",
+      "bytes": 10458
+    },
+    {
+      "path": "iris/ui/_check_stream_token_usage.py",
+      "sha256": "d94ada8c5dd396904cdbe7fd7963de310003bb76f0ce1b83a031ef9974624372",
+      "bytes": 3364
+    },
+    {
+      "path": "iris/ui/_check_summary_display.py",
+      "sha256": "a61cce337e608bce372a3f2b06fbd1bc4dc564ece4b612e1deae78e30405a7ca",
+      "bytes": 7933
+    },
+    {
+      "path": "iris/ui/_check_terminal_force.py",
+      "sha256": "819a7c6c647a24645d179b06533c7e3ec437c6ad05a4cc67d92b1895f681a722",
+      "bytes": 1729
+    },
+    {
+      "path": "iris/ui/_check_terminal_output_mirror.py",
+      "sha256": "579c94075ff1750cb5e41d10c2b5b77cd4d5160145ebd5fe80d28f999aeb0d3c",
+      "bytes": 3047
+    },
+    {
+      "path": "iris/ui/_check_turn_finish_orphan.py",
+      "sha256": "024ba9550c3a745804920a96e61af03f7b80a480c215097a5a0f5fc6e0503737",
+      "bytes": 2754
+    },
+    {
+      "path": "iris/ui/_check_turn_followup.py",
+      "sha256": "50b401c28c1d348ca6d74827bf2e66261decf46764862f68553649cbae0f3965",
+      "bytes": 5557
+    },
+    {
+      "path": "iris/ui/_check_vibe_reveal.py",
+      "sha256": "d8d17616782235b6f4e267d5cb7faae6e96d1fa0732a66a481ad8dc41e6d2d7e",
+      "bytes": 2265
+    },
+    {
+      "path": "iris/ui/_check_web_run_actions.py",
+      "sha256": "a5e84051cc34c05ae067591d7326a68a4235ea3073ee1a70a23007a5e8f45d15",
+      "bytes": 1641
+    },
+    {
+      "path": "iris/ui/_check_wiki.py",
+      "sha256": "722bf4d4e19d64c1625d7da586d22426fc39afccecddfd5fffcc8935d2dbedd4",
+      "bytes": 9234
+    },
+    {
+      "path": "iris/ui/_check_wiki_save_intent.py",
+      "sha256": "ae67ea1d35b44275ceee333e5186d25ba33e51e601a23aa30987571d3304708d",
+      "bytes": 1136
+    },
+    {
+      "path": "iris/ui/_check_wiki_study_ux.py",
+      "sha256": "918a6766c4ecdd92782a16eb79738f8a200275173d220e2dbc97628f7a5d7cb0",
+      "bytes": 5248
+    },
+    {
+      "path": "iris/ui/_check_workspace_chat_host.py",
+      "sha256": "ad8e266e1fa69e5bb9569fde8a579913fd73b5cf282c7c57b99e2deeaf0b053a",
+      "bytes": 2707
+    },
+    {
+      "path": "iris/ui/_demo_gpt_chat_viz.py",
+      "sha256": "8a8603488091ab41cc71752b72f709bea6ace58635b3bce3c207665b6e8a3ccc",
+      "bytes": 3537
+    },
+    {
+      "path": "iris/ui/ai_hub/__init__.py",
+      "sha256": "f2045c2e484248fc7d009701be00acfae005cfcc21f33ac5abd4efc320eacf0d",
+      "bytes": 158
+    },
+    {
+      "path": "iris/ui/ai_hub/_check_ollama_panel.py",
+      "sha256": "125d80aa637dc6abd69b2e0e90952e925e27314951db9720c2a8da5cab6a1306",
+      "bytes": 3892
+    },
+    {
+      "path": "iris/ui/ai_hub/ai_hub_dialog.py",
+      "sha256": "f53dff8cdd432d789922b351ddf0b502744f34cfddae93592dc5688e2c805721",
+      "bytes": 4759
+    },
+    {
+      "path": "iris/ui/ai_hub/analytics_panel.py",
+      "sha256": "28722fb55235c5ea1d808cae70bb0505c9ae5025ca627141b2742f27ee2d8140",
+      "bytes": 2931
+    },
+    {
+      "path": "iris/ui/ai_hub/catalog_panel.py",
+      "sha256": "6a05f239e265dc82925884517f78d41ded73f3788e868eb1c76f94603e34bc3f",
+      "bytes": 3261
+    },
+    {
+      "path": "iris/ui/ai_hub/ollama_panel.py",
+      "sha256": "882e86e042fea89b53d6b478ca8d10cdce9dd36cdbf86405c7c769b2bacaa63b",
+      "bytes": 19336
+    },
+    {
+      "path": "iris/ui/ai_hub/providers_panel.py",
+      "sha256": "1170b8c4dc31d86138f82adbf3b92eeae31df66a6420536940151ff8e9e1b489",
+      "bytes": 19994
+    },
+    {
+      "path": "iris/ui/ai_hub/routing_panel.py",
+      "sha256": "31996af899aae6a0674fdc794b8ada337c73a92a7e6e263a4b7531aeb3a2eba6",
+      "bytes": 7964
+    },
+    {
+      "path": "iris/ui/browser/__init__.py",
+      "sha256": "c6824fe3127f44ebb37462c5fd334eb28478e11d048d4ff9c6d62edac31c4cb8",
+      "bytes": 153
+    },
+    {
+      "path": "iris/ui/browser/_check_mini_player.py",
+      "sha256": "806fb05af693ef46007bb70ebe72fbad181254f88cf4a1e5ce0d0592a036afe0",
+      "bytes": 8103
+    },
+    {
+      "path": "iris/ui/browser/_check_webengine_setup.py",
+      "sha256": "48f34b78c4b572e42b3d1d240b0392c96ca2b30eb25c8d72a66f14018981b832",
+      "bytes": 843
+    },
+    {
+      "path": "iris/ui/browser/mini_player.py",
+      "sha256": "d012d4e85c362fe943703ab090f27192b5ee8ec2c7e4981ab94ac10cb09d29b4",
+      "bytes": 9334
+    },
+    {
+      "path": "iris/ui/browser/panel.py",
+      "sha256": "8dfc4adb9fad2e1b65923b9f941aaec3bb2fe878402147b217af88860435087c",
+      "bytes": 11686
+    },
+    {
+      "path": "iris/ui/browser/webengine_setup.py",
+      "sha256": "b0acddd2f0b006fb2b9c7a1da329ddae76376a9652fddf72ca8bd7eeac347e54",
+      "bytes": 5984
+    },
+    {
+      "path": "iris/ui/chat/__init__.py",
+      "sha256": "9465d4a0aa2f9c8ec06831647ddb7fa573775d89fc6384935b1bc03d785c26b2",
+      "bytes": 311
+    },
+    {
+      "path": "iris/ui/chat/_check_app_demo_ping.py",
+      "sha256": "676d4d28dcb904986e5899fa3d55c20a11ed382f64f64db3038911a3e45eaa32",
+      "bytes": 3496
+    },
+    {
+      "path": "iris/ui/chat/_check_app_directory_ui.py",
+      "sha256": "efd3e934de2d31f4f94d7242f5642aaa1f4e0ea48c4111f6d63471c4d9b47ed0",
+      "bytes": 5227
+    },
+    {
+      "path": "iris/ui/chat/_check_app_host.py",
+      "sha256": "affc4421db765d185126a320f3f65af2e8c3db72143593e7e9d014ef2f00c1f8",
+      "bytes": 3567
+    },
+    {
+      "path": "iris/ui/chat/_check_app_mention_ui.py",
+      "sha256": "6da5b549ec324f4f6ab410b507a164ab9edc04ff3e2088258a141940a8bf153b",
+      "bytes": 2781
+    },
+    {
+      "path": "iris/ui/chat/_check_app_offer_reopen.py",
+      "sha256": "4e9b5b7f4eb40302c679ad3c97d12f366522e8a43c16473e0ae14ad38bd926b4",
+      "bytes": 2927
+    },
+    {
+      "path": "iris/ui/chat/_check_app_offer_stack.py",
+      "sha256": "d65494b8499aadc8934fcae8095b683cacdeb12bfdd6665ebd385a30cb94d715",
+      "bytes": 3127
+    },
+    {
+      "path": "iris/ui/chat/_check_app_open.py",
+      "sha256": "873a8aa16785da569cc7a0577991c3bbcf144cbb810838748819ddf6931056a7",
+      "bytes": 2877
+    },
+    {
+      "path": "iris/ui/chat/_check_app_present_html.py",
+      "sha256": "d2598a6a5d43c21a7e0350a0c9076526f0ab183c7f7c8c38266b2305b52cc847",
+      "bytes": 3380
+    },
+    {
+      "path": "iris/ui/chat/_check_card_html.py",
+      "sha256": "4b8b0bd80ea3d3b68a422013af90fd84ffadcc5807a2f6b1f834df0f2ee1233b",
+      "bytes": 4794
+    },
+    {
+      "path": "iris/ui/chat/_check_card_models.py",
+      "sha256": "976f1b868deb825aee4589d6026464c8f43ea855cf35dc07100a6f9421f343b6",
+      "bytes": 1901
+    },
+    {
+      "path": "iris/ui/chat/_check_chat_blocks.py",
+      "sha256": "4309219aaa1d19bcb06989e55acff28629ffcb21bba45171f920f9710a82a9d8",
+      "bytes": 16803
+    },
+    {
+      "path": "iris/ui/chat/_check_chat_full_view.py",
+      "sha256": "819bc849c3a2507082bf1bfe9ede1adfe385b0c3457dd4c78fc760941522b39c",
+      "bytes": 236
+    },
+    {
+      "path": "iris/ui/chat/_check_chat_readability.py",
+      "sha256": "a0432784a08174cdade979f0a0a93ad5238862b68397cabcb910d12d33f01485",
+      "bytes": 5888
+    },
+    {
+      "path": "iris/ui/chat/_check_chat_resize.py",
+      "sha256": "e24d1ef0c3170e3daf8fbc74e95a56d9cc1aa5d3f1389b1a3f146925dc5bc349",
+      "bytes": 6679
+    },
+    {
+      "path": "iris/ui/chat/_check_chat_zoom_restore.py",
+      "sha256": "abd95d497c9c9ad709d2adf74188eaf37626e7ec839e0d84fa11c728f33d120b",
+      "bytes": 3324
+    },
+    {
+      "path": "iris/ui/chat/_check_composer_drop.py",
+      "sha256": "cd166d0d8bc8593fc88df489b40b3b36ff065aaacea7e65047cd48c374ebffe1",
+      "bytes": 10845
+    },
+    {
+      "path": "iris/ui/chat/_check_frc06_panel_land.py",
+      "sha256": "feb40894ec998fc7172465e0a859aa818c0c9f607d5f32c496c40bbf2b69892b",
+      "bytes": 6210
+    },
+    {
+      "path": "iris/ui/chat/_check_gpt_answer_contract.py",
+      "sha256": "610ee2575a25af641e3b763cda5ab0e62c7bfedea95d9f8170f55967963e4c3e",
+      "bytes": 4762
+    },
+    {
+      "path": "iris/ui/chat/_check_h1_typing_drip.py",
+      "sha256": "0badad011bf635930f27f26581712df1f62d390aba7fa64de46e5d012831d949",
+      "bytes": 3697
+    },
+    {
+      "path": "iris/ui/chat/_check_h1_wheel_hit.py",
+      "sha256": "15c2dd3f23d043fb4003472dda4edffd01462351381d055d71a0df941b53189e",
+      "bytes": 4875
+    },
+    {
+      "path": "iris/ui/chat/_check_model_picker_open.py",
+      "sha256": "8be86de6070a04bd040a970797ef52ef005ff50a246e5b0dd346f54b488ec0bf",
+      "bytes": 2668
+    },
+    {
+      "path": "iris/ui/chat/_check_model_picker_roster.py",
+      "sha256": "df2ba88e37d7076b9a3013f6b5ccab1dbd7c74d94e1d9a2d69796769e58d54d7",
+      "bytes": 6864
+    },
+    {
+      "path": "iris/ui/chat/_check_run_approval.py",
+      "sha256": "2d60b6721834edb800e0760c33fdef3a6ac137b7f1032cae714bb7913a2675c3",
+      "bytes": 5923
+    },
+    {
+      "path": "iris/ui/chat/_check_scrollbar_transparent.py",
+      "sha256": "481d55d4c29ce8429da9cd7864948a5ae374e02cdeb55f7dce2e9f2c26213309",
+      "bytes": 1194
+    },
+    {
+      "path": "iris/ui/chat/_check_shell_controller.py",
+      "sha256": "f50413ecccca18e1af70ac93c5dd396d3c3c7bb37d1fd33e252f9664f6bdd4b9",
+      "bytes": 6058
+    },
+    {
+      "path": "iris/ui/chat/_check_shell_gate.py",
+      "sha256": "336c673cc41b93c166ed4242663413613593363c8ca15b1728c92e1858d8db8c",
+      "bytes": 16918
+    },
+    {
+      "path": "iris/ui/chat/_check_stream_end_idle.py",
+      "sha256": "21f71a2fc4c16f915afcd75e4ad6351bf0a8819bc6b04851203f495f19ed0629",
+      "bytes": 4608
+    },
+    {
+      "path": "iris/ui/chat/_check_transcript_absorb.py",
+      "sha256": "828c4a84784820345aa414d4a3fb815baf5e8b5444adc4825ba1b750fa4b9136",
+      "bytes": 4605
+    },
+    {
+      "path": "iris/ui/chat/_check_transcript_app.py",
+      "sha256": "b6931d6ac016fc31dc097f927f4ff1dbaf5351098b613776ac3940eb6f9d0d09",
+      "bytes": 4701
+    },
+    {
+      "path": "iris/ui/chat/_check_transcript_code.py",
+      "sha256": "513d6519b5325fe44855edee8842cbc1e6e65ddc909c029685f87c29af19ae1f",
+      "bytes": 6665
+    },
+    {
+      "path": "iris/ui/chat/_check_transcript_h1.py",
+      "sha256": "436aa4adc3fc666b3db6ad8915dda036d7757c42c999afa44e0fcd977a968d0b",
+      "bytes": 11071
+    },
+    {
+      "path": "iris/ui/chat/_check_transcript_no_blank_flash.py",
+      "sha256": "1e58ac9755341c47d784251f02836cc3faa75246aabfa4034095c6115f0ce808",
+      "bytes": 4000
+    },
+    {
+      "path": "iris/ui/chat/_check_transcript_notices.py",
+      "sha256": "1f76ede24adc9bedd8d6b983de399b837ed91e52a51aa71d5f51233c97f533b7",
+      "bytes": 4968
+    },
+    {
+      "path": "iris/ui/chat/_check_transcript_run.py",
+      "sha256": "5f1f5b27d67b9f4a2b155faceeef9c33f4b13177c91c43f40b0cd23777a08562",
+      "bytes": 6122
+    },
+    {
+      "path": "iris/ui/chat/_check_transcript_scroll.py",
+      "sha256": "50e775d1b55663caa63fcf212a3ce5fafb63e3d4e007932e27b22b6c8c7d5102",
+      "bytes": 9020
+    },
+    {
+      "path": "iris/ui/chat/_check_transcript_stream.py",
+      "sha256": "c9aa56b47331586c2aeebff52f5e29ca2b8555cf056853796ac93cb37bad40e9",
+      "bytes": 3494
+    },
+    {
+      "path": "iris/ui/chat/_check_transcript_writing.py",
+      "sha256": "68382db97eb5b3f162b3a4e9c54ac95a5025e4bb336771cdfbf5003ca158e00a",
+      "bytes": 5723
+    },
+    {
+      "path": "iris/ui/chat/_check_typography_import_safe.py",
+      "sha256": "3a03a975433e28cec98514d32ba4695f282c6f706dec29a2b78d1c409e71e278",
+      "bytes": 1063
+    },
+    {
+      "path": "iris/ui/chat/app_directory_dialog.py",
+      "sha256": "dc2409cac08f9b753709a904e26b314c9f7681562852c96697429afe4891cd3b",
+      "bytes": 5108
+    },
+    {
+      "path": "iris/ui/chat/app_host_bridge.py",
+      "sha256": "4dc0d4fe56f26a77051f5ead967121dd445ae27f5d810f9ef8717247eeb67a6c",
+      "bytes": 2518
+    },
+    {
+      "path": "iris/ui/chat/app_host_card.py",
+      "sha256": "c279e9a88a79a400b9eadded3567288f7dc8931995612036444118a181524981",
+      "bytes": 7879
+    },
+    {
+      "path": "iris/ui/chat/app_mention_popup.py",
+      "sha256": "9fef91060e965952d879d2ff795623a8970ceeb3eaa5b134f25af2d1ea7eb6f6",
+      "bytes": 3905
+    },
+    {
+      "path": "iris/ui/chat/app_offer_link.py",
+      "sha256": "c5d84cb8a94a88d02c987c94840fc3693dd079b78b2b01369b520db94e231b65",
+      "bytes": 457
+    },
+    {
+      "path": "iris/ui/chat/at_path_refs.py",
+      "sha256": "011bcc3162e5643ddbbba9c539e58a51d9098956458766f69b39a8376c57a6e6",
+      "bytes": 7116
+    },
+    {
+      "path": "iris/ui/chat/card_html.py",
+      "sha256": "d8952152c7c0d34b817a3089e4f3261f18e8ba69d3f5328f15b5b2e9a50d10cb",
+      "bytes": 8332
+    },
+    {
+      "path": "iris/ui/chat/card_models.py",
+      "sha256": "15393d572824048250f8a5f84c9df6d2120a81c677b5aa8114f3623dc639e920",
+      "bytes": 6860
+    },
+    {
+      "path": "iris/ui/chat/chat_blocks.py",
+      "sha256": "eed8fae1404beefddb316f384d172295091e3b08bb579f2a802a9c9885a26302",
+      "bytes": 27318
+    },
+    {
+      "path": "iris/ui/chat/chat_display.py",
+      "sha256": "6510c249e44a4c283499e6e79b771123e2c8d5152a2d9f4c66e42eabb57bdc9b",
+      "bytes": 12005
+    },
+    {
+      "path": "iris/ui/chat/chat_image_view.py",
+      "sha256": "336895f6d5815b9f2633c612762d59d29afbd568d4fcdc71d777d9467cad409c",
+      "bytes": 12730
+    },
+    {
+      "path": "iris/ui/chat/chat_notices.py",
+      "sha256": "356941d4bec4f21c8910142695af85e9e4d233846ddf2b9dfcd5683f1e0c7bc2",
+      "bytes": 1972
+    },
+    {
+      "path": "iris/ui/chat/chat_panel.py",
+      "sha256": "0f33bb4ae3e4db355ff1cec4e44397febb5827bbc234bcf296c657c66a0c5e9d",
+      "bytes": 162257
+    },
+    {
+      "path": "iris/ui/chat/chat_renderer.py",
+      "sha256": "2239322f8deafdc8523659d0f2a7f79d82f100140a70e3680cb8e002b2bc11b5",
+      "bytes": 24602
+    },
+    {
+      "path": "iris/ui/chat/chat_switch_picker.py",
+      "sha256": "b512e34ca23f5eac58d0929944073b7ea946c104c239e6032214f5517ab0ba91",
+      "bytes": 9656
+    },
+    {
+      "path": "iris/ui/chat/chat_syntax.py",
+      "sha256": "3ddd99ba77d9d0ef780cd8e99679f26242336e5b081535a2af6f39c8ec2ddbe5",
+      "bytes": 5033
+    },
+    {
+      "path": "iris/ui/chat/composer_attachments.py",
+      "sha256": "cb3e3095238b300b21ffc0ab27bcce91b9e93b394a6a34280e2caedf698d2f83",
+      "bytes": 23273
+    },
+    {
+      "path": "iris/ui/chat/composer_plus_menu.py",
+      "sha256": "310727f385fdd58c8aa048f460fd8860da177b7d0977f462cc880bc8d9de0517",
+      "bytes": 15546
+    },
+    {
+      "path": "iris/ui/chat/diagram_card.py",
+      "sha256": "13cbf1961c115c456551b72deaefaeb8292f1a60489aaac84c1d50c1ae40f1a7",
+      "bytes": 4477
+    },
+    {
+      "path": "iris/ui/chat/file_write_claim.py",
+      "sha256": "9205bc81f5e09efa8a15481960487ac6b1d923546bdb115a7bec94cefba9a508",
+      "bytes": 14616
+    },
+    {
+      "path": "iris/ui/chat/gpt_answer_contract.py",
+      "sha256": "9c3dbdb79c03a650c5f79f60b37d106a3f6d71fc2fd6efa8ed8e2479ce344227",
+      "bytes": 2577
+    },
+    {
+      "path": "iris/ui/chat/image_extract_worker.py",
+      "sha256": "f85d739e75b32f413d6ddee8379e109fa955e959bc443ff22e99e64322b3704a",
+      "bytes": 670
+    },
+    {
+      "path": "iris/ui/chat/markdown_normalization.py",
+      "sha256": "e23e0884d5c06d2d881f6eb2f3cac287a3dca5490dbb572ea371fa323b0b92b3",
+      "bytes": 1835
+    },
+    {
+      "path": "iris/ui/chat/math_latex.py",
+      "sha256": "a7d4f876ed822c1965e19f61f9494888360e213825cfee260dffa89a49a8857a",
+      "bytes": 34498
+    },
+    {
+      "path": "iris/ui/chat/message_regions.py",
+      "sha256": "4f09c310c075537c5b58fbcfac4ba16869bec5fdbce29eea8563554bc628a0ba",
+      "bytes": 7552
+    },
+    {
+      "path": "iris/ui/chat/model_picker_menu.py",
+      "sha256": "9da015bc51bab53a73aa637524e5b288e8a432fa179d0ea06cc9c2881d6148e3",
+      "bytes": 20392
+    },
+    {
+      "path": "iris/ui/chat/name_plan.py",
+      "sha256": "db4367c2580aec8463bc1a23f90d16dcca310cae12c03b0a2d1530aa515edfdf",
+      "bytes": 5231
+    },
+    {
+      "path": "iris/ui/chat/no_toolcalls_gate.py",
+      "sha256": "20d00ebdb108e90acb5642130bd7c536f1ba8fb2daef9191142416fea4885d67",
+      "bytes": 2550
+    },
+    {
+      "path": "iris/ui/chat/run_visibility.py",
+      "sha256": "5aba5c67cb494d6c1e7ed80a0ce6f68f3a7a3f2485203f5ff303190ad3b680fd",
+      "bytes": 7601
+    },
+    {
+      "path": "iris/ui/chat/shell_approval.py",
+      "sha256": "0d938f8f42417f88574f6b6de87b94e6369b7882ff3470d85d318ea9ce98138c",
+      "bytes": 7505
+    },
+    {
+      "path": "iris/ui/chat/shell_controller.py",
+      "sha256": "be8b34478fadcac3428c2f3d8c2f8ad44cb0a9be91b423d9384df0207a9ccf94",
+      "bytes": 11530
+    },
+    {
+      "path": "iris/ui/chat/shell_gate.py",
+      "sha256": "cde90e676fbddef8763467c8e774953dd6b2116100f69429ae54140bc52a429a",
+      "bytes": 12221
+    },
+    {
+      "path": "iris/ui/chat/skill_mcp_dialogs.py",
+      "sha256": "d1fc761ab79a5ecd3815e754fdfc3711efc508a6c537e47085261cfcf9458782",
+      "bytes": 23302
+    },
+    {
+      "path": "iris/ui/chat/transcript_api.py",
+      "sha256": "9b952c604e673c33175fcfd1ec813cb75d61c108cb8c2d1190432221b3a3f670",
+      "bytes": 682
+    },
+    {
+      "path": "iris/ui/chat/transcript_app.py",
+      "sha256": "0a1858541e4102b2ea8a758edcb4c393b9a91ad6130d46f1c8e9fb920268e8e3",
+      "bytes": 2365
+    },
+    {
+      "path": "iris/ui/chat/transcript_code.py",
+      "sha256": "96af94811237d5a6112d9cf533272833e3a3c76fe06e022aeec43a8240bb96d2",
+      "bytes": 7334
+    },
+    {
+      "path": "iris/ui/chat/transcript_h1.py",
+      "sha256": "2da1736ed753fd0db84f86722d3bf289b36d9c56f1296a3653366d3fc3e23525",
+      "bytes": 48878
+    },
+    {
+      "path": "iris/ui/chat/transcript_run.py",
+      "sha256": "be1fa14e0bafc377f10411cfd62d8d5066e8c865ef2e55d21f9d3c23a28a6378",
+      "bytes": 6208
+    },
+    {
+      "path": "iris/ui/chat/transcript_writing.py",
+      "sha256": "cda1a6e6111cc874322444464c943c44ff2d6a71832368c9e7dbd3305c4fa164",
+      "bytes": 4664
+    },
+    {
+      "path": "iris/ui/chat/typography.py",
+      "sha256": "ab925d5e4c4f66cc5f3430e44c3bef85ddf7b074bcf7f6c499d5a209fce1d1d4",
+      "bytes": 8191
+    },
+    {
+      "path": "iris/ui/control_actions/__init__.py",
+      "sha256": "dcc379c2c7314b82f71076fbcd65f12ed3b737507f400977108e5c093e7b9af9",
+      "bytes": 399
+    },
+    {
+      "path": "iris/ui/control_actions/agent_turn.py",
+      "sha256": "720b637567390256ff966975a3f6ac0def4e85699225990c915354a7d38fb66c",
+      "bytes": 11731
+    },
+    {
+      "path": "iris/ui/control_actions/app.py",
+      "sha256": "f4a23391f90599b7c2f4ed30230356a7b9ecac690c1bc568ff67f3bcc128f38d",
+      "bytes": 2316
+    },
+    {
+      "path": "iris/ui/control_actions/attachment.py",
+      "sha256": "dcc2b991dbf690b113d1815f8b786d51af6f6442a7f296f526fa3f87f6d8f9ee",
+      "bytes": 4114
+    },
+    {
+      "path": "iris/ui/control_actions/browser.py",
+      "sha256": "e398c4b23a911bf614ea80bdbc835f66a3d94d691dd9cca5173af65ddf9b38cd",
+      "bytes": 4726
+    },
+    {
+      "path": "iris/ui/control_actions/chat.py",
+      "sha256": "8554337e5ad73a56792ec3eec06304c44c7bf10f51f07bdaf65c6f11168f4d61",
+      "bytes": 12753
+    },
+    {
+      "path": "iris/ui/control_actions/clarify.py",
+      "sha256": "0b6c30faf9d13c72cd80a6eab7f0dd84522acf3fcd54564d868d4d015d4d3ce1",
+      "bytes": 5247
+    },
+    {
+      "path": "iris/ui/control_actions/computer.py",
+      "sha256": "d8abf8b1814c2554ea957f58a512e149ccd0b2ae8172f9887566494dfe3c6911",
+      "bytes": 2261
+    },
+    {
+      "path": "iris/ui/control_actions/connections.py",
+      "sha256": "1871e6712ce2b87e98b97152078ddd83e749ba264feef8b4e8158870cc2edc34",
+      "bytes": 4173
+    },
+    {
+      "path": "iris/ui/control_actions/delegate.py",
+      "sha256": "9f5af04ea1d598404ccc13c7555c81df3acd8ec37b8be51a387e64dc5dc77106",
+      "bytes": 6882
+    },
+    {
+      "path": "iris/ui/control_actions/email.py",
+      "sha256": "2439d4772745a32fb8039bc5de0d09f4b15df04cb480532304ad13b1b9fe846b",
+      "bytes": 14420
+    },
+    {
+      "path": "iris/ui/control_actions/emulator.py",
+      "sha256": "47eb6743f8a96ac9849ec15e5597434e8f260471cf5a40805142ecb59845ab09",
+      "bytes": 12659
+    },
+    {
+      "path": "iris/ui/control_actions/hosts.py",
+      "sha256": "2e4aa3c5c622f33e21aca756d3bf81a54f7142c3dbed80b7ed14ec93a9ed5726",
+      "bytes": 3883
+    },
+    {
+      "path": "iris/ui/control_actions/ide.py",
+      "sha256": "2e280689f2343a911edf71b1a0e14f2a5c3b8acffd785f486977f984d1ea837a",
+      "bytes": 25860
+    },
+    {
+      "path": "iris/ui/control_actions/learning.py",
+      "sha256": "f9d4e89de4b89e048bc39103f6ecf5b4e2d4cfbeacfdab105872fe9c3a786fc7",
+      "bytes": 13050
+    },
+    {
+      "path": "iris/ui/control_actions/local_files.py",
+      "sha256": "431ed7ad3f31d1da08a9c524ecc1f7c096111b27eb7d4fae74709950f33be184",
+      "bytes": 5278
+    },
+    {
+      "path": "iris/ui/control_actions/memory.py",
+      "sha256": "b5d6d75eef5f240c70bb6ae0ccd7129306d0437fd7f7049aeadab98346cc25de",
+      "bytes": 2361
+    },
+    {
+      "path": "iris/ui/control_actions/process.py",
+      "sha256": "72bcc619cad377758ebbcac1515b50a5819935774a9c93b1d4d88673bf76c2e1",
+      "bytes": 9334
+    },
+    {
+      "path": "iris/ui/control_actions/profile.py",
+      "sha256": "0a979d99236459d6d04758ebab74622de6be1034af1bd8cd176c1c541525efc9",
+      "bytes": 5944
+    },
+    {
+      "path": "iris/ui/control_actions/project.py",
+      "sha256": "92907e5190bae6dd215d0f2c4c0bbefa2d17adf54a83188994457bd46ead984e",
+      "bytes": 49367
+    },
+    {
+      "path": "iris/ui/control_actions/provider_status.py",
+      "sha256": "247ed4bc9008f4f0e8cac270879398ecea33558d85aca773b2ebc9decc7eb3c1",
+      "bytes": 12880
+    },
+    {
+      "path": "iris/ui/control_actions/routine.py",
+      "sha256": "f60ee5798ff2755ff017881c1e0470396cb3a7a44594c9e93715f43318a22ba6",
+      "bytes": 9312
+    },
+    {
+      "path": "iris/ui/control_actions/session.py",
+      "sha256": "9c7f1299ecc7002e0e59f523d02b8fbe17bd1a4859f45b7f9ec136f8bb584d10",
+      "bytes": 4234
+    },
+    {
+      "path": "iris/ui/control_actions/settings.py",
+      "sha256": "8f3958be50a5464db3057a9dbcc1132cad5e7bc6b28dfee3cebb9011ea84f820",
+      "bytes": 4535
+    },
+    {
+      "path": "iris/ui/control_actions/shell.py",
+      "sha256": "5e27e48a3f17f2f79b6e3c55de619728c8d42fba6b2cd64b8797a4eb47ec9818",
+      "bytes": 4561
+    },
+    {
+      "path": "iris/ui/control_actions/todo.py",
+      "sha256": "8f8dcd408fac037bca2fe56e0fa073113d92b03e0750fb93f6c56e9167209a4a",
+      "bytes": 5392
+    },
+    {
+      "path": "iris/ui/control_actions/web.py",
+      "sha256": "cf310562b22b5549b4e18dec74a12ecf2e6a1b9195be2e742ce21679d27bfda7",
+      "bytes": 2114
+    },
+    {
+      "path": "iris/ui/control_actions/wiki.py",
+      "sha256": "40b265e6a0a5805d22ce7db57b2c73e6b1380707873d9a822d1294c84d05eeb0",
+      "bytes": 37587
+    },
+    {
+      "path": "iris/ui/control_actions/workspace.py",
+      "sha256": "12007718a5ad1b8680a550ea31439f0fb66fbe540acf617d7393366757724ea4",
+      "bytes": 9359
+    },
+    {
+      "path": "iris/ui/control_bindings.py",
+      "sha256": "2012d81552e5cd7a878d3804c55023e646c2a16e27c20812ab3e85452f6a6933",
+      "bytes": 42203
+    },
+    {
+      "path": "iris/ui/ide/__init__.py",
+      "sha256": "50079987c50a4b43dc52aaab968203c69b6bcf05e95075e68c5b298d7aa1cc50",
+      "bytes": 318
+    },
+    {
+      "path": "iris/ui/ide/_check_ide_hero.py",
+      "sha256": "0a024b9939f501fe9947311d290acf557cdb3e8c7286936f2ef2c394df4002c4",
+      "bytes": 5864
+    },
+    {
+      "path": "iris/ui/ide/_check_ide_welcome.py",
+      "sha256": "7d22d9caee68a68f5fe63ef1f57f6db01d463b2c744985f9c9bdc02cf33a36f0",
+      "bytes": 768
+    },
+    {
+      "path": "iris/ui/ide/ide_welcome_icons.py",
+      "sha256": "575d03610983be154042f13e1942253e8eea02ed768490b360a0dc67e18dd555",
+      "bytes": 2382
+    },
+    {
+      "path": "iris/ui/ide/iris_ide_hero_overlay.py",
+      "sha256": "d1dee6f437f4fae93299fcc5e10571822425d55e7dfface5c7cbfe1938654d38",
+      "bytes": 10728
+    },
+    {
+      "path": "iris/ui/ide/iris_ide_welcome_layer.py",
+      "sha256": "fd107712da0fe2b675f0b6707329e31498ad3c6f6eef8d181a8fea3c997cb4bc",
+      "bytes": 8685
+    },
+    {
+      "path": "iris/ui/knowledge/__init__.py",
+      "sha256": "e612025a0c322ed23dee3c85a8672f81e45cb9487dcd8f9d280d6aa83a9d2e7d",
+      "bytes": 252
+    },
+    {
+      "path": "iris/ui/knowledge/email_detail_panel.py",
+      "sha256": "92ac07927294a6be1b8a1137c1d1b3946c84522903a2aa71f0943299f03917d8",
+      "bytes": 5730
+    },
+    {
+      "path": "iris/ui/knowledge/obsidian_detail_panel.py",
+      "sha256": "17505647d36f4b86bf82de763908774e52383d1be5533d7b710c9e4e994180c2",
+      "bytes": 4236
+    },
+    {
+      "path": "iris/ui/knowledge/wiki_graph_view.py",
+      "sha256": "182252917441c701b9d80ae6964bee7e0ba93b6902f9fc1306e9240a019dbf70",
+      "bytes": 28439
+    },
+    {
+      "path": "iris/ui/knowledge/wiki_study_widgets.py",
+      "sha256": "9cfd97c41a8a53849884c90e86e6af885057bba594da55c9a9e818fc2c92ec07",
+      "bytes": 15985
+    },
+    {
+      "path": "iris/ui/learning/__init__.py",
+      "sha256": "f32d052e4b38a3c36ba5da7f1c0df460c1ffb2abddb0456b348495558d682cc2",
+      "bytes": 283
+    },
+    {
+      "path": "iris/ui/learning/skill_review_dialog.py",
+      "sha256": "12682d5bb9f509f37da946204cdea916cf67c359dc0c3b0568c07d0a59c42b89",
+      "bytes": 7443
+    },
+    {
+      "path": "iris/ui/learning/vlm_guide_dialog.py",
+      "sha256": "1d299d92e6bb3121b1f33179fd0bf663057b833c04d1a24f4cefce0ebb96f87a",
+      "bytes": 4132
+    },
+    {
+      "path": "iris/ui/monitor/__init__.py",
+      "sha256": "f77ceb54d7441a8133c7c55dae8cffd5e2ef67b4923bf3753fade3e19550c7f1",
+      "bytes": 360
+    },
+    {
+      "path": "iris/ui/monitor/_check_chat_activity.py",
+      "sha256": "080069ef99c1647ab4c33a32f73b1380471640a81ee9dbceec871b3d7722e5f4",
+      "bytes": 2837
+    },
+    {
+      "path": "iris/ui/monitor/chat_activity.py",
+      "sha256": "89df0e2ee456e7164ce8b30243f92e834d6a51e3695bb12a29544dfcafce3299",
+      "bytes": 1551
+    },
+    {
+      "path": "iris/ui/monitor/chat_history_panel.py",
+      "sha256": "b9aace01bd636c5f2b12352e8185d24eca156737283481e5770585082a1be4cb",
+      "bytes": 36821
+    },
+    {
+      "path": "iris/ui/monitor/chat_list_select.py",
+      "sha256": "921f313697ff0517fc06946e42611263684e43404e6ff4f215ea75ca8066be6d",
+      "bytes": 1398
+    },
+    {
+      "path": "iris/ui/monitor/live_activity_panel.py",
+      "sha256": "ac60c4c89c8fc4e133dd17102758780a5ce0c8aca54c50fb56fb254e328e8c01",
+      "bytes": 12074
+    },
+    {
+      "path": "iris/ui/monitor/system_metrics_panel.py",
+      "sha256": "0ae08642a0889923818fa58e2ddeb3619e4f3048ecdfaa8b62ee35e08e915833",
+      "bytes": 9249
+    },
+    {
+      "path": "iris/ui/monitor/unified_monitor_panel.py",
+      "sha256": "c0b16159d6c08fb7dd42cbf803798b9bcef3da09c23d9a59941d7cf986872104",
+      "bytes": 28732
+    },
+    {
+      "path": "iris/ui/notification/__init__.py",
+      "sha256": "bf8eec5cc1c8f06eb0685cf939f5ce997f360a65db9822ae63c9331c2b423a7b",
+      "bytes": 281
+    },
+    {
+      "path": "iris/ui/notification/notification_panel.py",
+      "sha256": "ba1f2ee8e50c7558113b262b79f16c6b07b510a87f4c3552388ac7917c1d026e",
+      "bytes": 12424
+    },
+    {
+      "path": "iris/ui/qt_bootstrap.py",
+      "sha256": "18231d7d04731b7024cb1b0ce6668597777f8f594247e0bbddc81673e5bfc5fb",
+      "bytes": 2534
+    },
+    {
+      "path": "iris/ui/settings/__init__.py",
+      "sha256": "75724f3183ee1d14962fe095c41b12302ffe248b99c0dadaa76a65c8419ce08a",
+      "bytes": 362
+    },
+    {
+      "path": "iris/ui/settings/_check_voice_runtime_status.py",
+      "sha256": "08356307741e4121e9329661a928dec62d4d7cd2ec695717d3a1a0515ed19635",
+      "bytes": 1093
+    },
+    {
+      "path": "iris/ui/settings/busy_ring.py",
+      "sha256": "0204df0eff0114165770011722e49e0c5a813dd3c6be62a8b4bb91b55b6cf21d",
+      "bytes": 3155
+    },
+    {
+      "path": "iris/ui/settings/email_connect_guide.py",
+      "sha256": "5bbaaf82378f0f6a4925d913c9754a55faaaee6f191343da7217a7781b5d8614",
+      "bytes": 16753
+    },
+    {
+      "path": "iris/ui/settings/free_llm_list.py",
+      "sha256": "dd9c50b3efce3657d71a25d0aaf50b49fab474cc78c49d693a4d0f6bd3a3cc20",
+      "bytes": 1610
+    },
+    {
+      "path": "iris/ui/settings/history_failover_box.py",
+      "sha256": "0e0468b5506df7a7ba13934876b9f7d4991ea16f1232f1bf6fa99824b7af7095",
+      "bytes": 7021
+    },
+    {
+      "path": "iris/ui/settings/hud_dialog.py",
+      "sha256": "52c5cbaa38174dfccd285e526a5f08389105559ba5d1f704493b1090f9aa5206",
+      "bytes": 21367
+    },
+    {
+      "path": "iris/ui/settings/iris_agent_login_warm_box.py",
+      "sha256": "85395603e13df226a17316a06c43d4406ceecfbedb4e26086fc482ac342825ef",
+      "bytes": 1432
+    },
+    {
+      "path": "iris/ui/settings/iris_ide_settings.py",
+      "sha256": "e458f190160662fe0abd776c8c7306b0f599e0eee8b0034bfbc8b048fda9fd42",
+      "bytes": 6649
+    },
+    {
+      "path": "iris/ui/settings/memory_box.py",
+      "sha256": "663cc61b8dd2127f8214e3b9393bc2eb178999fff1ff0e398985e47040f410b1",
+      "bytes": 3277
+    },
+    {
+      "path": "iris/ui/settings/routines_box.py",
+      "sha256": "f74d9985c24da9fe5f0ea69f1d3ada6e453cb71e654c32334c5aee3e4c2a13da",
+      "bytes": 11506
+    },
+    {
+      "path": "iris/ui/settings/settings_dialog.py",
+      "sha256": "414291bcf6127a4d905da94166e8eac6bb814b1a83675d2bf923256a79f490b6",
+      "bytes": 125940
+    },
+    {
+      "path": "iris/ui/settings/settings_service.py",
+      "sha256": "7eac6823610b649370a4aa776f15ef4c5b31b9b99312b0938b7c4b7522da669b",
+      "bytes": 4536
+    },
+    {
+      "path": "iris/ui/settings/typography_box.py",
+      "sha256": "460daa3b7ac396b9eadecd67a108fc65bd8680af44028cc0d2ea8f4e7bf72eef",
+      "bytes": 3808
+    },
+    {
+      "path": "iris/ui/settings/update_notify_box.py",
+      "sha256": "dbf7b3785a1c1c8d10cd45dce3ae8eb1f9c04baba8b93b4ee6ba3b00455a7400",
+      "bytes": 1703
+    },
+    {
+      "path": "iris/ui/settings/user_profile_dialog.py",
+      "sha256": "85f2adfb57cde5f0f184059c14b1682fdf4442f56f2176801b290ff613be7ae7",
+      "bytes": 4629
+    },
+    {
+      "path": "iris/ui/settings/voice_runtime_status.py",
+      "sha256": "464ab571628dde6991fb4ebd6cfa924492ef06feb73992ee7beeb87c7bc84f12",
+      "bytes": 9441
+    },
+    {
+      "path": "iris/ui/shared/__init__.py",
+      "sha256": "1fd772b256b98a568ece8d7509b25bd260c99e37fe31d70f691121af0c01dc9f",
+      "bytes": 309
+    },
+    {
+      "path": "iris/ui/shared/cyberspace_theme.py",
+      "sha256": "88b23f53011b9fcae0672e6a263219de2f9bc3d3358c7996df5889ac89e0fc3c",
+      "bytes": 19827
+    },
+    {
+      "path": "iris/ui/shared/glass_panel.py",
+      "sha256": "a52e2558104b6da18e10a9a5279e63a1631d13e4baa83a8fc5518f57a8fec479",
+      "bytes": 476
+    },
+    {
+      "path": "iris/ui/shared/section_header.py",
+      "sha256": "b83a151eec3d40bbb327785a0c2fb6323cc551824ad42ed84c45adda8a9dcf0e",
+      "bytes": 1448
+    },
+    {
+      "path": "iris/ui/shared/theme_tokens.py",
+      "sha256": "79105c2d7f70cb67b7130c5150ca14ff05c202ee3f5b6eb114f22d147511c830",
+      "bytes": 7787
+    },
+    {
+      "path": "iris/ui/sidebar/__init__.py",
+      "sha256": "d91f850ee49c5f2c6bcc3e8e74c2a5597e1b97115ea40a3ac432b894433a40e0",
+      "bytes": 344
+    },
+    {
+      "path": "iris/ui/sidebar/left_sidebar_panel.py",
+      "sha256": "d0dccd2049bf3ac6f9cfb025a4a1d635671427e1b2358bf101a4846c7e782647",
+      "bytes": 3878
+    },
+    {
+      "path": "iris/ui/sidebar/sidebar_utility_panel.py",
+      "sha256": "daecc43d1a449ababacb6dcd2a736d1217d23b792aad66125c54a111394caa46",
+      "bytes": 946
+    },
+    {
+      "path": "iris/ui/sidebar/voice_hint_panel.py",
+      "sha256": "e20e4c148f7d38663abc8065e1b780531ce6abe42378f69950763cd3c300b6dc",
+      "bytes": 5822
+    },
+    {
+      "path": "iris/ui/sidebar/workspace_action_panel.py",
+      "sha256": "02cb566c73fc877bc750b192f0a08928b4d25456560523ea9b2602dc16a73475",
+      "bytes": 5023
+    },
+    {
+      "path": "iris/ui/widgets/__init__.py",
+      "sha256": "a707cf716db620ccdadf2c336972dc8e6c68acae0e4ca47e62d6e09101970f81",
+      "bytes": 341
+    },
+    {
+      "path": "iris/ui/widgets/context_ring.py",
+      "sha256": "3c3306af00c98b2fab88f33812b9a5c183488a3611eb3d292669d15946d6cc5d",
+      "bytes": 7224
+    },
+    {
+      "path": "iris/ui/widgets/drag_tab.py",
+      "sha256": "3caab3723e1b0e7f0de8339b3c4378fa055a3a5d953bf6494af72533fdc9b3d9",
+      "bytes": 19498
+    },
+    {
+      "path": "iris/ui/widgets/hud_quick_launch_icons.py",
+      "sha256": "0c3699e5517d841ed721ce95808a3f8f1b323df91ea40415fd486e8fd80cfc83",
+      "bytes": 5217
+    },
+    {
+      "path": "iris/ui/widgets/ide_icons.py",
+      "sha256": "694f0aa5f4c8c8e057b4ffba0ebd7945954b6b4f14abd3d68f2acf7c71985df5",
+      "bytes": 6055
+    },
+    {
+      "path": "iris/ui/widgets/mic_input_meter.py",
+      "sha256": "c235922be58adab5f407049f6a9d8bc0c4497ebbf7180e9e14040a4b210f0925",
+      "bytes": 5208
+    },
+    {
+      "path": "iris/ui/widgets/mic_waveform_bar.py",
+      "sha256": "f6d627cc72e2c7d3502dffcfdce642452c90b08a576ee2211a39bb326c68852a",
+      "bytes": 9134
+    },
+    {
+      "path": "iris/ui/widgets/particle_visualizer.py",
+      "sha256": "507c8e8dc4fe13162cdd8c71c4920bc1e2ff8c8263d4d12ebe826f85306a1ed3",
+      "bytes": 24975
+    },
+    {
+      "path": "iris/ui/widgets/visualizer.py",
+      "sha256": "afa11e30c0d76e11d6f98d130b21177d55f7207d788e49c18b61c39269c63d84",
+      "bytes": 19432
+    },
+    {
+      "path": "iris/ui/wiki_turn.py",
+      "sha256": "d957eb364565837d7271163f48bec2eedaafe5b270ca5c20712f5ecac8339b28",
+      "bytes": 8725
+    },
+    {
+      "path": "iris/ui/window/__init__.py",
+      "sha256": "9255b15cf1a8a758be12fdf0011cdcffe6787a663dba39160fb4c3b8d7437403",
+      "bytes": 476
+    },
+    {
+      "path": "iris/ui/window/_check_boot_sidebar_sizes.py",
+      "sha256": "139e26acc59e4f21cb965a37b0a16a2af8a1f3907f005dfaebcee690388266c3",
+      "bytes": 2476
+    },
+    {
+      "path": "iris/ui/window/_check_chat_title_fallback.py",
+      "sha256": "ba11a9c32fb162045733af2469862f972958f160f1b23117ce7efd6f4db9e1ba",
+      "bytes": 2091
+    },
+    {
+      "path": "iris/ui/window/_check_chat_title_route.py",
+      "sha256": "5fac1046726f74e8d6d9a43d756e95987c8350d3576edbfcafe2f32747b07aed",
+      "bytes": 1458
+    },
+    {
+      "path": "iris/ui/window/_check_file_drop.py",
+      "sha256": "51baaa2593a30395a4359866f42f629ebd50766859e7a694f2ad751f131410a2",
+      "bytes": 32569
+    },
+    {
+      "path": "iris/ui/window/_check_hero_companion_sidebar_restore.py",
+      "sha256": "6525243642c14153914c8ce9695196582f3d2666220ee73e3c27dd968c18bfc2",
+      "bytes": 1455
+    },
+    {
+      "path": "iris/ui/window/_check_ide_snap_redirect.py",
+      "sha256": "9754b87eef8ac660c4dc12ce44baf53c104bfb8673265f1a10a233f7b6f0c200",
+      "bytes": 5041
+    },
+    {
+      "path": "iris/ui/window/_check_snap_layout.py",
+      "sha256": "bb40c71484bf4b451d9c75bb8b41369f58dcbced04c54c00669c1e5c268aeac6",
+      "bytes": 3071
+    },
+    {
+      "path": "iris/ui/window/_check_startup_intro_flash.py",
+      "sha256": "016d6b8e89034040c7a9dcffcb368165ea83578d44fb9ef2c965450cf1d1320f",
+      "bytes": 3212
+    },
+    {
+      "path": "iris/ui/window/cyberspace_background.py",
+      "sha256": "49a15a2d180032db2f589524d18bec3c61b77298d6a418dd8e63b5828f397c8a",
+      "bytes": 8039
+    },
+    {
+      "path": "iris/ui/window/diagram_preview.py",
+      "sha256": "113aecfc20fbf4ee46e0abebeff164b46dbd723f5ee5c5852cc7d26ddf440161",
+      "bytes": 814
+    },
+    {
+      "path": "iris/ui/window/explorer_drop_overlay.py",
+      "sha256": "864aed3055a849fd03cd50e79459df80699ff55c61b0772dfa28ba041ca06f57",
+      "bytes": 16435
+    },
+    {
+      "path": "iris/ui/window/file_drop.py",
+      "sha256": "de71b317b3ca2c58dd9949945c5de83b6c858a1afb2a5fc3a8fd16f79e6d7706",
+      "bytes": 3912
+    },
+    {
+      "path": "iris/ui/window/frameless_chrome.py",
+      "sha256": "ff20bade669e577d7b6945bcc97da01958132fe85552843847e043efba8f8527",
+      "bytes": 15690
+    },
+    {
+      "path": "iris/ui/window/ide_snap_redirect.py",
+      "sha256": "c6cc70a6d0dbb0b569993e02c0a7a97c3af4d5b1985a9f1930b045d741211140",
+      "bytes": 14837
+    },
+    {
+      "path": "iris/ui/window/lifecycle_close.py",
+      "sha256": "0a830a188c5e6efb06fb083608496b0a8d98262e6d7e8657c69dede89fd6fb8b",
+      "bytes": 11531
+    },
+    {
+      "path": "iris/ui/window/main_window.py",
+      "sha256": "ec66ecc25ba3db9574833c3eee713098c0f391464dc1d93630dad859701e77f5",
+      "bytes": 538016
+    },
+    {
+      "path": "iris/ui/window/setup_wizard.py",
+      "sha256": "f5b57a62c8c43724649d477eadda42657a4c426d0b9bba435ab52c92e0dd8597",
+      "bytes": 35918
+    },
+    {
+      "path": "iris/ui/window/startup_intro.py",
+      "sha256": "a4ed5387c4929c7c87299851aa67e89fb258564944db04f557f748656c7db921",
+      "bytes": 31675
+    },
+    {
+      "path": "iris/ui/window/top_status_header.py",
+      "sha256": "eea84fa44745d78a0700ce2a943ed0816531f21877bbf934c7fea3c750a12955",
+      "bytes": 9693
+    },
+    {
+      "path": "iris/ui/window/win_ole_drop.py",
+      "sha256": "e429ee40dc86889176d2853cac261a1ecd462b1f1cb512f54c4cddb5743f4a63",
+      "bytes": 22270
+    },
+    {
+      "path": "iris/ui/window/win_shell_drop.py",
+      "sha256": "0e48bcf1ca8653db824ba25c115f2ca97f1df2dc483622db4a13a1c2d02affbc",
+      "bytes": 5007
+    },
+    {
+      "path": "iris/ui/workers/__init__.py",
+      "sha256": "3d92c1738074afea6040346ad439b4c3bde911ea73cbaaf8947f950fdf4a8b82",
+      "bytes": 386
+    },
+    {
+      "path": "iris/ui/workers/_check_hermes_health_ctor.py",
+      "sha256": "60e20a3558f74a64177d4526f6c9f15c9e556e799c428b27afff5f62188e3ab8",
+      "bytes": 1235
+    },
+    {
+      "path": "iris/ui/workers/agent_ui_slot.py",
+      "sha256": "2593b7884b0f8d1790ca8ae540a2b1a603a2dcb170bd2962b3976db14cce6e09",
+      "bytes": 860
+    },
+    {
+      "path": "iris/ui/workers/api_provider_workers.py",
+      "sha256": "5e1059645d277d5e20564e4804465ddb066cea858c83744f2ac9b031cadeaceb",
+      "bytes": 7838
+    },
+    {
+      "path": "iris/ui/workers/app_update_worker.py",
+      "sha256": "475a77605c07d9143b794c43f0da4e43f7847750bb5818cfd748ace550d8182f",
+      "bytes": 1932
+    },
+    {
+      "path": "iris/ui/workers/attachment_worker.py",
+      "sha256": "0cc78042068fe0ca85c1241421e6ffb3a2c01c4c6e5f0e9f2ccdf821a331dc0d",
+      "bytes": 1455
+    },
+    {
+      "path": "iris/ui/workers/backend_call.py",
+      "sha256": "3053d786b28411e294b99c74e6e9f325264dbb2bd303f91139ca10e99a144efb",
+      "bytes": 3626
+    },
+    {
+      "path": "iris/ui/workers/boot_checks_worker.py",
+      "sha256": "cb205a85e6fda7da4e681909c09a4b0fbeb36c8a26d1f80e7fdaef9845541935",
+      "bytes": 5971
+    },
+    {
+      "path": "iris/ui/workers/chat_attempt.py",
+      "sha256": "670a76dda9e015e4371cf2919a3a4bcfbe8dfff5db9b296d1d331362fb14d6dd",
+      "bytes": 4995
+    },
+    {
+      "path": "iris/ui/workers/chat_title_worker.py",
+      "sha256": "1200e217ae147cb4f0524b3525d9b88c47e76155530f1889d35ee62d8353ea53",
+      "bytes": 1971
+    },
+    {
+      "path": "iris/ui/workers/email_workers.py",
+      "sha256": "10ffac6e1423b25d6a6cc6f6e684865787f0703aad15fd0602e981dcaa1e839a",
+      "bytes": 5774
+    },
+    {
+      "path": "iris/ui/workers/extension_install_worker.py",
+      "sha256": "e11547a7ffd646b2a9b41e2a2ffb1b4f69c71f134a558ee4a65307f7d2206595",
+      "bytes": 2623
+    },
+    {
+      "path": "iris/ui/workers/handoff_summary_worker.py",
+      "sha256": "4977d26e4c5aa456ea910a2932f58802c84089612a8193d23952593250a2dfe7",
+      "bytes": 3379
+    },
+    {
+      "path": "iris/ui/workers/history_embed_worker.py",
+      "sha256": "aed25480d6f817d385c92e0346dd363cc8fe9ef5e3af94b0be371d6cfbb0a44a",
+      "bytes": 3932
+    },
+    {
+      "path": "iris/ui/workers/history_evidence_worker.py",
+      "sha256": "16e4a179421d5358f8a914efe24780f2762afc519eefe97ebacfb97db197066b",
+      "bytes": 1742
+    },
+    {
+      "path": "iris/ui/workers/iris_agent_update_worker.py",
+      "sha256": "802e77588307bd24c9ff4ca6d69090c5a7552012fe5e1f9aaf9d573f3b948e74",
+      "bytes": 1898
+    },
+    {
+      "path": "iris/ui/workers/iris_agent_workers.py",
+      "sha256": "710346c89bc993e8e358b2f50365e7eeb3246617daca356fe6d0f302e1673afc",
+      "bytes": 22421
+    },
+    {
+      "path": "iris/ui/workers/lab_dump_worker.py",
+      "sha256": "cacb828cdd90dd3da3911f52775749378b386ea33b4db6977a216c126fe18495",
+      "bytes": 1383
+    },
+    {
+      "path": "iris/ui/workers/learning_workers.py",
+      "sha256": "56024fbf6c767a519738dc2c1e1c2eafbb0db8e8703889b6781f3ee75e878000",
+      "bytes": 1901
+    },
+    {
+      "path": "iris/ui/workers/material_read_worker.py",
+      "sha256": "fc9fe65cb7a6f94356d64fad8b320a91facd005f7f5665cb6a317ade29e22675",
+      "bytes": 1845
+    },
+    {
+      "path": "iris/ui/workers/ollama_workers.py",
+      "sha256": "3dc28f0c2fa4fd734ee7c8e89e900de0dd37fd2aab54af9f1a71579c7b5d2205",
+      "bytes": 13749
+    },
+    {
+      "path": "iris/ui/workers/past_chats_worker.py",
+      "sha256": "063893bf98d88868e5a3b52e600aecbc2a279e64ad68442c3cf8f2a8797ae5c7",
+      "bytes": 7235
+    },
+    {
+      "path": "iris/ui/workers/pdf_export_worker.py",
+      "sha256": "719f597626a0972bcffbe23d08197d92015f8ee9196b1c447302b339e159e55c",
+      "bytes": 1365
+    },
+    {
+      "path": "iris/ui/workers/routine_run_worker.py",
+      "sha256": "dfe5e56fc68a86644c341746344aa258ade283ee6d72e4062acaa48f62e03d87",
+      "bytes": 5099
+    },
+    {
+      "path": "iris/ui/workers/setup_protocol_worker.py",
+      "sha256": "765d65a65882b8813cbd5d54e4a4eacfa7497a6f5107fd60f58a0d4cd4d70c2c",
+      "bytes": 4344
+    },
+    {
+      "path": "iris/ui/workers/startup_health_worker.py",
+      "sha256": "876c68cfc7f67e652d5e48ec5806a7d13fb091855ac68569b5cbaf0b9b127656",
+      "bytes": 4672
+    },
+    {
+      "path": "iris/ui/workers/wiki_import_worker.py",
+      "sha256": "da8a50f646ea5714c0b6d69c859ddd08b7a50ba576f9ba3fd37af097163afb58",
+      "bytes": 7590
+    },
+    {
+      "path": "iris/ui/workers/wiki_session_worker.py",
+      "sha256": "af7d23d1a70ae498c3336def719868177422a9178b2cd41ae9c7cb9167c71ffd",
+      "bytes": 2210
+    },
+    {
+      "path": "iris/ui/workspaces/__init__.py",
+      "sha256": "9ba34a8a7817b702ffddbf6ce0a47a9425b37eb6c5d14a36bf2092405ccd6779",
+      "bytes": 506
+    },
+    {
+      "path": "iris/ui/workspaces/_check_browser_workspace.py",
+      "sha256": "3d31839246fdf43c80dd1ab14d0bb8a47cadd5c2e39b65293b0eb1ecfc353601",
+      "bytes": 3441
+    },
+    {
+      "path": "iris/ui/workspaces/_check_email_compose.py",
+      "sha256": "06ad87d879178938a42fee0173c4bd59f919ed6d3e3df71c7de1a737e9b41365",
+      "bytes": 6237
+    },
+    {
+      "path": "iris/ui/workspaces/assistant_workspace_page.py",
+      "sha256": "5e3f4ba08410b9ed4d8e87286b47e65afb1f55bcecdf98371cd2ef180cd4ed8e",
+      "bytes": 2156
+    },
+    {
+      "path": "iris/ui/workspaces/calendar_workspace_page.py",
+      "sha256": "493374f8438497bb618264a7b7a05dfc29bbb544076aa4af2139d490a2090c18",
+      "bytes": 22238
+    },
+    {
+      "path": "iris/ui/workspaces/email_workspace_page.py",
+      "sha256": "d7f8c04cc3a63e65bfee1688020cfe0ebd666f91c4e455f24a6b4326fdd4f62b",
+      "bytes": 23617
+    },
+    {
+      "path": "iris/ui/workspaces/ide_companion_page.py",
+      "sha256": "3e8d9506f84c0a03ac83e928cab7865aeea0120524c8254e06c2b990298ef4b9",
+      "bytes": 21355
+    },
+    {
+      "path": "iris/ui/workspaces/iris_ide_window.py",
+      "sha256": "a638603c00bbb87d0eb4963341c10e7c9466a969f40f87a2b7a51cdd48116ad8",
+      "bytes": 20233
+    },
+    {
+      "path": "iris/ui/workspaces/obsidian_workspace_page.py",
+      "sha256": "64e2f99a5fa6946fb6d6113beb669d66c1be84a42b3cf4cce4d446111b407df5",
+      "bytes": 36939
+    },
+    {
+      "path": "iris/ui/workspaces/workspace_iris_chat.py",
+      "sha256": "c6df3f73a28fac12fed073834d9858255d869a06b6518e660000e34efbf5cd76",
+      "bytes": 6810
+    },
+    {
+      "path": "tests/test_iris_routines.py",
+      "sha256": "c3324348fb48c1555c5a6bada86e6d315fcc0a1ccf57284440ce09002c30b413",
+      "bytes": 15025
+    },
+    {
+      "path": "tests/test_unified_approval_contract.py",
+      "sha256": "9accde3445b8a094d029c287ec1170d1a153fb16ebc109dbf4cc27cad08a2974",
+      "bytes": 5110
+    },
+    {
+      "path": "tests/test_wave17_memory.py",
+      "sha256": "b4294280fc278610daf7c60f8123ce5e15ffb806c80e13d93234c9d0a54b2086",
+      "bytes": 4978
+    },
+    {
+      "path": "tests/test_wave18_clarify_product.py",
+      "sha256": "a5f7a015567e2ad2f296c9fb6df8bd3ad331e3e5ac8949473926e085a5f5ff16",
+      "bytes": 13355
+    },
+    {
+      "path": "tests/test_wave18_delegate_execution.py",
+      "sha256": "41753b16ad3c219e688ff0960082343be707fb5ebad21e15b77b673e4c975a41",
+      "bytes": 19425
+    },
+    {
+      "path": "tests/test_wave18_host_evidence.py",
+      "sha256": "b3eee399129396dda737a237e7e09c0d7294fd8c78f2f07b4fd2a3f9b0f83fca",
+      "bytes": 18050
+    },
+    {
+      "path": "tests/test_wave18_hotfix2_provider_e2e.py",
+      "sha256": "ea5a786e0b85dd619a53d8dbf808b85a08223bedc45bde5c32c745ea0b31b902",
+      "bytes": 26761
+    },
+    {
+      "path": "tests/test_wave18_skill_product.py",
+      "sha256": "e62d486b0bd659302e92624c3e94409ec0615c39ecd05f96f31248c6a7ce62a0",
+      "bytes": 4814
+    },
+    {
+      "path": "tests/test_wave18_todo_product.py",
+      "sha256": "34d58c721b8232697380a5460f86431827ad670ab7a582d7b422f34e9f52cd57",
+      "bytes": 9031
+    },
+    {
+      "path": "tests/test_wave18_tool_surface_compact.py",
+      "sha256": "4315f21888088084a5722be2d4b16e18a5943acd3e784665c5b4ff14c9724461",
+      "bytes": 1900
+    }
+  ]
+}

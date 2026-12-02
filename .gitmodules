@@ -1,0 +1,3 @@
+[submodule "voice-labs/Haru"]
+	path = voice-labs/Haru
+	url = https://github.com/higurashi-ai/Haru.git

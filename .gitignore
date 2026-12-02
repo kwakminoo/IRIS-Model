@@ -1,0 +1,24 @@
+# Local environments, downloaded weights, and generated caches
+.venv*/
+venv/
+node_modules/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.hf-cache/
+.uv-cache/
+.train-tmp/
+unsloth_compiled_cache/
+/models/
+/voice-labs/models/
+
+# Private source conversations and inventories; keep the curated seed tracked
+/dataset_review/*.jsonl
+/dataset_review/*.csv
+
+# Local credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
