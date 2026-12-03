@@ -1,0 +1,93 @@
+[
+  {
+    "step": 0,
+    "checkpoint": "/home/kwakmw12/.iris-light/training/huggingface/hub/models--unsloth--gpt-oss-20b-unsloth-bnb-4bit/snapshots/4e0b9dea13d69ffbe5b848cd5c9b01a32e85dd74",
+    "validation_samples": 30,
+    "supervised_tokens": 1819,
+    "validation_loss": 2.1828887236518084,
+    "evaluation_seconds": 13.470561776000068,
+    "load_seconds": 0.01273891700020613,
+    "peak_allocated_bytes": 13821455872,
+    "peak_reserved_bytes": 13864271872,
+    "status": "PASS",
+    "error": ""
+  },
+  {
+    "step": 5,
+    "checkpoint": "/mnt/c/Users/kwakm/Desktop/Cusor-Project/IRIS-Model/reports/iris-mk0/runs/20261203-024830/train-20261203-030042/checkpoint-0040-periodic",
+    "validation_samples": 30,
+    "supervised_tokens": 1819,
+    "validation_loss": 0.7570727721487447,
+    "evaluation_seconds": 8.594926284999929,
+    "load_seconds": 21.941945857000064,
+    "peak_allocated_bytes": 13016865280,
+    "peak_reserved_bytes": 14053015552,
+    "status": "PASS",
+    "error": ""
+  },
+  {
+    "step": 10,
+    "checkpoint": "/mnt/c/Users/kwakm/Desktop/Cusor-Project/IRIS-Model/reports/iris-mk0/runs/20261203-024830/train-20261203-030042/checkpoint-0080-periodic",
+    "validation_samples": 30,
+    "supervised_tokens": 1819,
+    "validation_loss": 0.4361162972116844,
+    "evaluation_seconds": 7.390434034999998,
+    "load_seconds": 12.590855991999888,
+    "peak_allocated_bytes": 13016865280,
+    "peak_reserved_bytes": 14053015552,
+    "status": "PASS",
+    "error": ""
+  },
+  {
+    "step": 15,
+    "checkpoint": "/mnt/c/Users/kwakm/Desktop/Cusor-Project/IRIS-Model/reports/iris-mk0/runs/20261203-024830/train-20261203-030042/checkpoint-0120-periodic",
+    "validation_samples": 30,
+    "supervised_tokens": 1819,
+    "validation_loss": 0.35917581452508346,
+    "evaluation_seconds": 7.421734689999539,
+    "load_seconds": 12.456097407000016,
+    "peak_allocated_bytes": 13016865280,
+    "peak_reserved_bytes": 14053015552,
+    "status": "PASS",
+    "error": ""
+  },
+  {
+    "step": 20,
+    "checkpoint": "/mnt/c/Users/kwakm/Desktop/Cusor-Project/IRIS-Model/reports/iris-mk0/runs/20261203-024830/train-20261203-030042/checkpoint-0160-periodic",
+    "validation_samples": 30,
+    "supervised_tokens": 1819,
+    "validation_loss": 0.3359017084037026,
+    "evaluation_seconds": 7.557859169999574,
+    "load_seconds": 12.785929672999373,
+    "peak_allocated_bytes": 13016865280,
+    "peak_reserved_bytes": 14053015552,
+    "status": "PASS",
+    "error": ""
+  },
+  {
+    "step": 25,
+    "checkpoint": "/mnt/c/Users/kwakm/Desktop/Cusor-Project/IRIS-Model/reports/iris-mk0/runs/20261203-024830/train-20261203-030042/checkpoint-0200-periodic",
+    "validation_samples": 30,
+    "supervised_tokens": 1819,
+    "validation_loss": 0.32665175531173934,
+    "evaluation_seconds": 7.455358970000816,
+    "load_seconds": 12.662692642000366,
+    "peak_allocated_bytes": 13016865280,
+    "peak_reserved_bytes": 14053015552,
+    "status": "PASS",
+    "error": ""
+  },
+  {
+    "step": 30,
+    "checkpoint": "/mnt/c/Users/kwakm/Desktop/Cusor-Project/IRIS-Model/reports/iris-mk0/runs/20261203-024830/train-20261203-030042/checkpoint-0240-final",
+    "validation_samples": 30,
+    "supervised_tokens": 1819,
+    "validation_loss": 0.35687385280244266,
+    "evaluation_seconds": 7.495599081999899,
+    "load_seconds": 12.671016984000744,
+    "peak_allocated_bytes": 13016865280,
+    "peak_reserved_bytes": 14053015552,
+    "status": "PASS",
+    "error": ""
+  }
+]

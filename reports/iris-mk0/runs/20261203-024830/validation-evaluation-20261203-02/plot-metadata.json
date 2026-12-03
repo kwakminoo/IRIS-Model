@@ -1,0 +1,25 @@
+{
+  "images": [
+    "01-train-validation-loss",
+    "02-validation-loss-trend",
+    "03-validation-before-after"
+  ],
+  "font": "Malgun Gothic",
+  "dpi": 300,
+  "figsize_inches": [
+    16,
+    9
+  ],
+  "source_train_sha256": "441f0162ab56a6f4c7cd8c7d85f7cb08fa64a801c1416728ae4640eb201d0431",
+  "validation_points": [
+    0,
+    5,
+    10,
+    15,
+    20,
+    25,
+    30
+  ],
+  "reduction_percent": 83.65130347984851,
+  "best_step": 25
+}

@@ -1,0 +1,26 @@
+{
+  "source_phase": "C:\\Users\\kwakm\\Desktop\\Cusor-Project\\IRIS-Model\\reports\\iris-mk0\\runs\\20261203-024830\\train-20261203-030042",
+  "images": [
+    "01-train-loss.png",
+    "02-validation-loss.png",
+    "03-gradient-norm.png",
+    "04-learning-rate.png",
+    "05-speed-progress.png",
+    "06-memory.png"
+  ],
+  "optimizer_steps": 30,
+  "validation_evaluations": 1,
+  "host_samples": 118,
+  "max_host_sample_gap_seconds": 5.700434923171997,
+  "learning_rate_source": "constant verified in settings and runner source; not step telemetry",
+  "sha256": {
+    "C:\\Users\\kwakm\\Desktop\\Cusor-Project\\IRIS-Model\\reports\\iris-mk0\\runs\\20261203-024830\\train-20261203-030042\\events.jsonl": "fe2a19df8d2e822d5b06a3eba965cfe91ed15ddd7401febed2993ee4713045e1",
+    "C:\\Users\\kwakm\\Desktop\\Cusor-Project\\IRIS-Model\\reports\\iris-mk0\\runs\\20261203-024830\\train-20261203-030042\\result.json": "1bd7a3925056a8ae1181dec083d79e10a114040304f09e94ac3398fc8c95d559",
+    "C:\\Users\\kwakm\\Desktop\\Cusor-Project\\IRIS-Model\\reports\\iris-mk0\\runs\\20261203-024830\\train-20261203-030042\\settings.json": "e9acfa5f5c256b4e6ef3aaf9586190c4632c707f5f973db03738d8a53a8fe833",
+    "C:\\Users\\kwakm\\Desktop\\Cusor-Project\\IRIS-Model\\reports\\iris-mk0\\runs\\20261203-024830\\train-20261203-030042\\runner-source.py": "a71bce4db215375734c6176c16a213f8b77166f692e96d190d97099bc55ad0d1",
+    "C:\\Users\\kwakm\\Desktop\\Cusor-Project\\IRIS-Model\\reports\\iris-mk0\\runs\\20261203-024830\\train-20261203-030042\\wsl-resources.jsonl": "20c41b2959d0d44844e691d75e6dae4f51b53d93a9ebeffdc489f74509ce908c",
+    "C:\\Users\\kwakm\\Desktop\\Cusor-Project\\IRIS-Model\\reports\\iris-mk0\\runs\\20261203-024830\\host-resources-44540.csv": "20caac6f6bd4d3334cb87a8ebae5630121ccbe13ecebc7e639230ed5523ff366",
+    "C:\\Users\\kwakm\\Desktop\\Cusor-Project\\IRIS-Model\\reports\\iris-mk0\\runs\\20261203-024830\\host-resources-v2.csv": "c735b64dbe2af8a52021590db3915925100a578526de35d3c8295895c64fa658",
+    "C:\\Users\\kwakm\\Desktop\\Cusor-Project\\IRIS-Model\\reports\\iris-mk0\\runs\\20261203-024830\\host-resources.csv": "84babc12bfe3379d271688d2b065a1027cea1039c8116861b4b8ca3ec38e3061"
+  }
+}

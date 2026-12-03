@@ -1,0 +1,108 @@
+[
+  {
+    "checkpoint": "/mnt/c/Users/kwakm/Desktop/Cusor-Project/IRIS-Model/reports/iris-mk0/runs/20261203-024830/maximum-20261203-025822/checkpoint-0008-final",
+    "run_id": "maximum-20261203-025822",
+    "step": 1,
+    "status": "SKIP",
+    "reason": "maximum experiment",
+    "load_verified": false,
+    "adapter_exists": true
+  },
+  {
+    "checkpoint": "/mnt/c/Users/kwakm/Desktop/Cusor-Project/IRIS-Model/reports/iris-mk0/runs/20261203-024830/smoke-20261203-025605/checkpoint-0016-final",
+    "run_id": "smoke-20261203-025605",
+    "step": 2,
+    "status": "SKIP",
+    "reason": "smoke experiment",
+    "load_verified": false,
+    "adapter_exists": true
+  },
+  {
+    "checkpoint": "/mnt/c/Users/kwakm/Desktop/Cusor-Project/IRIS-Model/reports/iris-mk0/runs/20261203-024830/train-20261203-030042/checkpoint-0040-periodic",
+    "run_id": "train-20261203-030042",
+    "step": 5,
+    "status": "PASS",
+    "reason": "original full training",
+    "load_verified": true,
+    "adapter_exists": true,
+    "adapter_sha256": "72d7920c6091808f35176682d2b5b955f960684fcbb11463536824f9e57e4533"
+  },
+  {
+    "checkpoint": "/mnt/c/Users/kwakm/Desktop/Cusor-Project/IRIS-Model/reports/iris-mk0/runs/20261203-024830/train-20261203-030042/checkpoint-0080-periodic",
+    "run_id": "train-20261203-030042",
+    "step": 10,
+    "status": "PASS",
+    "reason": "original full training",
+    "load_verified": true,
+    "adapter_exists": true,
+    "adapter_sha256": "3e897a3980dfe447b84c2ee8af6e71351425b8677f3dc259f8d1e04be32037c3"
+  },
+  {
+    "checkpoint": "/mnt/c/Users/kwakm/Desktop/Cusor-Project/IRIS-Model/reports/iris-mk0/runs/20261203-024830/train-20261203-030042/checkpoint-0120-periodic",
+    "run_id": "train-20261203-030042",
+    "step": 15,
+    "status": "PASS",
+    "reason": "original full training",
+    "load_verified": true,
+    "adapter_exists": true,
+    "adapter_sha256": "7f9e80e6991b9863024e9d581689051975dce152cfaf8d848f6919024a24d10c"
+  },
+  {
+    "checkpoint": "/mnt/c/Users/kwakm/Desktop/Cusor-Project/IRIS-Model/reports/iris-mk0/runs/20261203-024830/train-20261203-030042/checkpoint-0160-periodic",
+    "run_id": "train-20261203-030042",
+    "step": 20,
+    "status": "PASS",
+    "reason": "original full training",
+    "load_verified": true,
+    "adapter_exists": true,
+    "adapter_sha256": "df51f81ac026fc510311a6a60b64bb4791189ed72d49f05d2a4b1d8d87c93218"
+  },
+  {
+    "checkpoint": "/mnt/c/Users/kwakm/Desktop/Cusor-Project/IRIS-Model/reports/iris-mk0/runs/20261203-024830/train-20261203-030042/checkpoint-0200-periodic",
+    "run_id": "train-20261203-030042",
+    "step": 25,
+    "status": "PASS",
+    "reason": "original full training",
+    "load_verified": true,
+    "adapter_exists": true,
+    "adapter_sha256": "87de3ffe510b1658891f7f0bfb9720862d8ae00980289f5629437a675b42382b"
+  },
+  {
+    "checkpoint": "/mnt/c/Users/kwakm/Desktop/Cusor-Project/IRIS-Model/reports/iris-mk0/runs/20261203-024830/train-20261203-030042/checkpoint-0240-final",
+    "run_id": "train-20261203-030042",
+    "step": 30,
+    "status": "PASS",
+    "reason": "original full training",
+    "load_verified": true,
+    "adapter_exists": true,
+    "adapter_sha256": "bd0d82265c58b28079526666902bcef114ccc062a9ce89011b874fcb4f31a1c7"
+  },
+  {
+    "checkpoint": "/mnt/c/Users/kwakm/Desktop/Cusor-Project/IRIS-Model/reports/iris-mk0/runs/20261203-024830/train-20261203-030042/checkpoint-0240-periodic",
+    "run_id": "train-20261203-030042",
+    "step": 30,
+    "status": "SKIP",
+    "reason": "identical duplicate optimizer step",
+    "load_verified": false,
+    "adapter_exists": true,
+    "adapter_sha256": "bd0d82265c58b28079526666902bcef114ccc062a9ce89011b874fcb4f31a1c7"
+  },
+  {
+    "checkpoint": "/mnt/c/Users/kwakm/Desktop/Cusor-Project/IRIS-Model/reports/iris-mk0/runs/20261203-024830/train-20261203-030702/checkpoint-0240-final",
+    "run_id": "train-20261203-030702",
+    "step": 30,
+    "status": "SKIP",
+    "reason": "resume verification",
+    "load_verified": false,
+    "adapter_exists": true
+  },
+  {
+    "checkpoint": "/mnt/c/Users/kwakm/Desktop/Cusor-Project/IRIS-Model/reports/iris-mk0/runs/20261203-024830/train-20261203-030702/checkpoint-0240-periodic",
+    "run_id": "train-20261203-030702",
+    "step": 30,
+    "status": "SKIP",
+    "reason": "resume verification",
+    "load_verified": false,
+    "adapter_exists": true
+  }
+]

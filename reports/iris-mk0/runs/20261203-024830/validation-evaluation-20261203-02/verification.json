@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "targeted_pytest": "3 passed",
+  "sample_rows": 210,
+  "weighted_aggregation_exact": true,
+  "original_final_sample_losses_exact": true,
+  "source_hashes_unchanged": true,
+  "figures": "3 PNG + 3 SVG, 4800x2700, 300 DPI",
+  "font_warning_check": "passed with warnings treated as errors",
+  "test_split_used": false
+}
