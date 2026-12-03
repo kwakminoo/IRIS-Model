@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "files": {
+    "config.json": "8d2a25b5980bb9135abe915c9e62ed57dd824bec53dfb57b3dbfc4abe5d2d39c",
+    "special_tokens_map.json": "c661c7dc897a8d9851446db24876bbc243e6ad2f58542e9147190e6654f92855",
+    "chat_template.jinja": "949f918f62563e2d7cf4a141a2b6484c8915a6e505b37dbc7dfd41ae8ca6e71d",
+    "tokenizer.json": "0614fe83cadab421296e664e1f48f4261fa8fef6e03e63bb75c20f38e37d07d3",
+    "tokenizer_config.json": "86e6545404b5a15099593ebc6b91ada696983cb0380ce7fbdb5ae7d4ff6381b0",
+    "generation_config.json": "f9970ada892d2d1f72e3ed0a6535ccebadd11897318794ca671d8c7014c957da"
+  }
+}

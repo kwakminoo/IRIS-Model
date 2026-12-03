@@ -1,0 +1,30 @@
+{
+  "report": "/mnt/c/Users/kwakm/Desktop/Cusor-Project/IRIS-Model/reports/iris-mk0/runs/20261203-024830/RESULTS.md",
+  "resume_comparison": {
+    "adapter_load_exact": true,
+    "optimizer_state_entries": 288,
+    "max_step_loss_difference": 0.0,
+    "validation_loss_difference": 0.0,
+    "final_adapter_sha256_equal": true
+  },
+  "primary": "PASS",
+  "overall": {
+    "samples": 398,
+    "max_gpu_used_mib": 15293,
+    "min_gpu_free_mib": 703,
+    "max_windows_commit_bytes": 57334505472,
+    "windows_commit_limit_bytes": 84885753856,
+    "min_windows_available_bytes": 13554307072,
+    "max_wsl_swap_bytes": 0,
+    "min_wsl_available_bytes": 17890398208,
+    "max_gpu_temp_c": 68,
+    "max_gpu_util_percent": 98,
+    "max_cpu_percent": 100,
+    "max_disk_bytes_sec": 987057085,
+    "max_disk_queue": 3,
+    "max_pagefile_used_mib": 491.0,
+    "max_pages_input_sec": 89379,
+    "max_pages_output_sec": 8018,
+    "max_oom_counter": 0
+  }
+}

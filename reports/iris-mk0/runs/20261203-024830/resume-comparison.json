@@ -1,0 +1,7 @@
+{
+  "adapter_load_exact": true,
+  "optimizer_state_entries": 288,
+  "max_step_loss_difference": 0.0,
+  "validation_loss_difference": 0.0,
+  "final_adapter_sha256_equal": true
+}

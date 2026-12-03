@@ -1,0 +1,8 @@
+x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+Copyright (C) 2023 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+/usr/bin/ld: cannot find /lib/x86_64-linux-gnu/libc.so.6 inside /home/kwakmw12/.iris-light/training/build-tools/root
+/usr/bin/ld: cannot find /lib64/ld-linux-x86-64.so.2 inside /home/kwakmw12/.iris-light/training/build-tools/root
+collect2: error: ld returned 1 exit status

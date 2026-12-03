@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/mnt/c/Users/kwakm/Desktop/Cusor-Project/IRIS-Model/src/training/data.py", line 71, in <module>
+    validate_sources(sys.argv[1])
+  File "/mnt/c/Users/kwakm/Desktop/Cusor-Project/IRIS-Model/src/training/data.py", line 50, in validate_sources
+    assert source['provenance']['kind'].startswith('synthetic'), source['provenance']
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: {'kind': 'test', 'generation': 'authored deterministic synthetic family with five variants', 'real_user_data': False, 'official_benchmark_material': False, 'tool_results': 'synthetic, not observed product executions'}

@@ -1,0 +1,2 @@
+timestamp, memory.total [MiB], memory.used [MiB], memory.free [MiB], utilization.gpu [%], temperature.gpu, driver_version
+2026/12/03 02:49:30.168, 16303 MiB, 13368 MiB, 2628 MiB, 9 %, 44, 610.88

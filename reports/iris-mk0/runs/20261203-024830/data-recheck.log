@@ -1,0 +1,1 @@
+{"train": {"count": 240, "max_tokens": 1109, "tokens": 133558, "over_1024": 9}, "validation": {"count": 30, "max_tokens": 679, "tokens": 15278, "over_1024": 0}, "smoke_train": {"count": 16, "max_tokens": 901, "tokens": 8430, "over_1024": 0}}

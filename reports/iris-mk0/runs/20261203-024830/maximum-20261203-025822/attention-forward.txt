@@ -1,0 +1,93 @@
+    def forward_function(
+        self,
+        hidden_states: torch.Tensor,
+        position_embeddings: tuple[torch.Tensor, torch.Tensor],
+        attention_mask: Optional[torch.Tensor],
+        past_key_value: Optional[Cache] = None,
+        cache_position: Optional[torch.LongTensor] = None,
+        **kwargs: KWARGS_TYPE,
+    ) -> tuple[torch.Tensor, torch.Tensor]:
+        hidden_states = _gpt_oss_attention_input(self, hidden_states)
+        input_shape = hidden_states.shape[:-1]
+        hidden_shape = (*input_shape, -1, self.head_dim)
+        query_states = self.q_proj(hidden_states).view(hidden_shape).transpose(1, 2)
+        key_states   = self.k_proj(hidden_states).view(hidden_shape).transpose(1, 2)
+        value_states = self.v_proj(hidden_states).view(hidden_shape).transpose(1, 2)
+        cos, sin = position_embeddings
+        rotated = _rope_decode(query_states, key_states, cos, sin, apply_rotary_pos_emb) \
+            if _fused_decode_ok(query_states) else None
+        if rotated is None:
+            rotated = apply_rotary_pos_emb(query_states, key_states, cos, sin)
+        query_states, key_states = rotated
+        if past_key_value is not None:
+            cache_dtype = getattr(past_key_value, "dtype", None)
+            if cache_dtype is None and hasattr(past_key_value, "layers"):
+                try:
+                    cache_layer = past_key_value.layers[self.layer_idx]
+                    if hasattr(cache_layer, "keys") and cache_layer.keys is not None:
+                        cache_dtype = cache_layer.keys.dtype
+                except Exception:
+                    cache_dtype = None
+            if cache_dtype is not None and key_states.dtype != cache_dtype:
+                key_states = key_states.to(cache_dtype)
+                value_states = value_states.to(cache_dtype)
+            updated = _static_cache_update(past_key_value, key_states, value_states, self.layer_idx)
+            if updated is None:
+                cache_kwargs = {"cache_position": cache_position}
+                updated = past_key_value.update(key_states, value_states, self.layer_idx, cache_kwargs)
+            key_states, value_states = updated
+        if key_states.dtype != query_states.dtype or value_states.dtype != query_states.dtype:
+            key_states = key_states.to(query_states.dtype)
+            value_states = value_states.to(query_states.dtype)
+
+        if self.training:
+            attn_output = flex_attention_with_sink(
+                self,
+                query_states,
+                key_states,
+                value_states,
+                attention_mask = attention_mask,
+            )
+            attn_weights = None
+        elif _BlockMask is not None and isinstance(attention_mask, _BlockMask):
+            if attention_mask.kv_num_blocks.device != query_states.device:
+                attention_mask = _gpt_oss_block_mask_on(attention_mask, query_states.device)
+            attn_output = flex_attention_with_sink_inference(
+                self,
+                query_states,
+                key_states,
+                value_states,
+                attention_mask,
+            )
+            attn_weights = None
+        elif (
+            query_states.shape[-2] == 1
+            and _gpt_oss_dense_decode_mask_ok(attention_mask, query_states.shape[1])
+            and _gpt_oss_graph_dense_attention(hidden_states)
+        ):
+            # One-token step of a CUDA-graph decode: the dense mask is a graph input, no BlockMask closure.
+            attn_output, attn_weights = _gpt_oss_decode_attention(
+                self, query_states, key_states, value_states, attention_mask, self.scaling,
+            )
+        else:
+            # Dense mask: UNSLOTH_GPT_OSS_EAGER_INFERENCE=1, CPU, or a caller-built 4D mask.
+            _needs_grad = torch.is_grad_enabled() and (
+                query_states.requires_grad or key_states.requires_grad
+                or value_states.requires_grad or self.sinks.requires_grad
+            )
+            attention = autograd_eager_attention_forward if _needs_grad else eager_attention_forward
+            attn_output, attn_weights = attention(
+                self,
+                query_states,
+                key_states,
+                value_states,
+                attention_mask,
+                dropout=0.0 if not self.training else self.attention_dropout,
+                scaling=self.scaling,
+                sliding_window=self.sliding_window,
+                s_aux=self.sinks,  # diff with Llama
+                **kwargs,
+            )
+        attn_output = attn_output.reshape(*input_shape, -1).contiguous()
+        attn_output = self.o_proj(attn_output)
+        return attn_output, attn_weights

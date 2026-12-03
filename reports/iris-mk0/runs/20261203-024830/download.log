@@ -1,0 +1,19 @@
+{"download_start": 1796233904.7201269, "total_bytes": 12554870310}
+
+Fetching 14 files:   0%|          | 0/14 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Fetching 14 files:   7%|▋         | 1/14 [00:00<00:02,  4.51it/s]
+Fetching 14 files:  43%|████▎     | 6/14 [00:00<00:00, 15.66it/s]
+Fetching 14 files:  43%|████▎     | 6/14 [00:20<00:00, 15.66it/s]
+Fetching 14 files:  50%|█████     | 7/14 [02:15<03:10, 27.16s/it]
+Fetching 14 files:  57%|█████▋    | 8/14 [02:15<02:06, 21.16s/it]
+Fetching 14 files:  57%|█████▋    | 8/14 [02:30<02:06, 21.16s/it]
+Fetching 14 files:  64%|██████▍   | 9/14 [03:33<02:54, 34.86s/it]
+Fetching 14 files:  71%|███████▏  | 10/14 [03:34<01:44, 26.08s/it]
+Fetching 14 files: 100%|██████████| 14/14 [03:34<00:00, 15.32s/it]
+{"verified": "model-00001-of-00004.safetensors", "bytes": 3998751275, "sha256": "f229f4364b1f2cfa7df0ced4d22777145d3d552f95512f98b20493ea094e8b89"}
+{"verified": "model-00002-of-00004.safetensors", "bytes": 3996690997, "sha256": "2b75ef14502b54c47cad18bb6c2f96e919991ba994a3331799e38891ac290a30"}
+{"verified": "model-00003-of-00004.safetensors", "bytes": 3372033380, "sha256": "76cc7c3bf1cd287a8a7cea77e00eb45ce6d6a0fbc7084d29a347eed0b398af90"}
+{"verified": "model-00004-of-00004.safetensors", "bytes": 1158267008, "sha256": "31709e4bd1403df4437091d952e2ec837efbbfc06337b4b2b6c6875491e0e7bc"}
+{"verified": "tokenizer.json", "bytes": 27868174, "sha256": "0614fe83cadab421296e664e1f48f4261fa8fef6e03e63bb75c20f38e37d07d3"}
+DOWNLOAD PASS

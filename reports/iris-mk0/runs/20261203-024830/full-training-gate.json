@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "revision": "4e0b9dea13d69ffbe5b848cd5c9b01a32e85dd74",
+  "maximum_tokens": 1109,
+  "configured_length": 1152,
+  "smoke_adapter_reused": false,
+  "metrics": {
+    "max_commit_fraction": 0.6701040881900512,
+    "min_available_ram_bytes": 13554307072,
+    "max_wsl_swap_bytes": 0,
+    "min_gpu_free_mib": 870,
+    "pagefile_start_mib": 483.0,
+    "pagefile_end_mib": 483.0
+  },
+  "evidence": "/mnt/c/Users/kwakm/Desktop/Cusor-Project/IRIS-Model/reports/iris-mk0/runs/20261203-024830/maximum-20261203-025822/checkpoint-0008-final"
+}

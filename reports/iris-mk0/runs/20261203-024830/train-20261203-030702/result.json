@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "phase": "train",
+  "samples": 240,
+  "optimizer_steps": 30,
+  "resumed_samples": 200,
+  "new_samples": 40,
+  "validation_samples": 30,
+  "validation_loss": 0.35687385280244266,
+  "training_seconds": 53.388577699661255,
+  "elapsed_seconds": 134.86212277412415,
+  "checkpoint": "/mnt/c/Users/kwakm/Desktop/Cusor-Project/IRIS-Model/reports/iris-mk0/runs/20261203-024830/train-20261203-030702/checkpoint-0240-final",
+  "max_allocated_bytes": 14460358656,
+  "max_reserved_bytes": 14896070656,
+  "initial_adapter_sha256": "d741970eed2c5b359f05e59746ff2a003ed881c5c5159e71a5dcb798dad66ec9",
+  "revision": "4e0b9dea13d69ffbe5b848cd5c9b01a32e85dd74"
+}

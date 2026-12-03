@@ -1,0 +1,6 @@
+W1203 02:51:43.628000 436 torch/utils/_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W1203 02:51:43.671000 436 torch/utils/_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+🦥 Unsloth: Will patch your computer to enable 2x faster free finetuning.
+Unsloth: xformers does not load with torch 2.14.1+cu130, using PyTorch attention (UNSLOTH_ENABLE_LOGGING=1 for the fix).
+🦥 Unsloth Zoo will now patch everything to make training faster!
+{"triton": "PASS", "nf4_forward_backward": "PASS", "torch": "2.14.1+cu130", "triton_version": "3.8.0", "gpu": "NVIDIA GeForce RTX 5070 Ti", "max_allocated": 33583616, "max_reserved": 35651584}

@@ -1,0 +1,95 @@
+{
+  "revision": "4e0b9dea13d69ffbe5b848cd5c9b01a32e85dd74",
+  "files": [
+    {
+      "name": ".gitattributes",
+      "bytes": 1570,
+      "lfs": null
+    },
+    {
+      "name": "README.md",
+      "bytes": 8552,
+      "lfs": null
+    },
+    {
+      "name": "chat_template.jinja",
+      "bytes": 17854,
+      "lfs": null
+    },
+    {
+      "name": "chat_template.json",
+      "bytes": 18673,
+      "lfs": null
+    },
+    {
+      "name": "config.json",
+      "bytes": 2155,
+      "lfs": null
+    },
+    {
+      "name": "generation_config.json",
+      "bytes": 177,
+      "lfs": null
+    },
+    {
+      "name": "model-00001-of-00004.safetensors",
+      "bytes": 3998751275,
+      "lfs": {
+        "size": 3998751275,
+        "sha256": "f229f4364b1f2cfa7df0ced4d22777145d3d552f95512f98b20493ea094e8b89",
+        "pointer_size": 135
+      }
+    },
+    {
+      "name": "model-00002-of-00004.safetensors",
+      "bytes": 3996690997,
+      "lfs": {
+        "size": 3996690997,
+        "sha256": "2b75ef14502b54c47cad18bb6c2f96e919991ba994a3331799e38891ac290a30",
+        "pointer_size": 135
+      }
+    },
+    {
+      "name": "model-00003-of-00004.safetensors",
+      "bytes": 3372033380,
+      "lfs": {
+        "size": 3372033380,
+        "sha256": "76cc7c3bf1cd287a8a7cea77e00eb45ce6d6a0fbc7084d29a347eed0b398af90",
+        "pointer_size": 135
+      }
+    },
+    {
+      "name": "model-00004-of-00004.safetensors",
+      "bytes": 1158267008,
+      "lfs": {
+        "size": 1158267008,
+        "sha256": "31709e4bd1403df4437091d952e2ec837efbbfc06337b4b2b6c6875491e0e7bc",
+        "pointer_size": 135
+      }
+    },
+    {
+      "name": "model.safetensors.index.json",
+      "bytes": 1187187,
+      "lfs": null
+    },
+    {
+      "name": "special_tokens_map.json",
+      "bytes": 446,
+      "lfs": null
+    },
+    {
+      "name": "tokenizer.json",
+      "bytes": 27868174,
+      "lfs": {
+        "size": 27868174,
+        "sha256": "0614fe83cadab421296e664e1f48f4261fa8fef6e03e63bb75c20f38e37d07d3",
+        "pointer_size": 133
+      }
+    },
+    {
+      "name": "tokenizer_config.json",
+      "bytes": 22862,
+      "lfs": null
+    }
+  ]
+}

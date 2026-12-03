@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "phase": "smoke",
+  "samples": 16,
+  "optimizer_steps": 2,
+  "validation_samples": 1,
+  "validation_loss": 1.0896624326705933,
+  "training_seconds": 39.999138832092285,
+  "elapsed_seconds": 112.54008340835571,
+  "checkpoint": "/mnt/c/Users/kwakm/Desktop/Cusor-Project/IRIS-Model/reports/iris-mk0/runs/20261203-024830/smoke-20261203-025605/checkpoint-0016-final",
+  "max_allocated_bytes": 14409423360,
+  "max_reserved_bytes": 14946402304,
+  "initial_adapter_sha256": "d741970eed2c5b359f05e59746ff2a003ed881c5c5159e71a5dcb798dad66ec9",
+  "revision": "4e0b9dea13d69ffbe5b848cd5c9b01a32e85dd74"
+}

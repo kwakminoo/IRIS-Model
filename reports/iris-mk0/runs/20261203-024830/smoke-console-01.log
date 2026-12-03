@@ -1,0 +1,218 @@
+🦥 Unsloth: Will patch your computer to enable 2x faster free finetuning.
+W1203 02:56:11.495000 378 torch/utils/_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W1203 02:56:11.532000 378 torch/utils/_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+Unsloth: xformers does not load with torch 2.14.1+cu130, using PyTorch attention (UNSLOTH_ENABLE_LOGGING=1 for the fix).
+🦥 Unsloth Zoo will now patch everything to make training faster!
+{"utc": 1796234175.570199, "elapsed": 10.07587218284607, "stage": "model_load", "event": "stage_start"}
+==((====))==  Unsloth 2026.11.13: Fast Gpt_Oss patching. Transformers: 5.17.0.
+   \\   /|    NVIDIA GeForce RTX 5070 Ti. Num GPUs = 1. Max memory: 15.92 GB. Platform: Linux.
+O^O/ \_/ \    Torch: 2.14.1+cu130. CUDA: 12.0. CUDA Toolkit: 13.0. Triton: 3.8.0
+\        /    Bfloat16 = TRUE. FA [Xformers = None. FA2 = False]
+ "-____-"     Free license: http://github.com/unslothai/unsloth
+Unsloth: Fast downloading is enabled - ignore downloading bars which are red colored!
+
+Loading weights:   0%|          | 0/3387 [00:00<?, ?it/s]
+Loading weights:   1%|          | 25/3387 [00:00<00:14, 232.44it/s]
+Loading weights:   2%|▏         | 51/3387 [00:00<00:14, 237.00it/s]
+Loading weights:   2%|▏         | 77/3387 [00:00<00:13, 246.58it/s]
+Loading weights:   4%|▎         | 119/3387 [00:00<00:10, 313.18it/s]
+Loading weights:   5%|▍         | 160/3387 [00:00<00:09, 341.50it/s]
+Loading weights:   6%|▌         | 195/3387 [00:00<00:10, 295.32it/s]
+Loading weights:   7%|▋         | 226/3387 [00:00<00:10, 296.21it/s]
+Loading weights:   8%|▊         | 268/3387 [00:00<00:09, 331.45it/s]
+Loading weights:   9%|▉         | 311/3387 [00:00<00:08, 352.55it/s]
+Loading weights:  10%|█         | 347/3387 [00:01<00:09, 304.48it/s]
+Loading weights:  11%|█         | 379/3387 [00:01<00:09, 304.75it/s]
+Loading weights:  12%|█▏        | 422/3387 [00:01<00:08, 337.31it/s]
+Loading weights:  14%|█▎        | 458/3387 [00:01<00:08, 342.23it/s]
+Loading weights:  15%|█▍        | 493/3387 [00:01<00:09, 321.37it/s]
+Loading weights:  16%|█▌        | 526/3387 [00:01<00:09, 317.19it/s]
+Loading weights:  17%|█▋        | 571/3387 [00:01<00:08, 351.89it/s]
+Loading weights:  18%|█▊        | 607/3387 [00:01<00:08, 335.28it/s]
+Loading weights:  19%|█▉        | 642/3387 [00:02<00:09, 291.80it/s]
+Loading weights:  20%|█▉        | 673/3387 [00:02<00:09, 292.96it/s]
+Loading weights:  21%|██▏       | 720/3387 [00:02<00:07, 335.87it/s]
+Loading weights:  22%|██▏       | 755/3387 [00:02<00:07, 334.88it/s]
+Loading weights:  23%|██▎       | 790/3387 [00:02<00:08, 299.43it/s]
+Loading weights:  24%|██▍       | 822/3387 [00:02<00:09, 281.69it/s]
+Loading weights:  25%|██▌       | 861/3387 [00:02<00:08, 305.59it/s]
+Loading weights:  26%|██▋       | 893/3387 [00:02<00:08, 299.27it/s]
+Loading weights:  27%|██▋       | 924/3387 [00:03<00:09, 259.34it/s]
+Loading weights:  28%|██▊       | 952/3387 [00:03<00:10, 226.65it/s]
+Loading weights:  29%|██▉       | 986/3387 [00:03<00:09, 252.08it/s]
+Loading weights:  30%|███       | 1022/3387 [00:03<00:08, 277.12it/s]
+Loading weights:  31%|███       | 1052/3387 [00:03<00:09, 247.45it/s]
+Loading weights:  32%|███▏      | 1079/3387 [00:03<00:10, 224.09it/s]
+Loading weights:  33%|███▎      | 1103/3387 [00:03<00:10, 217.50it/s]
+Loading weights:  34%|███▎      | 1143/3387 [00:03<00:08, 260.92it/s]
+Loading weights:  35%|███▍      | 1177/3387 [00:04<00:07, 276.85it/s]
+Loading weights:  36%|███▌      | 1206/3387 [00:04<00:08, 252.09it/s]
+Loading weights:  36%|███▋      | 1233/3387 [00:04<00:09, 231.76it/s]
+Loading weights:  37%|███▋      | 1258/3387 [00:04<00:09, 225.16it/s]
+Loading weights:  38%|███▊      | 1292/3387 [00:04<00:08, 252.88it/s]
+Loading weights:  39%|███▉      | 1324/3387 [00:04<00:07, 257.90it/s]
+Loading weights:  40%|███▉      | 1351/3387 [00:04<00:08, 230.39it/s]
+Loading weights:  41%|████      | 1375/3387 [00:04<00:09, 215.60it/s]
+Loading weights:  41%|████▏     | 1405/3387 [00:05<00:08, 236.20it/s]
+Loading weights:  43%|████▎     | 1441/3387 [00:05<00:07, 266.79it/s]
+Loading weights:  43%|████▎     | 1473/3387 [00:05<00:06, 280.49it/s]
+Loading weights:  44%|████▍     | 1502/3387 [00:05<00:07, 254.73it/s]
+Loading weights:  45%|████▌     | 1529/3387 [00:05<00:08, 230.57it/s]
+Loading weights:  46%|████▋     | 1570/3387 [00:05<00:06, 273.14it/s]
+Loading weights:  47%|████▋     | 1604/3387 [00:05<00:06, 285.78it/s]
+Loading weights:  48%|████▊     | 1634/3387 [00:05<00:07, 241.86it/s]
+Loading weights:  49%|████▉     | 1660/3387 [00:06<00:07, 222.25it/s]
+Loading weights:  50%|████▉     | 1684/3387 [00:06<00:07, 218.22it/s]
+Loading weights:  51%|█████     | 1719/3387 [00:06<00:06, 246.36it/s]
+Loading weights:  52%|█████▏    | 1745/3387 [00:06<00:06, 246.93it/s]
+Loading weights:  52%|█████▏    | 1771/3387 [00:06<00:06, 231.89it/s]
+Loading weights:  53%|█████▎    | 1795/3387 [00:06<00:07, 210.23it/s]
+Loading weights:  54%|█████▎    | 1817/3387 [00:06<00:08, 190.91it/s]
+Loading weights:  55%|█████▍    | 1852/3387 [00:06<00:06, 227.77it/s]
+Loading weights:  56%|█████▌    | 1880/3387 [00:07<00:06, 238.63it/s]
+Loading weights:  56%|█████▋    | 1906/3387 [00:07<00:06, 241.12it/s]
+Loading weights:  57%|█████▋    | 1931/3387 [00:07<00:06, 221.17it/s]
+Loading weights:  58%|█████▊    | 1954/3387 [00:07<00:07, 193.44it/s]
+Loading weights:  59%|█████▊    | 1987/3387 [00:07<00:06, 224.62it/s]
+Loading weights:  59%|█████▉    | 2013/3387 [00:07<00:05, 232.99it/s]
+Loading weights:  60%|██████    | 2039/3387 [00:07<00:05, 239.03it/s]
+Loading weights:  61%|██████    | 2064/3387 [00:07<00:05, 222.15it/s]
+Loading weights:  62%|██████▏   | 2087/3387 [00:08<00:06, 204.10it/s]
+Loading weights:  62%|██████▏   | 2110/3387 [00:08<00:06, 210.34it/s]
+Loading weights:  63%|██████▎   | 2141/3387 [00:08<00:05, 237.03it/s]
+Loading weights:  64%|██████▍   | 2166/3387 [00:08<00:05, 237.83it/s]
+Loading weights:  65%|██████▍   | 2191/3387 [00:08<00:04, 240.90it/s]
+Loading weights:  65%|██████▌   | 2216/3387 [00:08<00:05, 204.15it/s]
+Loading weights:  66%|██████▌   | 2238/3387 [00:08<00:05, 194.53it/s]
+Loading weights:  67%|██████▋   | 2265/3387 [00:08<00:05, 211.12it/s]
+Loading weights:  68%|██████▊   | 2293/3387 [00:08<00:04, 227.15it/s]
+Loading weights:  69%|██████▊   | 2321/3387 [00:09<00:04, 239.45it/s]
+Loading weights:  69%|██████▉   | 2346/3387 [00:09<00:04, 215.07it/s]
+Loading weights:  70%|██████▉   | 2369/3387 [00:09<00:05, 193.91it/s]
+Loading weights:  71%|███████   | 2390/3387 [00:09<00:05, 197.44it/s]
+Loading weights:  71%|███████▏  | 2418/3387 [00:09<00:04, 218.06it/s]
+Loading weights:  72%|███████▏  | 2448/3387 [00:09<00:03, 239.44it/s]
+Loading weights:  73%|███████▎  | 2473/3387 [00:09<00:04, 227.51it/s]
+Loading weights:  74%|███████▎  | 2497/3387 [00:09<00:04, 213.97it/s]
+Loading weights:  74%|███████▍  | 2519/3387 [00:10<00:04, 196.42it/s]
+Loading weights:  75%|███████▌  | 2547/3387 [00:10<00:03, 215.36it/s]
+Loading weights:  76%|███████▌  | 2579/3387 [00:10<00:03, 243.14it/s]
+Loading weights:  77%|███████▋  | 2605/3387 [00:10<00:03, 240.02it/s]
+Loading weights:  78%|███████▊  | 2630/3387 [00:10<00:03, 225.86it/s]
+Loading weights:  78%|███████▊  | 2654/3387 [00:10<00:03, 217.40it/s]
+Loading weights:  79%|███████▉  | 2677/3387 [00:10<00:03, 216.37it/s]
+Loading weights:  80%|███████▉  | 2708/3387 [00:10<00:02, 239.25it/s]
+Loading weights:  81%|████████  | 2740/3387 [00:10<00:02, 258.49it/s]
+Loading weights:  82%|████████▏ | 2767/3387 [00:11<00:02, 239.44it/s]
+Loading weights:  82%|████████▏ | 2792/3387 [00:11<00:02, 213.09it/s]
+Loading weights:  83%|████████▎ | 2817/3387 [00:11<00:02, 221.06it/s]
+Loading weights:  84%|████████▍ | 2847/3387 [00:11<00:02, 240.63it/s]
+Loading weights:  85%|████████▌ | 2879/3387 [00:11<00:01, 256.56it/s]
+Loading weights:  86%|████████▌ | 2906/3387 [00:11<00:02, 233.02it/s]
+Loading weights:  87%|████████▋ | 2931/3387 [00:11<00:02, 199.97it/s]
+Loading weights:  87%|████████▋ | 2953/3387 [00:11<00:02, 202.21it/s]
+Loading weights:  88%|████████▊ | 2985/3387 [00:11<00:01, 231.56it/s]
+Loading weights:  89%|████████▉ | 3012/3387 [00:12<00:01, 235.87it/s]
+Loading weights:  90%|████████▉ | 3037/3387 [00:12<00:01, 222.63it/s]
+Loading weights:  90%|█████████ | 3060/3387 [00:12<00:01, 203.34it/s]
+Loading weights:  91%|█████████ | 3081/3387 [00:12<00:01, 186.29it/s]
+Loading weights:  92%|█████████▏| 3109/3387 [00:12<00:01, 207.36it/s]
+Loading weights:  93%|█████████▎| 3133/3387 [00:12<00:01, 213.99it/s]
+Loading weights:  93%|█████████▎| 3157/3387 [00:12<00:01, 218.58it/s]
+Loading weights:  94%|█████████▍| 3180/3387 [00:12<00:01, 203.11it/s]
+Loading weights:  95%|█████████▍| 3201/3387 [00:13<00:01, 185.77it/s]
+Loading weights:  95%|█████████▌| 3221/3387 [00:13<00:00, 181.50it/s]
+Loading weights:  96%|█████████▌| 3252/3387 [00:13<00:00, 212.42it/s]
+Loading weights:  97%|█████████▋| 3278/3387 [00:13<00:00, 224.18it/s]
+Loading weights:  98%|█████████▊| 3306/3387 [00:13<00:00, 237.24it/s]
+Loading weights:  98%|█████████▊| 3331/3387 [00:13<00:00, 213.25it/s]
+Loading weights:  99%|█████████▉| 3354/3387 [00:13<00:00, 193.79it/s]
+Loading weights: 100%|█████████▉| 3375/3387 [00:13<00:00, 187.69it/s]
+Loading weights: 100%|██████████| 3387/3387 [00:13<00:00, 242.55it/s]
+{"utc": 1796234200.4585133, "elapsed": 34.964186668395996, "stage": "model_load", "event": "model_loaded", "allocated": 12640334336, "reserved": 12788432896, "peak_allocated": 12640340480, "peak_reserved": 12788432896}
+{"utc": 1796234200.4620035, "elapsed": 34.967676877975464, "stage": "lora", "event": "stage_start"}
+Unsloth: Detected MoE model with per-expert Linear experts. Enabling LoRA on 64 expert projection modules.
+Unsloth: Offloading embeddings to RAM to save 1.08 GB.
+Unsloth: Stacked gpt-oss expert LoRA on 48 projection list(s).
+{"utc": 1796234217.7187395, "elapsed": 52.22441291809082, "stage": "lora", "event": "adapter_initial", "sha256": "d741970eed2c5b359f05e59746ff2a003ed881c5c5159e71a5dcb798dad66ec9", "trainable_parameters": 92454912}
+{"utc": 1796234217.7434084, "elapsed": 52.24908185005188, "stage": "lora", "event": "backend", "attention_class": "GptOssAttention", "forward_file": "/home/kwakmw12/.iris-light/training/iris-mk0-b1-venv/lib/python3.12/site-packages/transformers/models/gpt_oss/modeling_gpt_oss.py", "flex_in_source": false, "model_dtype": "torch.bfloat16", "bnb_compute_dtypes": ["torch.bfloat16"], "attention_config": "eager"}
+{"utc": 1796234217.7451074, "elapsed": 52.25078058242798, "stage": "lora", "event": "lora_applied", "allocated": 11835748864, "reserved": 13170114560, "peak_allocated": 13010200064, "peak_reserved": 13170114560}
+{"utc": 1796234217.8304298, "elapsed": 52.3361029624939, "stage": "forward", "event": "stage_start"}
+Unsloth: Will smartly offload gradients to save VRAM!
+{"utc": 1796234233.9469275, "elapsed": 68.45260095596313, "stage": "forward", "event": "forward_completed", "allocated": 11876001280, "reserved": 14053015552, "peak_allocated": 13044983296, "peak_reserved": 14243856384}
+{"utc": 1796234233.9500887, "elapsed": 68.45576214790344, "stage": "backward", "event": "stage_start"}
+{"utc": 1796234246.1842701, "elapsed": 80.68994355201721, "stage": "backward", "event": "microstep", "sample_id": "iris-mk0-n01-01", "tokens": 341, "supervised_tokens": 25, "loss": 3.8903424739837646, "seconds": 28.352590084075928}
+{"utc": 1796234246.1860557, "elapsed": 80.69172883033752, "stage": "backward", "event": "backward_completed", "allocated": 12223459840, "reserved": 14633926656, "peak_allocated": 14161104896, "peak_reserved": 14633926656}
+{"utc": 1796234246.1985912, "elapsed": 80.70426440238953, "stage": "forward", "event": "stage_start"}
+Unsloth: Double buffering enabled (parallel H2D + compute) for backward pass.
+{"utc": 1796234246.5073695, "elapsed": 81.01304268836975, "stage": "forward", "event": "forward_completed", "allocated": 12271052288, "reserved": 14633926656, "peak_allocated": 14161104896, "peak_reserved": 14633926656}
+{"utc": 1796234246.510796, "elapsed": 81.0164692401886, "stage": "backward", "event": "stage_start"}
+{"utc": 1796234247.0000942, "elapsed": 81.50576758384705, "stage": "backward", "event": "microstep", "sample_id": "iris-mk0-n02-01", "tokens": 482, "supervised_tokens": 44, "loss": 1.9672250747680664, "seconds": 0.8003902435302734}
+{"utc": 1796234247.0020473, "elapsed": 81.50772070884705, "stage": "backward", "event": "backward_completed", "allocated": 12233159168, "reserved": 14633926656, "peak_allocated": 14214270976, "peak_reserved": 14633926656}
+{"utc": 1796234247.0145383, "elapsed": 81.52021169662476, "stage": "forward", "event": "stage_start"}
+{"utc": 1796234247.2478414, "elapsed": 81.75351452827454, "stage": "forward", "event": "forward_completed", "allocated": 12271052288, "reserved": 14633926656, "peak_allocated": 14214270976, "peak_reserved": 14633926656}
+{"utc": 1796234247.2509854, "elapsed": 81.75665855407715, "stage": "backward", "event": "stage_start"}
+{"utc": 1796234247.7420251, "elapsed": 82.24769854545593, "stage": "backward", "event": "microstep", "sample_id": "iris-mk0-n04-01", "tokens": 453, "supervised_tokens": 48, "loss": 2.0004005432128906, "seconds": 0.7263574600219727}
+{"utc": 1796234247.7446525, "elapsed": 82.25032591819763, "stage": "backward", "event": "backward_completed", "allocated": 12233159168, "reserved": 14633926656, "peak_allocated": 14214270976, "peak_reserved": 14633926656}
+{"utc": 1796234247.7533808, "elapsed": 82.25905418395996, "stage": "forward", "event": "stage_start"}
+{"utc": 1796234247.9848468, "elapsed": 82.49052000045776, "stage": "forward", "event": "forward_completed", "allocated": 12271052288, "reserved": 14633926656, "peak_allocated": 14214270976, "peak_reserved": 14633926656}
+{"utc": 1796234247.9883225, "elapsed": 82.4939956665039, "stage": "backward", "event": "stage_start"}
+{"utc": 1796234248.4868832, "elapsed": 82.99255657196045, "stage": "backward", "event": "microstep", "sample_id": "iris-mk0-m01-01", "tokens": 688, "supervised_tokens": 83, "loss": 1.4510319232940674, "seconds": 0.7323746681213379}
+{"utc": 1796234248.4889917, "elapsed": 82.99466490745544, "stage": "backward", "event": "backward_completed", "allocated": 12233159168, "reserved": 14633926656, "peak_allocated": 14214270976, "peak_reserved": 14633926656}
+{"utc": 1796234248.4975257, "elapsed": 83.00319910049438, "stage": "forward", "event": "stage_start"}
+{"utc": 1796234248.7318792, "elapsed": 83.23755240440369, "stage": "forward", "event": "forward_completed", "allocated": 12271052288, "reserved": 14633926656, "peak_allocated": 14214270976, "peak_reserved": 14633926656}
+{"utc": 1796234248.7350683, "elapsed": 83.24074149131775, "stage": "backward", "event": "stage_start"}
+{"utc": 1796234249.223645, "elapsed": 83.72931838035583, "stage": "backward", "event": "microstep", "sample_id": "iris-mk0-m02-01", "tokens": 634, "supervised_tokens": 77, "loss": 1.8970776796340942, "seconds": 0.7250142097473145}
+{"utc": 1796234249.2259507, "elapsed": 83.73162412643433, "stage": "backward", "event": "backward_completed", "allocated": 12233159168, "reserved": 14633926656, "peak_allocated": 14214270976, "peak_reserved": 14633926656}
+{"utc": 1796234249.2354279, "elapsed": 83.74110126495361, "stage": "forward", "event": "stage_start"}
+{"utc": 1796234249.4752626, "elapsed": 83.98093605041504, "stage": "forward", "event": "forward_completed", "allocated": 12271052288, "reserved": 14633926656, "peak_allocated": 14214270976, "peak_reserved": 14633926656}
+{"utc": 1796234249.4786773, "elapsed": 83.98435068130493, "stage": "backward", "event": "stage_start"}
+{"utc": 1796234249.9800045, "elapsed": 84.48567795753479, "stage": "backward", "event": "microstep", "sample_id": "iris-mk0-m04-01", "tokens": 698, "supervised_tokens": 80, "loss": 2.0685925483703613, "seconds": 0.7433993816375732}
+{"utc": 1796234249.9822633, "elapsed": 84.4879367351532, "stage": "backward", "event": "backward_completed", "allocated": 12233159168, "reserved": 14633926656, "peak_allocated": 14214270976, "peak_reserved": 14633926656}
+{"utc": 1796234249.995964, "elapsed": 84.50163722038269, "stage": "forward", "event": "stage_start"}
+{"utc": 1796234250.2321854, "elapsed": 84.73785877227783, "stage": "forward", "event": "forward_completed", "allocated": 12271052288, "reserved": 14633926656, "peak_allocated": 14214270976, "peak_reserved": 14633926656}
+{"utc": 1796234250.2357743, "elapsed": 84.74144744873047, "stage": "backward", "event": "stage_start"}
+{"utc": 1796234250.7282872, "elapsed": 85.23396062850952, "stage": "backward", "event": "microstep", "sample_id": "iris-mk0-e01-01", "tokens": 654, "supervised_tokens": 58, "loss": 1.208164930343628, "seconds": 0.7312231063842773}
+{"utc": 1796234250.7303874, "elapsed": 85.23606061935425, "stage": "backward", "event": "backward_completed", "allocated": 12233159168, "reserved": 14633926656, "peak_allocated": 14214270976, "peak_reserved": 14633926656}
+{"utc": 1796234250.739415, "elapsed": 85.24508857727051, "stage": "forward", "event": "stage_start"}
+{"utc": 1796234250.9736464, "elapsed": 85.47931981086731, "stage": "forward", "event": "forward_completed", "allocated": 12271052288, "reserved": 14633926656, "peak_allocated": 14214270976, "peak_reserved": 14633926656}
+{"utc": 1796234250.9767363, "elapsed": 85.48240971565247, "stage": "backward", "event": "stage_start"}
+{"utc": 1796234251.4733224, "elapsed": 85.97899603843689, "stage": "backward", "event": "microstep", "sample_id": "iris-mk0-e02-01", "tokens": 627, "supervised_tokens": 75, "loss": 1.4918099641799927, "seconds": 0.7327938079833984}
+{"utc": 1796234251.47528, "elapsed": 85.98095321655273, "stage": "backward", "event": "backward_completed", "allocated": 12233159168, "reserved": 14633926656, "peak_allocated": 14214270976, "peak_reserved": 14633926656}
+{"utc": 1796234251.483067, "elapsed": 85.98874044418335, "stage": "optimizer", "event": "stage_start"}
+{"utc": 1796234251.7247503, "elapsed": 86.23042345046997, "stage": "optimizer", "event": "optimizer_step", "step": 1, "samples": 8, "loss": 1.8240674271875499, "gradient_norm": 14.65882396697998, "adapter_max_delta": 9.99969124677591e-05, "seconds": 33.89932823181152, "input_tokens": 4577, "padded_tokens": 8192, "supervised_tokens": 490, "estimated_remaining_seconds": 33.89932823181152}
+{"utc": 1796234251.7268846, "elapsed": 86.23255777359009, "stage": "optimizer", "event": "optimizer_completed", "allocated": 12427885568, "reserved": 14633926656, "peak_allocated": 14214270976, "peak_reserved": 14633926656}
+{"utc": 1796234251.8164608, "elapsed": 86.32213425636292, "stage": "forward", "event": "stage_start"}
+{"utc": 1796234252.0558667, "elapsed": 86.56153988838196, "stage": "backward", "event": "stage_start"}
+{"utc": 1796234252.5467486, "elapsed": 87.05242228507996, "stage": "backward", "event": "microstep", "sample_id": "iris-mk0-a01-01", "tokens": 519, "supervised_tokens": 55, "loss": 1.9519249200820923, "seconds": 0.7289583683013916}
+{"utc": 1796234252.552313, "elapsed": 87.05798625946045, "stage": "forward", "event": "stage_start"}
+{"utc": 1796234252.7859478, "elapsed": 87.2916214466095, "stage": "backward", "event": "stage_start"}
+{"utc": 1796234253.2778106, "elapsed": 87.78348422050476, "stage": "backward", "event": "microstep", "sample_id": "iris-mk0-a02-01", "tokens": 441, "supervised_tokens": 50, "loss": 1.84490966796875, "seconds": 0.7243618965148926}
+{"utc": 1796234253.2870684, "elapsed": 87.79274153709412, "stage": "forward", "event": "stage_start"}
+{"utc": 1796234253.53145, "elapsed": 88.03712320327759, "stage": "backward", "event": "stage_start"}
+{"utc": 1796234254.0220218, "elapsed": 88.52769541740417, "stage": "backward", "event": "microstep", "sample_id": "iris-mk0-w01-01", "tokens": 443, "supervised_tokens": 46, "loss": 1.9319608211517334, "seconds": 0.7338519096374512}
+{"utc": 1796234254.0274749, "elapsed": 88.53314805030823, "stage": "forward", "event": "stage_start"}
+{"utc": 1796234254.2692468, "elapsed": 88.77492022514343, "stage": "backward", "event": "stage_start"}
+{"utc": 1796234254.7601728, "elapsed": 89.2658462524414, "stage": "backward", "event": "microstep", "sample_id": "iris-mk0-w02-01", "tokens": 389, "supervised_tokens": 47, "loss": 2.2331364154815674, "seconds": 0.7313032150268555}
+{"utc": 1796234254.765602, "elapsed": 89.27127528190613, "stage": "forward", "event": "stage_start"}
+{"utc": 1796234255.0076885, "elapsed": 89.51336193084717, "stage": "backward", "event": "stage_start"}
+{"utc": 1796234255.5009515, "elapsed": 90.0066249370575, "stage": "backward", "event": "microstep", "sample_id": "iris-mk0-t02-01", "tokens": 901, "supervised_tokens": 142, "loss": 2.1129510402679443, "seconds": 0.7336678504943848}
+{"utc": 1796234255.5065076, "elapsed": 90.0121808052063, "stage": "forward", "event": "stage_start"}
+{"utc": 1796234255.7424712, "elapsed": 90.24814438819885, "stage": "backward", "event": "stage_start"}
+{"utc": 1796234256.231928, "elapsed": 90.73760151863098, "stage": "backward", "event": "microstep", "sample_id": "iris-mk0-t03-01", "tokens": 717, "supervised_tokens": 104, "loss": 1.9669181108474731, "seconds": 0.7242164611816406}
+{"utc": 1796234256.2408972, "elapsed": 90.7465705871582, "stage": "forward", "event": "stage_start"}
+{"utc": 1796234256.4751456, "elapsed": 90.9808189868927, "stage": "backward", "event": "stage_start"}
+{"utc": 1796234256.9612322, "elapsed": 91.46690559387207, "stage": "backward", "event": "microstep", "sample_id": "iris-mk0-g01-01", "tokens": 216, "supervised_tokens": 9, "loss": 4.071188449859619, "seconds": 0.7190546989440918}
+{"utc": 1796234256.966728, "elapsed": 91.47240138053894, "stage": "forward", "event": "stage_start"}
+{"utc": 1796234257.2062802, "elapsed": 91.71195363998413, "stage": "backward", "event": "stage_start"}
+{"utc": 1796234257.690978, "elapsed": 92.19665145874023, "stage": "backward", "event": "microstep", "sample_id": "iris-mk0-g02-01", "tokens": 227, "supervised_tokens": 19, "loss": 1.2630220651626587, "seconds": 0.7227036952972412}
+{"utc": 1796234257.6944442, "elapsed": 92.20011734962463, "stage": "optimizer", "event": "stage_start"}
+{"utc": 1796234257.7388098, "elapsed": 92.24448299407959, "stage": "optimizer", "event": "optimizer_step", "step": 2, "samples": 16, "loss": 2.0310712072808865, "gradient_norm": 11.175765037536621, "adapter_max_delta": 0.0002791463048197329, "seconds": 5.9265923500061035, "input_tokens": 3853, "padded_tokens": 8192, "supervised_tokens": 472, "estimated_remaining_seconds": 0.0}
+{"utc": 1796234257.7406964, "elapsed": 92.2463698387146, "stage": "optimizer", "event": "optimizer_completed", "allocated": 12429196288, "reserved": 14633926656, "peak_allocated": 14409423360, "peak_reserved": 14633926656}
+{"utc": 1796234257.7500463, "elapsed": 92.25571990013123, "stage": "validation", "event": "stage_start"}
+{"utc": 1796234265.4671683, "elapsed": 99.97284150123596, "stage": "validation", "event": "validation_sample", "sample_id": "iris-mk0-m03-01", "tokens": 679, "loss": 1.0896624326705933}
+{"utc": 1796234265.4689858, "elapsed": 99.97465920448303, "stage": "validation", "event": "validation_completed", "allocated": 12054334464, "reserved": 14633926656, "peak_allocated": 14409423360, "peak_reserved": 14633926656}
+{"utc": 1796234265.4759445, "elapsed": 99.98161792755127, "stage": "save", "event": "stage_start"}
+Unsloth: Restored added_tokens_decoder metadata in /mnt/c/Users/kwakm/Desktop/Cusor-Project/IRIS-Model/reports/iris-mk0/runs/20261203-024830/smoke-20261203-025605/checkpoint-0016-final/tokenizer_config.json.
+{"utc": 1796234278.0331068, "elapsed": 112.53878021240234, "stage": "save", "event": "checkpoint_saved", "allocated": 12054334464, "reserved": 14946402304, "peak_allocated": 14409423360, "peak_reserved": 14946402304}
+{"utc": 1796234278.0361137, "elapsed": 112.5417869091034, "stage": "save", "event": "PASS", "status": "PASS", "phase": "smoke", "samples": 16, "optimizer_steps": 2, "validation_samples": 1, "validation_loss": 1.0896624326705933, "training_seconds": 39.999138832092285, "elapsed_seconds": 112.54008340835571, "checkpoint": "/mnt/c/Users/kwakm/Desktop/Cusor-Project/IRIS-Model/reports/iris-mk0/runs/20261203-024830/smoke-20261203-025605/checkpoint-0016-final", "max_allocated_bytes": 14409423360, "max_reserved_bytes": 14946402304, "initial_adapter_sha256": "d741970eed2c5b359f05e59746ff2a003ed881c5c5159e71a5dcb798dad66ec9", "revision": "4e0b9dea13d69ffbe5b848cd5c9b01a32e85dd74"}

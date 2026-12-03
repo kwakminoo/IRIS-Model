@@ -1,0 +1,55 @@
+{"utc": 1796234308.8940067, "elapsed": 6.527257204055786, "stage": "model_load", "event": "stage_start"}
+{"utc": 1796234340.4920952, "elapsed": 38.12534546852112, "stage": "model_load", "event": "model_loaded", "allocated": 12640334336, "reserved": 12788432896, "peak_allocated": 12640340480, "peak_reserved": 12788432896}
+{"utc": 1796234340.4955683, "elapsed": 38.12881851196289, "stage": "lora", "event": "stage_start"}
+{"utc": 1796234357.5594456, "elapsed": 55.19269585609436, "stage": "lora", "event": "adapter_initial", "sha256": "d741970eed2c5b359f05e59746ff2a003ed881c5c5159e71a5dcb798dad66ec9", "trainable_parameters": 92454912}
+{"utc": 1796234357.5845087, "elapsed": 55.217759132385254, "stage": "lora", "event": "backend", "attention_class": "GptOssAttention", "forward_file": "/home/kwakmw12/.iris-light/training/iris-mk0-b1-venv/lib/python3.12/site-packages/unsloth_zoo/temporary_patches/gpt_oss.py", "flex_in_source": true, "model_dtype": "torch.bfloat16", "bnb_compute_dtypes": ["torch.bfloat16"], "attention_config": "eager"}
+{"utc": 1796234357.5861695, "elapsed": 55.219419717788696, "stage": "lora", "event": "lora_applied", "allocated": 11835748864, "reserved": 13170114560, "peak_allocated": 13010200064, "peak_reserved": 13170114560}
+{"utc": 1796234357.6741316, "elapsed": 55.30738186836243, "stage": "forward", "event": "stage_start"}
+{"utc": 1796234368.3746681, "elapsed": 66.00791883468628, "stage": "forward", "event": "forward_completed", "allocated": 11880737792, "reserved": 14243856384, "peak_allocated": 13061555712, "peak_reserved": 14243856384}
+{"utc": 1796234368.3780873, "elapsed": 66.0113377571106, "stage": "backward", "event": "stage_start"}
+{"utc": 1796234377.0483005, "elapsed": 74.68155097961426, "stage": "backward", "event": "microstep", "sample_id": "iris-mk0-t01-05", "tokens": 1109, "supervised_tokens": 140, "loss": 2.48451566696167, "seconds": 19.372715950012207}
+{"utc": 1796234377.0501702, "elapsed": 74.683420419693, "stage": "backward", "event": "backward_completed", "allocated": 12223263232, "reserved": 14776532992, "peak_allocated": 14205177344, "peak_reserved": 14776532992}
+{"utc": 1796234377.0621662, "elapsed": 74.69541668891907, "stage": "forward", "event": "stage_start"}
+{"utc": 1796234377.3905215, "elapsed": 75.0237717628479, "stage": "forward", "event": "forward_completed", "allocated": 12277066752, "reserved": 14776532992, "peak_allocated": 14205177344, "peak_reserved": 14776532992}
+{"utc": 1796234377.3940895, "elapsed": 75.02733993530273, "stage": "backward", "event": "stage_start"}
+{"utc": 1796234377.9530528, "elapsed": 75.58630323410034, "stage": "backward", "event": "microstep", "sample_id": "iris-mk0-t01-03", "tokens": 1106, "supervised_tokens": 141, "loss": 2.442103147506714, "seconds": 0.8898143768310547}
+{"utc": 1796234377.954966, "elapsed": 75.58821630477905, "stage": "backward", "event": "backward_completed", "allocated": 12234437120, "reserved": 14776532992, "peak_allocated": 14262439424, "peak_reserved": 14776532992}
+{"utc": 1796234377.963557, "elapsed": 75.59680771827698, "stage": "forward", "event": "stage_start"}
+{"utc": 1796234378.232057, "elapsed": 75.86530756950378, "stage": "forward", "event": "forward_completed", "allocated": 12277066752, "reserved": 14776532992, "peak_allocated": 14262439424, "peak_reserved": 14776532992}
+{"utc": 1796234378.2353642, "elapsed": 75.8686146736145, "stage": "backward", "event": "stage_start"}
+{"utc": 1796234378.7955773, "elapsed": 76.42882752418518, "stage": "backward", "event": "microstep", "sample_id": "iris-mk0-t01-01", "tokens": 1102, "supervised_tokens": 140, "loss": 2.473620891571045, "seconds": 0.8309152126312256}
+{"utc": 1796234378.7974498, "elapsed": 76.43070006370544, "stage": "backward", "event": "backward_completed", "allocated": 12234437120, "reserved": 14776532992, "peak_allocated": 14262439424, "peak_reserved": 14776532992}
+{"utc": 1796234378.8067493, "elapsed": 76.4399995803833, "stage": "forward", "event": "stage_start"}
+{"utc": 1796234379.072272, "elapsed": 76.70552253723145, "stage": "forward", "event": "forward_completed", "allocated": 12277066752, "reserved": 14776532992, "peak_allocated": 14262439424, "peak_reserved": 14776532992}
+{"utc": 1796234379.0755198, "elapsed": 76.70877003669739, "stage": "backward", "event": "stage_start"}
+{"utc": 1796234379.6365452, "elapsed": 77.26979541778564, "stage": "backward", "event": "microstep", "sample_id": "iris-mk0-t01-02", "tokens": 1102, "supervised_tokens": 140, "loss": 2.4483652114868164, "seconds": 0.8287105560302734}
+{"utc": 1796234379.6385193, "elapsed": 77.27176976203918, "stage": "backward", "event": "backward_completed", "allocated": 12234437120, "reserved": 14776532992, "peak_allocated": 14262439424, "peak_reserved": 14776532992}
+{"utc": 1796234379.6507504, "elapsed": 77.2840006351471, "stage": "forward", "event": "stage_start"}
+{"utc": 1796234379.9216497, "elapsed": 77.55489993095398, "stage": "forward", "event": "forward_completed", "allocated": 12277066752, "reserved": 14776532992, "peak_allocated": 14262439424, "peak_reserved": 14776532992}
+{"utc": 1796234379.9248168, "elapsed": 77.55806708335876, "stage": "backward", "event": "stage_start"}
+{"utc": 1796234380.483145, "elapsed": 78.11639523506165, "stage": "backward", "event": "microstep", "sample_id": "iris-mk0-t01-04", "tokens": 1095, "supervised_tokens": 136, "loss": 2.492626667022705, "seconds": 0.8311803340911865}
+{"utc": 1796234380.485038, "elapsed": 78.11828827857971, "stage": "backward", "event": "backward_completed", "allocated": 12234437120, "reserved": 14776532992, "peak_allocated": 14262439424, "peak_reserved": 14776532992}
+{"utc": 1796234380.493778, "elapsed": 78.12702822685242, "stage": "forward", "event": "stage_start"}
+{"utc": 1796234380.7563152, "elapsed": 78.38956546783447, "stage": "forward", "event": "forward_completed", "allocated": 12277066752, "reserved": 14776532992, "peak_allocated": 14262439424, "peak_reserved": 14776532992}
+{"utc": 1796234380.7595172, "elapsed": 78.3927674293518, "stage": "backward", "event": "stage_start"}
+{"utc": 1796234381.3125212, "elapsed": 78.94577193260193, "stage": "backward", "event": "microstep", "sample_id": "iris-mk0-e05-05", "tokens": 1042, "supervised_tokens": 156, "loss": 2.2046592235565186, "seconds": 0.8176095485687256}
+{"utc": 1796234381.314758, "elapsed": 78.9480082988739, "stage": "backward", "event": "backward_completed", "allocated": 12234437120, "reserved": 14776532992, "peak_allocated": 14262439424, "peak_reserved": 14776532992}
+{"utc": 1796234381.32374, "elapsed": 78.95699048042297, "stage": "forward", "event": "stage_start"}
+{"utc": 1796234381.6010714, "elapsed": 79.23432159423828, "stage": "forward", "event": "forward_completed", "allocated": 12277066752, "reserved": 14776532992, "peak_allocated": 14262439424, "peak_reserved": 14776532992}
+{"utc": 1796234381.6048577, "elapsed": 79.23810815811157, "stage": "backward", "event": "stage_start"}
+{"utc": 1796234382.1681094, "elapsed": 79.80135989189148, "stage": "backward", "event": "microstep", "sample_id": "iris-mk0-e05-01", "tokens": 1037, "supervised_tokens": 158, "loss": 2.586205244064331, "seconds": 0.8431785106658936}
+{"utc": 1796234382.170608, "elapsed": 79.80385828018188, "stage": "backward", "event": "backward_completed", "allocated": 12234437120, "reserved": 14776532992, "peak_allocated": 14262439424, "peak_reserved": 14776532992}
+{"utc": 1796234382.1796074, "elapsed": 79.81285762786865, "stage": "forward", "event": "stage_start"}
+{"utc": 1796234382.4462295, "elapsed": 80.07947993278503, "stage": "forward", "event": "forward_completed", "allocated": 12277066752, "reserved": 14776532992, "peak_allocated": 14262439424, "peak_reserved": 14776532992}
+{"utc": 1796234382.4495478, "elapsed": 80.08279824256897, "stage": "backward", "event": "stage_start"}
+{"utc": 1796234383.0053797, "elapsed": 80.63863015174866, "stage": "backward", "event": "microstep", "sample_id": "iris-mk0-e05-03", "tokens": 1037, "supervised_tokens": 158, "loss": 2.4267733097076416, "seconds": 0.8246273994445801}
+{"utc": 1796234383.0073688, "elapsed": 80.6406192779541, "stage": "backward", "event": "backward_completed", "allocated": 12234437120, "reserved": 14776532992, "peak_allocated": 14262439424, "peak_reserved": 14776532992}
+{"utc": 1796234383.014048, "elapsed": 80.64729833602905, "stage": "optimizer", "event": "stage_start"}
+{"utc": 1796234383.2952733, "elapsed": 80.92852354049683, "stage": "optimizer", "event": "optimizer_step", "step": 1, "samples": 8, "loss": 2.443303223855481, "gradient_norm": 22.986421585083008, "adapter_max_delta": 9.999688336392865e-05, "seconds": 25.625816822052002, "input_tokens": 8630, "padded_tokens": 9216, "supervised_tokens": 1169, "estimated_remaining_seconds": 0.0}
+{"utc": 1796234383.297231, "elapsed": 80.93048143386841, "stage": "optimizer", "event": "optimizer_completed", "allocated": 12424346624, "reserved": 14776532992, "peak_allocated": 14262439424, "peak_reserved": 14776532992}
+{"utc": 1796234383.3095968, "elapsed": 80.94284725189209, "stage": "validation", "event": "stage_start"}
+{"utc": 1796234388.7705648, "elapsed": 86.40381526947021, "stage": "validation", "event": "validation_sample", "sample_id": "iris-mk0-m03-01", "tokens": 679, "loss": 1.6119245290756226}
+{"utc": 1796234388.772418, "elapsed": 86.40566825866699, "stage": "validation", "event": "validation_completed", "allocated": 12052467712, "reserved": 14776532992, "peak_allocated": 14262439424, "peak_reserved": 14776532992}
+{"utc": 1796234388.778975, "elapsed": 86.41222548484802, "stage": "save", "event": "stage_start"}
+{"utc": 1796234401.9555833, "elapsed": 99.58883380889893, "stage": "save", "event": "checkpoint_saved", "allocated": 12052462592, "reserved": 13824425984, "peak_allocated": 14262439424, "peak_reserved": 14776532992}
+{"utc": 1796234401.958673, "elapsed": 99.59192323684692, "stage": "save", "event": "PASS", "status": "PASS", "phase": "maximum", "samples": 8, "optimizer_steps": 1, "validation_samples": 1, "validation_loss": 1.6119245290756226, "training_seconds": 25.71796202659607, "elapsed_seconds": 99.59014678001404, "checkpoint": "/mnt/c/Users/kwakm/Desktop/Cusor-Project/IRIS-Model/reports/iris-mk0/runs/20261203-024830/maximum-20261203-025822/checkpoint-0008-final", "max_allocated_bytes": 14262439424, "max_reserved_bytes": 14776532992, "initial_adapter_sha256": "d741970eed2c5b359f05e59746ff2a003ed881c5c5159e71a5dcb798dad66ec9", "revision": "4e0b9dea13d69ffbe5b848cd5c9b01a32e85dd74"}
